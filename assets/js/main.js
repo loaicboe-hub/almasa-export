@@ -1515,7 +1515,9 @@ function initInquiryForm() {
     }
 
     // Send inquiry to MySQL Backend API
-    fetch('/api/inquiries', {
+    // Posts to /inquiry (not /api/inquiries): the hosting layer blocks every /api path,
+    // so this route is what actually records the lead on the server.
+    fetch('/inquiry', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -1528,13 +1530,15 @@ function initInquiryForm() {
         quantity: quantity,
         country: destination,
         incoterms: incoterm,
-        message: notes
+        message: notes,
+        lang: (document.documentElement.lang || ''),
+        page: location.href
       })
     }).then(res => res.json())
       .then(data => {
-        console.log('RFQ saved to Database:', data);
+        console.log('RFQ saved to server:', data);
       }).catch(err => {
-        console.warn('API sync fallback:', err);
+        console.warn('Lead capture failed, WhatsApp handoff still sent:', err);
       });
 
     const waNum = d.contacts.whatsappNumber.replace('+', '');

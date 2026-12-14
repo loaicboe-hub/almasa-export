@@ -2175,6 +2175,73 @@ app.post('/api/inquiries', async (req, res) => {
   }
 });
 
+// 4b. Public lead capture outside /api (the hosting layer blocks every /api path)
+// Appends each submission to database/inquiries.jsonl so leads are never lost,
+// and keeps the in-memory store in sync for the admin panel.
+app.post('/inquiry', async (req, res) => {
+  try {
+    const body = req.body || {};
+    const name = (body.name || '').toString().trim();
+    const email = (body.email || '').toString().trim();
+
+    if (!name || !email) {
+      return res.status(400).json({ success: false, message: 'Missing required fields: name and email.' });
+    }
+
+    const inquiry = {
+      id: 'lead-' + Date.now() + '-' + Math.random().toString(36).slice(2, 8),
+      type: body.type || 'rfq',
+      name,
+      email,
+      phone: body.phone || '',
+      company: body.company || '',
+      country: body.country || '',
+      product_name: body.product_name || '',
+      quantity: body.quantity || '',
+      incoterms: body.incoterms || 'FOB',
+      message: body.message || '',
+      status: 'new',
+      source: 'website-rfq',
+      page: body.page || '',
+      lang: body.lang || '',
+      user_agent: (req.get('user-agent') || '').slice(0, 300),
+      ip: (req.get('x-forwarded-for') || req.socket.remoteAddress || '').split(',')[0].trim(),
+      created_at: new Date().toISOString()
+    };
+
+    let stored = false;
+    try {
+      const dir = path.join(__dirname, 'database');
+      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+      fs.appendFileSync(path.join(dir, 'inquiries.jsonl'), JSON.stringify(inquiry) + '\n', 'utf8');
+      stored = true;
+    } catch (fileErr) {
+      console.error('[Inquiry] Could not append to inquiries.jsonl:', fileErr.message);
+    }
+
+    try {
+      mockInquiries.unshift(inquiry);
+      saveDataStore();
+      stored = true;
+    } catch (storeErr) {
+      console.error('[Inquiry] Could not update data store:', storeErr.message);
+    }
+
+    if (!stored) {
+      return res.status(500).json({ success: false, message: 'Could not record the inquiry.' });
+    }
+
+    res.json({
+      success: true,
+      message: 'تم استلام طلبكم بنجاح! سيتواصل معكم مسؤولو قطاع التصدير بشركة الماسة في أقرب وقت.',
+      id: inquiry.id
+    });
+  } catch (err) {
+    console.error('[Inquiry] Unexpected error:', err.message);
+    res.status(500).json({ success: false, message: 'حدث خطأ أثناء إرسال طلبكم، يرجى المحاولة لاحقاً.' });
+  }
+});
+
 app.get('/api/inquiries', authenticateToken, async (req, res) => {
   try {
     if (isDbConnected()) {
