@@ -47,13 +47,53 @@
       "name_en": "Grains and Spices",
       "icon": "Sprout",
       "sort_order": 6
+    },
+    {
+      "id": 7,
+      "slug": "dates",
+      "name_ar": "التمر",
+      "name_en": "Dates",
+      "icon": "Sprout",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "slug": "spices",
+      "name_ar": "توابل وأعشاب",
+      "name_en": "Spices & Herbs",
+      "icon": "Sprout",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "slug": "nuts",
+      "name_ar": "المكسرات",
+      "name_en": "Nuts",
+      "icon": "Sprout",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "slug": "frozen-potato",
+      "name_ar": "البطاطس المجمدة",
+      "name_en": "Frozen Potato",
+      "icon": "Sprout",
+      "sort_order": 10
+    },
+    {
+      "id": 11,
+      "slug": "citrus",
+      "name_ar": "موالح",
+      "name_en": "Citrus",
+      "icon": "Sprout",
+      "sort_order": 11
     }
   ],
   "products": [
     {
       "id": 1,
       "slug": "valencia-orange",
-      "category_id": 1,
+      "category_id": 11,
       "trade_type": "export",
       "name_ar": "برتقال فالنسيا مصري للتصدير",
       "name_en": "Fresh Egyptian Valencia Oranges",
@@ -97,7 +137,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_strawberries.jpg"
+        "assets/images/products/fresh_strawberries.jpg",
+        "assets/images/products/almasa_strawberries_500g.jpg"
       ],
       "category_slug": "fresh-fruits",
       "category_name_ar": "فواكه طازجة",
@@ -123,6 +164,7 @@
       "is_active": 1,
       "images": [
         "assets/images/products/fresh_pomegranates.jpg",
+        "assets/images/products/almasa_pomegranates_5kg.jpg",
         "assets/images/products/frozen_pomegranate.jpg"
       ],
       "category_slug": "fresh-fruits",
@@ -155,7 +197,7 @@
     {
       "id": 30,
       "slug": "fresh-navel-orange",
-      "category_id": 1,
+      "category_id": 11,
       "trade_type": "export",
       "name_ar": "برتقال بسرة مصري فاخر",
       "name_en": "Fresh Egyptian Navel Oranges",
@@ -172,6 +214,7 @@
       "is_active": 1,
       "images": [
         "assets/images/products/fresh_navel_orange.jpg",
+        "assets/images/products/almasa_navel_oranges_5kg.jpg",
         "assets/images/products/fresh_valencia_orange.jpg",
         "assets/images/products/fresh_summer_orange.jpg",
         "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -183,7 +226,7 @@
     {
       "id": 31,
       "slug": "fresh-summer-orange",
-      "category_id": 1,
+      "category_id": 11,
       "trade_type": "export",
       "name_ar": "برتقال صيفي مصري",
       "name_en": "Fresh Egyptian Summer Oranges",
@@ -211,7 +254,7 @@
     {
       "id": 32,
       "slug": "fresh-murcott-tangerine",
-      "category_id": 1,
+      "category_id": 11,
       "trade_type": "export",
       "name_ar": "يوسفي موركيت مصري فاخر",
       "name_en": "Fresh Murcott Tangerines / Mandarins",
@@ -228,6 +271,8 @@
       "is_active": 1,
       "images": [
         "assets/images/products/fresh_murcott_tangerine.jpg",
+        "assets/images/products/almasa_murcott_gift_5kg.jpg",
+        "assets/images/products/almasa_murcott_mandarins_5kg.jpg",
         "assets/images/products/fresh_valencia_orange.jpg",
         "assets/images/products/fresh_navel_orange.jpg",
         "assets/images/products/fresh_summer_orange.jpg",
@@ -512,6 +557,7 @@
       "is_active": 1,
       "images": [
         "assets/images/products/fresh_potatoes.jpg",
+        "assets/images/products/almasa_spunta_potatoes_25kg.jpg",
         "assets/images/potatoes.jpg"
       ],
       "category_slug": "fresh-veg",
@@ -581,7 +627,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_iceberg_lettuce.jpg"
+        "assets/images/products/fresh_iceberg_lettuce.jpg",
+        "assets/images/products/almasa_iceberg_lettuce_crate.jpg"
       ]
     },
     {
@@ -647,7 +694,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_carrots.jpg"
+        "assets/images/products/fresh_carrots.jpg",
+        "assets/images/products/almasa_carrots_10kg.jpg"
       ]
     },
     {
@@ -761,6 +809,28 @@
       "is_active": 1,
       "images": [
         "assets/images/products/frozen_guava.jpg"
+      ]
+    },
+    {
+      "id": 85,
+      "slug": "frozen-prickly-pear",
+      "category_id": 4,
+      "trade_type": "export",
+      "name_ar": "تين شوكي مصري مجمد (مقشر ومكعبات IQF)",
+      "name_en": "IQF Frozen Egyptian Prickly Pear (Cactus Fig)",
+      "tag_ar": "مقشر ومكعبات جاهزة للتقديم",
+      "tag_en": "Peeled, Diced & Ready to Serve",
+      "variety_ar": "تين شوكي مقشر مكعبات 20 مم أو حبات كاملة",
+      "variety_en": "Peeled Diced 20mm or Whole Fruits",
+      "season_ar": "يوليو - أكتوبر (ومتوافر مدار السنة)",
+      "season_en": "July - October (Year-Round Availability IQF)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+      "image_url": "assets/images/products/almasa_frozen_prickly_pear_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_prickly_pear_400g.jpg"
       ]
     },
     {
@@ -962,6 +1032,28 @@
       ]
     },
     {
+      "id": 86,
+      "slug": "salted-white-pumpkin-seeds-100g",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "لب أبيض مقرمش مملح (100 جم)",
+      "name_en": "Salted Roasted White Pumpkin Seeds 100g",
+      "tag_ar": "محمص ومملح خفيف 100% طبيعي",
+      "tag_en": "Lightly Salted & Premium Roasted",
+      "variety_ar": "لب أبيض مقشر محمص",
+      "variety_en": "Hulled, Roasted & Lightly Salted",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "100g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg"
+      ]
+    },
+    {
       "id": 54,
       "slug": "super-melon-seeds",
       "category_id": 6,
@@ -981,6 +1073,28 @@
       "is_active": 1,
       "images": [
         "assets/images/products/super_melon_seeds.jpg"
+      ]
+    },
+    {
+      "id": 87,
+      "slug": "salted-black-watermelon-seeds-100g",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "لب أسود مملح (100 جم)",
+      "name_en": "Salted Black Watermelon Seeds 100g",
+      "tag_ar": "محمص ومملح خفيف 100% طبيعي",
+      "tag_en": "Lightly Salted & Premium Roasted",
+      "variety_ar": "لب بطيخ أسود محمص ومملح",
+      "variety_en": "Roasted & Lightly Salted Black Seeds",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "100g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg"
       ]
     },
     {
@@ -1024,7 +1138,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/white_navy_beans.jpg"
+        "assets/images/products/white_navy_beans.jpg",
+        "assets/images/products/almasa_white_beans_400g.jpg"
       ]
     },
     {
@@ -1046,7 +1161,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/black_eyed_peas.jpg"
+        "assets/images/products/black_eyed_peas.jpg",
+        "assets/images/products/almasa_lobia_black_eyed_peas_400g.jpg"
       ]
     },
     {
@@ -1068,7 +1184,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fava_beans.jpg"
+        "assets/images/products/fava_beans.jpg",
+        "assets/images/products/almasa_fava_beans_400g.jpg"
       ]
     },
     {
@@ -1090,7 +1207,272 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/red_lentils.jpg"
+        "assets/images/products/red_lentils.jpg",
+        "assets/images/products/almasa_egyptian_lentils_400g.jpg"
+      ]
+    },
+    {
+      "id": 89,
+      "slug": "yellow-lentils",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "عدس أصفر مصري مجفف (مقشور)",
+      "name_en": "Egyptian Yellow Lentils",
+      "tag_ar": "حبوب ذهبية مقشورة جاهزة للطهي",
+      "tag_en": "Golden Split Lentils, Ready to Cook",
+      "variety_ar": "عدس أصفر مقشور نمرة 1",
+      "variety_en": "Split Yellow Lentils, Grade 1",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_yellow_lentils_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_yellow_lentils_400g.jpg"
+      ]
+    },
+    {
+      "id": 90,
+      "slug": "raisins",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "زبيب مصري مجفف فاخر",
+      "name_en": "Premium Egyptian Raisins",
+      "tag_ar": "زبيب ذهبي وأسود مجفف طبيعياً",
+      "tag_en": "Golden & Black Raisins, Naturally Dried",
+      "variety_ar": "زبيب ذهبي وأسود (منزوع النوى)",
+      "variety_en": "Golden & Black Seedless Raisins",
+      "season_ar": "يوليو - أكتوبر (ومتوافر طوال العام)",
+      "season_en": "July - October (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_raisins_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_raisins_400g.jpg"
+      ]
+    },
+    {
+      "id": 97,
+      "slug": "tamarind",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "تمر هندي فاخر (100 جم)",
+      "name_en": "Premium Tamarind 100g",
+      "tag_ar": "تمر هندي طبيعي بدون إضافات",
+      "tag_en": "Natural Tamarind, No Additives",
+      "variety_ar": "تمر هندي كامل منزوع القشور",
+      "variety_en": "Whole Pods & Seedless Pulp",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "100g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_tamarind_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_tamarind_100g.jpg"
+      ]
+    },
+    {
+      "id": 99,
+      "slug": "popcorn-corn",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "ذرة فشار",
+      "name_en": "Popcorn Corn",
+      "tag_ar": "ذرة فشار 100% طبيعية",
+      "tag_en": "100% Natural Popcorn Corn",
+      "variety_ar": "حبوب ذرة فشار كاملة",
+      "variety_en": "Whole Popcorn Kernels",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "400g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_popcorn_corn_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_popcorn_corn_400g.jpg"
+      ]
+    },
+    {
+      "id": 100,
+      "slug": "freekeh",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "فريك",
+      "name_en": "Freekeh",
+      "tag_ar": "فريك 100% طبيعي",
+      "tag_en": "100% Natural Freekeh",
+      "variety_ar": "فريك قمح أخضر مشوي",
+      "variety_en": "Roasted Green Wheat Freekeh",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "400g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_freekeh_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_freekeh_400g.jpg"
+      ]
+    },
+    {
+      "id": 98,
+      "slug": "fenugreek-seeds",
+      "category_id": 8,
+      "trade_type": "export",
+      "name_ar": "حلبة فاخرة",
+      "name_en": "Fenugreek Seeds",
+      "tag_ar": "حلبة جودة ممتازة 100% طبيعي",
+      "tag_en": "Premium Quality, 100% Natural",
+      "variety_ar": "بذور حلبة كاملة",
+      "variety_en": "Whole Fenugreek Seeds",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "400g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_fenugreek_seeds_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_fenugreek_seeds_400g.jpg"
+      ]
+    },
+    {
+      "id": 91,
+      "slug": "dried-apricots",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "مشمش مجفف فاخر",
+      "name_en": "Premium Dried Apricots",
+      "tag_ar": "مشمش مجفف طبيعياً بدون سكر مضاف",
+      "tag_en": "Naturally Dried, No Added Sugar",
+      "variety_ar": "مشمش مجفف كامل منزوع النوى",
+      "variety_en": "Whole Dried Apricots, Pitted",
+      "season_ar": "يونيو - أغسطس (ومتوافر طوال العام)",
+      "season_en": "June - August (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_dried_apricots_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_dried_apricots_400g.jpg"
+      ]
+    },
+    {
+      "id": 92,
+      "slug": "dried-figs",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "تين مجفف فاخر",
+      "name_en": "Premium Dried Figs",
+      "tag_ar": "تين مجفف طبيعياً غني بالألياف",
+      "tag_en": "Naturally Dried, Rich in Fiber",
+      "variety_ar": "تين مجفف كامل",
+      "variety_en": "Whole Dried Figs",
+      "season_ar": "يوليو - سبتمبر (ومتوافر طوال العام)",
+      "season_en": "July - September (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_dried_figs_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_dried_figs_400g.jpg"
+      ]
+    },
+    {
+      "id": 93,
+      "slug": "saidi-dates",
+      "category_id": 7,
+      "trade_type": "export",
+      "name_ar": "تمر صعيدي فاخر",
+      "name_en": "Premium Saidi Dates",
+      "tag_ar": "تمر طبيعي غني بالطاقة",
+      "tag_en": "Naturally Sweet, Energy Rich",
+      "variety_ar": "تمر صعيدي كامل",
+      "variety_en": "Whole Saidi Dates",
+      "season_ar": "أغسطس - نوفمبر (ومتوافر طوال العام)",
+      "season_en": "August - November (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_saidi_dates_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_saidi_dates_400g.jpg"
+      ]
+    },
+    {
+      "id": 94,
+      "slug": "siwi-dates",
+      "category_id": 7,
+      "trade_type": "export",
+      "name_ar": "تمر سيوي فاخر",
+      "name_en": "Premium Siwi Dates",
+      "tag_ar": "تمر سيوي من واحة سيوة",
+      "tag_en": "Siwa Oasis Grown Dates",
+      "variety_ar": "تمر سيوي كامل",
+      "variety_en": "Whole Siwi Dates",
+      "season_ar": "سبتمبر - نوفمبر (ومتوافر طوال العام)",
+      "season_en": "September - November (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_siwi_dates_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_siwi_dates_400g.jpg"
+      ]
+    },
+    {
+      "id": 95,
+      "slug": "medjool-dates",
+      "category_id": 7,
+      "trade_type": "export",
+      "name_ar": "تمر مجدول فاخر",
+      "name_en": "Premium Medjool Dates",
+      "tag_ar": "تمر مجدول كبير الحجم فاخر",
+      "tag_en": "Jumbo Premium Medjool Dates",
+      "variety_ar": "تمر مجدول كامل كبير الحجم",
+      "variety_en": "Whole Jumbo Medjool Dates",
+      "season_ar": "أغسطس - نوفمبر (ومتوافر طوال العام)",
+      "season_en": "August - November (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_medjool_dates_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_medjool_dates_400g.jpg"
+      ]
+    },
+    {
+      "id": 96,
+      "slug": "barhi-dates",
+      "category_id": 7,
+      "trade_type": "export",
+      "name_ar": "تمر برحي فاخر",
+      "name_en": "Premium Barhi Dates",
+      "tag_ar": "تمر برحي ذهبي طري",
+      "tag_en": "Golden Soft Barhi Dates",
+      "variety_ar": "تمر برحي كامل",
+      "variety_en": "Whole Barhi Dates",
+      "season_ar": "يوليو - سبتمبر (ومتوافر طوال العام)",
+      "season_en": "July - September (Year-Round Availability)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg Bags / 10kg Cartons",
+      "image_url": "assets/images/products/almasa_barhi_dates_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_barhi_dates_400g.jpg"
       ]
     },
     {
@@ -1116,9 +1498,32 @@
       ]
     },
     {
+      "id": 88,
+      "slug": "salted-peanuts-100g",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "فول سوداني مملح (100 جم)",
+      "name_en": "Salted Roasted Peanuts 100g",
+      "tag_ar": "محمص ومملح خفيف 100% طبيعي",
+      "tag_en": "Lightly Salted & Premium Roasted",
+      "variety_ar": "فول سوداني بقشره ومقشر محمص ومملح",
+      "variety_en": "Roasted & Lightly Salted In-Shell & Shelled",
+      "season_ar": "متوافر طوال العام",
+      "season_en": "Available Year-Round",
+      "packaging_ar": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+      "packaging_en": "100g Retail Bags / Export Cartons",
+      "image_url": "assets/images/products/almasa_salted_peanuts_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_peanuts_100g.jpg",
+        "assets/images/products/almasa_salted_peanuts_in_shell_100g.jpg"
+      ]
+    },
+    {
       "id": 61,
       "slug": "caraway-seeds",
-      "category_id": 6,
+      "category_id": 8,
       "trade_type": "export",
       "name_ar": "كراوية مصرية حب كاملة ونقية (أعشاب وتوابل)",
       "name_en": "Egyptian Whole Caraway Seeds",
@@ -1134,13 +1539,14 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/caraway_seeds.jpg"
+        "assets/images/products/caraway_seeds.jpg",
+        "assets/images/products/almasa_caraway_seeds_100g.jpg"
       ]
     },
     {
       "id": 62,
       "slug": "anise-seeds",
-      "category_id": 6,
+      "category_id": 8,
       "trade_type": "export",
       "name_ar": "يانسون مصري بلدي طبيعي كامل (حبة حلاوة)",
       "name_en": "Egyptian Natural Whole Aniseed (Anise Seeds)",
@@ -1156,13 +1562,14 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/anise_seeds.jpg"
+        "assets/images/products/anise_seeds.jpg",
+        "assets/images/products/almasa_anise_seeds_100g.jpg"
       ]
     },
     {
       "id": 63,
       "slug": "sesame-seeds",
-      "category_id": 6,
+      "category_id": 8,
       "trade_type": "export",
       "name_ar": "سمسم مصري أبيض ومحمص وذهبي (فرز ليزر)",
       "name_en": "Egyptian Natural White & Golden Sesame Seeds",
@@ -1178,13 +1585,14 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/sesame_seeds.jpg"
+        "assets/images/products/sesame_seeds.jpg",
+        "assets/images/products/almasa_sesame_seeds_100g.jpg"
       ]
     },
     {
       "id": 64,
       "slug": "hibiscus-flowers",
-      "category_id": 6,
+      "category_id": 8,
       "trade_type": "export",
       "name_ar": "كركديه أسواني فاخر زهور كاملة (ورد كركديه لوز)",
       "name_en": "Aswan Whole Hibiscus Flowers (Karkadeh)",
@@ -1200,7 +1608,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/hibiscus_flowers.jpg"
+        "assets/images/products/hibiscus_flowers.jpg",
+        "assets/images/products/almasa_aswani_hibiscus_400g.jpg"
       ]
     },
     {
@@ -1222,7 +1631,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_artichoke_bottoms.jpg"
+        "assets/images/products/frozen_artichoke_bottoms.jpg",
+        "assets/images/products/almasa_frozen_artichoke_hearts_400g.jpg"
       ]
     },
     {
@@ -1244,7 +1654,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_mixed_vegetables.jpg"
+        "assets/images/products/frozen_mixed_vegetables.jpg",
+        "assets/images/products/almasa_frozen_mixed_vegetables_400g.jpg"
       ]
     },
     {
@@ -1267,6 +1678,7 @@
       "is_active": 1,
       "images": [
         "assets/images/products/frozen_green_peas.jpg",
+        "assets/images/products/almasa_frozen_green_peas_400g.jpg",
         "assets/images/products/frozen_peas_carrots.jpg",
         "assets/images/products/frozen_peas_pack.jpg",
         "assets/images/products/fresh_green_peas.jpg",
@@ -1314,7 +1726,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_green_beans.jpg"
+        "assets/images/products/frozen_green_beans.jpg",
+        "assets/images/products/almasa_frozen_green_beans_400g.jpg"
       ]
     },
     {
@@ -1336,7 +1749,52 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_molokhia.jpg"
+        "assets/images/products/frozen_molokhia.jpg",
+        "assets/images/products/almasa_frozen_molokhia_400g.jpg"
+      ]
+    },
+    {
+      "id": 83,
+      "slug": "frozen-spinach",
+      "category_id": 5,
+      "trade_type": "export",
+      "name_ar": "سبانخ مصرية مجمدة مفرومة ناعم (IQF)",
+      "name_en": "IQF Frozen Chopped Egyptian Spinach",
+      "tag_ar": "مفرومة ناعم وجاهزة للطهي",
+      "tag_en": "Finely Chopped & Ready to Cook",
+      "variety_ar": "سبانخ مفرومة ناعم نمرة 1",
+      "variety_en": "Finely Chopped Grade 1",
+      "season_ar": "نوفمبر - مارس (ومتوافرة مدار السنة)",
+      "season_en": "November - March (Year-Round Availability IQF)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+      "image_url": "assets/images/products/almasa_frozen_spinach_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_spinach_400g.jpg"
+      ]
+    },
+    {
+      "id": 84,
+      "slug": "frozen-cauliflower",
+      "category_id": 5,
+      "trade_type": "export",
+      "name_ar": "قرنبيط مصري مجمد (وردات ممتازة IQF)",
+      "name_en": "IQF Frozen Cauliflower Florets",
+      "tag_ar": "وردات كريمية متماسكة سريعة التجميد",
+      "tag_en": "Creamy Firm Florets, Free-Flowing",
+      "variety_ar": "وردات قرنبيط ممتازة، أحجام 20 - 40 مم",
+      "variety_en": "Premium Florets, 20-40mm",
+      "season_ar": "ديسمبر - إبريل (ومتوافرة مدار السنة)",
+      "season_en": "December - April (Year-Round Availability IQF)",
+      "packaging_ar": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+      "packaging_en": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+      "image_url": "assets/images/products/almasa_frozen_cauliflower_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_cauliflower_400g.jpg"
       ]
     },
     {
@@ -1358,7 +1816,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_okra_zero.jpg"
+        "assets/images/products/frozen_okra_zero.jpg",
+        "assets/images/products/almasa_frozen_zero_okra_small_400g.jpg"
       ]
     },
     {
@@ -1381,6 +1840,7 @@
       "is_active": 1,
       "images": [
         "assets/images/products/frozen_okra_extra.jpg",
+        "assets/images/products/almasa_frozen_premium_okra_medium_400g.jpg",
         "assets/images/products/frozen_okra_zero.jpg",
         "assets/images/products/frozen_okra_excellence.jpg",
         "assets/images/products/frozen_okra_pack.jpg",
@@ -1406,7 +1866,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_okra_excellence.jpg"
+        "assets/images/products/frozen_okra_excellence.jpg",
+        "assets/images/products/almasa_frozen_extra_okra_xl_400g.jpg"
       ]
     },
     {
@@ -1428,7 +1889,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_grape_leaves.jpg"
+        "assets/images/products/frozen_grape_leaves.jpg",
+        "assets/images/products/almasa_frozen_grape_leaves_400g.jpg"
       ]
     },
     {
@@ -1450,7 +1912,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_broccoli.jpg"
+        "assets/images/products/frozen_broccoli.jpg",
+        "assets/images/products/almasa_frozen_broccoli_400g.jpg"
       ]
     },
     {
@@ -1472,7 +1935,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_roasted_eggplant.jpg"
+        "assets/images/products/frozen_roasted_eggplant.jpg",
+        "assets/images/products/almasa_frozen_grilled_eggplant_400g.jpg"
       ]
     },
     {
@@ -1494,7 +1958,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_sweet_corn.jpg"
+        "assets/images/products/frozen_sweet_corn.jpg",
+        "assets/images/products/almasa_frozen_sweet_corn_400g.jpg"
       ]
     },
     {
@@ -1516,7 +1981,8 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_red_onion.jpg"
+        "assets/images/products/fresh_red_onion.jpg",
+        "assets/images/products/almasa_red_onions_25kg.jpg"
       ],
       "category_slug": "fresh-veg",
       "category_name_ar": "خضروات طازجة",
@@ -1541,11 +2007,584 @@
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_white_onion.jpg"
+        "assets/images/products/fresh_white_onion.jpg",
+        "assets/images/products/almasa_golden_onions_25kg.jpg"
       ],
       "category_slug": "fresh-veg",
       "category_name_ar": "خضروات طازجة",
       "category_name_en": "Fresh Vegetables"
+    },
+    {
+      "id": 101,
+      "slug": "black-pepper-100g",
+      "category_id": 8,
+      "trade_type": "export",
+      "name_ar": "فلفل أسود مطحون (100 جم)",
+      "name_en": "Black Pepper 100g",
+      "tag_ar": "فلفل أسود جودة ممتازة 100% طبيعي",
+      "tag_en": "Premium Quality, 100% Natural",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_black_pepper_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_black_pepper_100g.jpg"
+      ]
+    },
+    {
+      "id": 102,
+      "slug": "cumin-seeds-100g",
+      "category_id": 8,
+      "trade_type": "export",
+      "name_ar": "كمون (100 جم)",
+      "name_en": "Cumin Seeds 100g",
+      "tag_ar": "كمون جودة ممتازة 100% طبيعي",
+      "tag_en": "Premium Quality, 100% Natural",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_cumin_seeds_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_cumin_seeds_100g.jpg"
+      ]
+    },
+    {
+      "id": 103,
+      "slug": "black-seed-100g",
+      "category_id": 8,
+      "trade_type": "export",
+      "name_ar": "حبة البركة (100 جم)",
+      "name_en": "Black Seed 100g",
+      "tag_ar": "حبة البركة جودة ممتازة 100% طبيعي",
+      "tag_en": "Premium Quality, 100% Natural",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_black_seed_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_black_seed_100g.jpg"
+      ]
+    },
+    {
+      "id": 104,
+      "slug": "carob-100g",
+      "category_id": 6,
+      "trade_type": "export",
+      "name_ar": "خروب (100 جم)",
+      "name_en": "Carob 100g",
+      "tag_ar": "خروب جودة ممتازة 100% طبيعي",
+      "tag_en": "Premium Quality, 100% Natural",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_carob_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_carob_100g.jpg"
+      ]
+    },
+    {
+      "id": 105,
+      "slug": "salted-pistachios-100g",
+      "category_id": 9,
+      "trade_type": "export",
+      "name_ar": "فستق مملح (100 جم)",
+      "name_en": "Salted Pistachios 100g",
+      "tag_ar": "مملح قليلاً ومحمص فاخر",
+      "tag_en": "Lightly Salted, Premium Roasted",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_salted_pistachios_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_pistachios_100g.jpg"
+      ]
+    },
+    {
+      "id": 106,
+      "slug": "salted-almonds-100g",
+      "category_id": 9,
+      "trade_type": "export",
+      "name_ar": "لوز مملح (100 جم)",
+      "name_en": "Salted Almonds 100g",
+      "tag_ar": "مملح قليلاً ومحمص فاخر",
+      "tag_en": "Lightly Salted, Premium Roasted",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_salted_almonds_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_almonds_100g.jpg"
+      ]
+    },
+    {
+      "id": 107,
+      "slug": "salted-walnuts-100g",
+      "category_id": 9,
+      "trade_type": "export",
+      "name_ar": "عين جمل مملح (100 جم)",
+      "name_en": "Salted Walnuts 100g",
+      "tag_ar": "مملح قليلاً ومحمص فاخر",
+      "tag_en": "Lightly Salted, Premium Roasted",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_salted_walnuts_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_walnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": 108,
+      "slug": "salted-hazelnuts-100g",
+      "category_id": 9,
+      "trade_type": "export",
+      "name_ar": "بندق مملح (100 جم)",
+      "name_en": "Salted Hazelnuts 100g",
+      "tag_ar": "مملح قليلاً ومحمص فاخر",
+      "tag_en": "Lightly Salted, Premium Roasted",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_salted_hazelnuts_100g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_salted_hazelnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": 109,
+      "slug": "frozen-potato-fingers-straight-2-5kg",
+      "category_id": 10,
+      "trade_type": "export",
+      "name_ar": "أصابع بطاطس سادة نص مقلية مجمدة (2.5 كجم)",
+      "name_en": "Frozen Potato Fingers Straight Cut - Half Fried 2.5kg",
+      "tag_ar": "أصابع سادة نصف مقلية - مجمدة طازجة",
+      "tag_en": "Straight Cut, Freshly Frozen",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": 110,
+      "slug": "frozen-potato-fingers-crinkle-2-5kg",
+      "category_id": 10,
+      "trade_type": "export",
+      "name_ar": "أصابع بطاطس مضلع نص مقلية مجمدة (2.5 كجم)",
+      "name_en": "Frozen Potato Fingers Crinkle Cut - Half Fried 2.5kg",
+      "tag_ar": "أصابع مضلعة نصف مقلية - مجمدة طازجة",
+      "tag_en": "Crinkle Cut, Freshly Frozen",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": 111,
+      "slug": "oranges-5kg",
+      "category_id": 11,
+      "trade_type": "export",
+      "name_ar": "برتقال مصري فاخر (5 كجم)",
+      "name_en": "Premium Egyptian Oranges 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_oranges_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": 112,
+      "slug": "sukkari-oranges-5kg",
+      "category_id": 11,
+      "trade_type": "export",
+      "name_ar": "برتقال سكري (5 كجم)",
+      "name_en": "Sukkari Oranges 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_sukkari_oranges_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_sukkari_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": 113,
+      "slug": "zebda-mangoes-5kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "مانجو زبدية (5 كجم)",
+      "name_en": "Zebda Mangoes 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_mangoes_yellow_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_mangoes_yellow_5kg.jpg"
+      ]
+    },
+    {
+      "id": 114,
+      "slug": "keitt-mangoes-5kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "مانجو كيت (5 كجم)",
+      "name_en": "Keitt Mangoes 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_mangoes_green_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_mangoes_green_5kg.jpg"
+      ]
+    },
+    {
+      "id": 115,
+      "slug": "naoumi-mangoes-5kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "مانجو ناعومي (5 كجم)",
+      "name_en": "Naoumi Mangoes 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_mangoes_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_mangoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": 116,
+      "slug": "baladi-mandarins-5kg",
+      "category_id": 11,
+      "trade_type": "export",
+      "name_ar": "يوسفي بلدي مصري (5 كجم)",
+      "name_en": "Egyptian Baladi Mandarins 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_baladi_mandarins_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_baladi_mandarins_5kg.jpg"
+      ]
+    },
+    {
+      "id": 117,
+      "slug": "frozen-avocado-chunks-400g",
+      "category_id": 4,
+      "trade_type": "export",
+      "name_ar": "أفوكادو مقطع مجمد (400 جم)",
+      "name_en": "Frozen Avocado Chunks 400g",
+      "tag_ar": "جودة ممتازة - تجميد طازج",
+      "tag_en": "Premium Quality - Freshly Frozen",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg"
+      ]
+    },
+    {
+      "id": 118,
+      "slug": "frozen-taro-cubes-400g",
+      "category_id": 5,
+      "trade_type": "export",
+      "name_ar": "قلقاس مكعبات مجمد (400 جم)",
+      "name_en": "Frozen Taro Cubes 400g",
+      "tag_ar": "جودة ممتازة - تجميد طازج",
+      "tag_en": "Premium Quality - Freshly Frozen",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_frozen_taro_cubes_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_taro_cubes_400g.jpg"
+      ]
+    },
+    {
+      "id": 119,
+      "slug": "frozen-falafel-rounds-400g",
+      "category_id": 5,
+      "trade_type": "export",
+      "name_ar": "فلافل مجمدة (400 جم)",
+      "name_en": "Frozen Falafel Rounds 400g",
+      "tag_ar": "جودة ممتازة - تجميد طازج",
+      "tag_en": "Premium Quality - Freshly Frozen",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg"
+      ]
+    },
+    {
+      "id": 120,
+      "slug": "fresh-sweet-potatoes-5kg",
+      "category_id": 2,
+      "trade_type": "export",
+      "name_ar": "بطاطا حلوة طازجة (5 كجم)",
+      "name_en": "Fresh Sweet Potatoes 5kg",
+      "tag_ar": "جودة ممتازة - جودة تصدير",
+      "tag_en": "Premium Quality - Export Grade",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_sweet_potatoes_5kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_sweet_potatoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": 121,
+      "slug": "fresh-prime-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب برايم طازج (1 كجم)",
+      "name_en": "Fresh Prime Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_prime_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_prime_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": 122,
+      "slug": "fresh-crimson-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب كريمسمون طازج (1 كجم)",
+      "name_en": "Fresh Crimson Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_crimson_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_crimson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": 123,
+      "slug": "fresh-flame-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب فليم طازج (1 كجم)",
+      "name_en": "Fresh Flame Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_flame_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_flame_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": 124,
+      "slug": "fresh-thompson-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب طومسون طازج (1 كجم)",
+      "name_en": "Fresh Thompson Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_thompson_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_thompson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": 125,
+      "slug": "fresh-superior-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب سوبيريور طازج (1 كجم)",
+      "name_en": "Fresh Superior Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_superior_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_superior_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": 126,
+      "slug": "fresh-autumn-royal-grapes-1kg",
+      "category_id": 1,
+      "trade_type": "export",
+      "name_ar": "عنب أوتم رويال طازج (1 كجم)",
+      "name_en": "Fresh Autumn Royal Grapes 1kg",
+      "tag_ar": "جودة تصدير ممتازة",
+      "tag_en": "Premium Export Quality",
+      "variety_ar": "كركديه أسواني لوز (زهور كاملة)، كركديه مقطع TBC",
+      "variety_en": "Whole Aswan Calyces (Grade A), Sifted Cut (TBC)",
+      "season_ar": "نوفمبر - يونيو (متوافر طوال العام)",
+      "season_en": "November - June (Year-Round Availability)",
+      "packaging_ar": "كراتين تصدير 10 كجم و 12 كجم، أو أكياس بولي بروبلين 20 كجم",
+      "packaging_en": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
+      "image_url": "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg",
+      "is_featured": 1,
+      "is_active": 1,
+      "images": [
+        "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg"
+      ]
     }
   ],
   "inquiries": [],
