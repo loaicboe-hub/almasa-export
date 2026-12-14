@@ -3126,6 +3126,8 @@ html[dir="ltr"] .nav-dropdown-item:hover {
   border-radius: 20px;
   backdrop-filter: blur(8px);
   z-index: 4;
+  direction: ltr;
+  unicode-bidi: isolate;
 }
 [dir="rtl"] .modal-gallery-index-badge {
   right: auto;

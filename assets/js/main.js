@@ -1342,7 +1342,7 @@ function openProductSpecsModal(productId) {
           ${images.length > 1 ? `
             <button class="modal-gallery-arrow prev" id="modalGalleryPrev" aria-label="Previous image">‹</button>
             <button class="modal-gallery-arrow next" id="modalGalleryNext" aria-label="Next image">›</button>
-            <div class="modal-gallery-index-badge" id="modalGalleryIndex">1 / ${images.length}</div>
+            <div class="modal-gallery-index-badge" id="modalGalleryIndex" dir="ltr">1 / ${images.length}</div>
           ` : ''}
         </div>
         ${images.length > 1 ? `

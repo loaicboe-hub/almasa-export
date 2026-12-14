@@ -3129,6 +3129,14 @@ app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
 
+// Friendly 404 for anything that did not match a route or a static file
+app.use((req, res) => {
+  if (req.path.startsWith('/api/')) {
+    return res.status(404).json({ success: false, message: 'Not found' });
+  }
+  res.status(404).sendFile(path.join(__dirname, '404.html'));
+});
+
 // Launch server & initialize DB
 if (require.main === module) {
   app.listen(PORT, async () => {
