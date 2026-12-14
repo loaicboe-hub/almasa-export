@@ -105,12 +105,12 @@
       "season_en": "January - May",
       "packaging_ar": "كرتونة تلسكوبية 15 كجم، كرتونة مفتوحة 8 كجم، Bins 500 كجم",
       "packaging_en": "15kg Telescopic Carton, 8kg Open Top, 500kg Bins",
-      "image_url": "assets/images/products/fresh_valencia_orange.jpg",
+      "image_url": "assets/images/products/almasa_valencia_orange_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_valencia_orange.jpg",
         "assets/images/products/almasa_valencia_orange_400g.jpg",
+        "assets/images/products/fresh_valencia_orange.jpg",
         "assets/images/products/fresh_navel_orange.jpg",
         "assets/images/products/fresh_summer_orange.jpg",
         "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -187,12 +187,12 @@
       "season_en": "May - September",
       "packaging_ar": "أكياس حمل 500 جم أو عبوات 500 جم داخل كرتون 4.5 كجم و 5 كجم",
       "packaging_en": "500g Carry Bags / Punnets in 4.5kg / 5kg Cartons",
-      "image_url": "assets/images/products/fresh_grapes.jpg",
+      "image_url": "assets/images/products/almasa_fresh_grapes_500g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_grapes.jpg",
         "assets/images/products/almasa_fresh_grapes_500g.jpg",
+        "assets/images/products/fresh_grapes.jpg",
         "assets/images/grapes.jpg"
       ]
     },
@@ -240,12 +240,12 @@
       "season_en": "February - May",
       "packaging_ar": "كرتون 15 كجم، أكياس شبكية 1-2 كجم",
       "packaging_en": "15kg Telescopic Cartons, 1-2kg Net Bags",
-      "image_url": "assets/images/products/fresh_summer_orange.jpg",
+      "image_url": "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_summer_orange.jpg",
         "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
+        "assets/images/products/fresh_summer_orange.jpg",
         "assets/images/products/fresh_valencia_orange.jpg",
         "assets/images/products/fresh_navel_orange.jpg",
         "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -297,12 +297,12 @@
       "season_en": "July - November",
       "packaging_ar": "كرتون تصدير مسطح 4 كجم و 5 كجم (6-12 حبة)",
       "packaging_en": "4kg & 5kg Open Top Cartons (Counts 6-12)",
-      "image_url": "assets/images/products/fresh_mango.jpg",
+      "image_url": "assets/images/products/almasa_fresh_mango_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_mango.jpg",
         "assets/images/products/almasa_fresh_mango_400g.jpg",
+        "assets/images/products/fresh_mango.jpg",
         "assets/images/products/frozen_mango.jpg"
       ],
       "category_slug": "fresh-fruits",
@@ -324,12 +324,12 @@
       "season_en": "January - May",
       "packaging_ar": "عبوات كلير شيل 125 جم (12 عبوة في كرتون 1.5 كجم)",
       "packaging_en": "125g Clamshells (12 punnets / 1.5kg Master Box)",
-      "image_url": "assets/images/products/fresh_blueberries.jpg",
+      "image_url": "assets/images/products/almasa_fresh_blueberries_125g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_blueberries.jpg",
-        "assets/images/products/almasa_fresh_blueberries_125g.jpg"
+        "assets/images/products/almasa_fresh_blueberries_125g.jpg",
+        "assets/images/products/fresh_blueberries.jpg"
       ],
       "category_slug": "fresh-fruits",
       "category_name_ar": "فواكه طازجة",
@@ -350,12 +350,12 @@
       "season_en": "February - June",
       "packaging_ar": "عبوات 125 جم داخل كرتون 1.5 كجم",
       "packaging_en": "125g Clamshells (12x125g / 1.5kg Master Box)",
-      "image_url": "assets/images/products/fresh_blackberries.jpg",
+      "image_url": "assets/images/products/almasa_fresh_blackberries_125g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_blackberries.jpg",
-        "assets/images/products/almasa_fresh_blackberries_125g.jpg"
+        "assets/images/products/almasa_fresh_blackberries_125g.jpg",
+        "assets/images/products/fresh_blackberries.jpg"
       ],
       "category_slug": "fresh-fruits",
       "category_name_ar": "فواكه طازجة",
@@ -376,12 +376,12 @@
       "season_en": "January - May",
       "packaging_ar": "عبوات 125 جم داخل كرتون 1.5 كجم",
       "packaging_en": "125g Clamshells (12x125g / 1.5kg Master Box)",
-      "image_url": "assets/images/products/fresh_raspberries.jpg",
+      "image_url": "assets/images/products/almasa_fresh_raspberries_125g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_raspberries.jpg",
-        "assets/images/products/almasa_fresh_raspberries_125g.jpg"
+        "assets/images/products/almasa_fresh_raspberries_125g.jpg",
+        "assets/images/products/fresh_raspberries.jpg"
       ],
       "category_slug": "fresh-fruits",
       "category_name_ar": "فواكه طازجة",
@@ -424,12 +424,12 @@
       "season_en": "April - July",
       "packaging_ar": "كرتون صف واحد 4 و 5 كجم ببيوت فوم حامية",
       "packaging_en": "4kg & 5kg Single Layer Cartons with Foam Trays",
-      "image_url": "assets/images/products/fresh_peaches.jpg",
+      "image_url": "assets/images/products/almasa_fresh_peaches_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_peaches.jpg",
-        "assets/images/products/almasa_fresh_peaches_400g.jpg"
+        "assets/images/products/almasa_fresh_peaches_400g.jpg",
+        "assets/images/products/fresh_peaches.jpg"
       ]
     },
     {
@@ -447,12 +447,12 @@
       "season_en": "August - November",
       "packaging_ar": "كرتون تصدير 4 كجم و 5 كجم",
       "packaging_en": "4kg & 5kg Telescopic Cartons",
-      "image_url": "assets/images/products/fresh_guava.jpg",
+      "image_url": "assets/images/products/almasa_fresh_guava_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_guava.jpg",
-        "assets/images/products/almasa_fresh_guava_400g.jpg"
+        "assets/images/products/almasa_fresh_guava_400g.jpg",
+        "assets/images/products/fresh_guava.jpg"
       ]
     },
     {
@@ -470,12 +470,12 @@
       "season_en": "Year-Round (Peak Aug - Dec)",
       "packaging_ar": "كرتون 4.5 كجم و 5 كجم، أكياس شبكية",
       "packaging_en": "4.5kg & 5kg Export Cartons, Net Bags",
-      "image_url": "assets/images/products/fresh_lime.jpg",
+      "image_url": "assets/images/products/almasa_fresh_lime_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_lime.jpg",
-        "assets/images/products/almasa_fresh_lime_400g.jpg"
+        "assets/images/products/almasa_fresh_lime_400g.jpg",
+        "assets/images/products/fresh_lime.jpg"
       ]
     },
     {
@@ -493,12 +493,12 @@
       "season_en": "November - April",
       "packaging_ar": "كرتون تلسكوبي 15 كجم ومفتوح 8 كجم",
       "packaging_en": "15kg Telescopic & 8kg Open Top Cartons",
-      "image_url": "assets/images/products/fresh_eureka_lemon.jpg",
+      "image_url": "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_eureka_lemon.jpg",
-        "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg"
+        "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
+        "assets/images/products/fresh_eureka_lemon.jpg"
       ]
     },
     {
@@ -538,15 +538,15 @@
       "season_en": "April - October",
       "packaging_ar": "كرتون تصدير 5 كجم مسطح مهوى",
       "packaging_en": "5kg Ventilated Export Cartons",
-      "image_url": "assets/images/products/fresh_cantaloupe.jpg",
+      "image_url": "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "category_slug": "fresh-fruits",
       "category_name_ar": "فواكه طازجة",
       "category_name_en": "Fresh Fruits",
       "images": [
-        "assets/images/products/fresh_cantaloupe.jpg",
-        "assets/images/products/almasa_fresh_cantaloupe_400g.jpg"
+        "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
+        "assets/images/products/fresh_cantaloupe.jpg"
       ]
     },
     {
@@ -613,12 +613,12 @@
       "season_en": "October - May",
       "packaging_ar": "كرتون تصدير 5 كجم متين، عبوات فلو-باك 500 جم",
       "packaging_en": "5kg Telescopic Export Cartons, 500g Flow-Packs",
-      "image_url": "assets/images/products/fresh_bell_peppers.jpg",
+      "image_url": "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_bell_peppers.jpg",
-        "assets/images/products/almasa_fresh_bell_peppers_500g.jpg"
+        "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
+        "assets/images/products/fresh_bell_peppers.jpg"
       ]
     },
     {
@@ -659,12 +659,12 @@
       "season_en": "October - May",
       "packaging_ar": "كرتون 4 كجم و 5 كجم، أكياس ميكرو-بيرفوريتيد 500 جم",
       "packaging_en": "4kg & 5kg Cartons, 500g Micro-perforated Polybags",
-      "image_url": "assets/images/products/fresh_green_beans.jpg",
+      "image_url": "assets/images/products/almasa_fresh_green_beans_500g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_green_beans.jpg",
-        "assets/images/products/almasa_fresh_green_beans_500g.jpg"
+        "assets/images/products/almasa_fresh_green_beans_500g.jpg",
+        "assets/images/products/fresh_green_beans.jpg"
       ]
     },
     {
@@ -682,12 +682,12 @@
       "season_en": "December - April",
       "packaging_ar": "كرتون 4 و 5 كجم، صناديق بلاستيكية مهواة",
       "packaging_en": "4kg & 5kg Export Boxes, Plastic Crates",
-      "image_url": "assets/images/products/fresh_green_peas.jpg",
+      "image_url": "assets/images/products/almasa_fresh_green_peas_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_green_peas.jpg",
-        "assets/images/products/almasa_fresh_green_peas_400g.jpg"
+        "assets/images/products/almasa_fresh_green_peas_400g.jpg",
+        "assets/images/products/fresh_green_peas.jpg"
       ]
     },
     {
@@ -728,12 +728,12 @@
       "season_en": "November - May",
       "packaging_ar": "أجولة شبكية 15-20 كجم، صناديق خشبية وبلاستيكية أو كراتين",
       "packaging_en": "15-20kg Mesh Bags, Wooden/Plastic Bins",
-      "image_url": "assets/images/products/fresh_cabbage.jpg",
+      "image_url": "assets/images/products/almasa_fresh_cabbage_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_cabbage.jpg",
-        "assets/images/products/almasa_fresh_cabbage_400g.jpg"
+        "assets/images/products/almasa_fresh_cabbage_400g.jpg",
+        "assets/images/products/fresh_cabbage.jpg"
       ]
     },
     {
@@ -773,12 +773,12 @@
       "season_en": "Year-Round Supply (Harvest Nov - May)",
       "packaging_ar": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم صب باليتية",
       "packaging_en": "400g, 1kg, 2.5kg Polybags / 10kg Bulk Master Cartons",
-      "image_url": "assets/images/products/frozen_strawberries.jpg",
+      "image_url": "assets/images/products/almasa_frozen_strawberries_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_strawberries.jpg",
-        "assets/images/products/almasa_frozen_strawberries_400g.jpg"
+        "assets/images/products/almasa_frozen_strawberries_400g.jpg",
+        "assets/images/products/frozen_strawberries.jpg"
       ],
       "category_slug": "frozen-fruits",
       "category_name_ar": "فواكه مجمدة",
@@ -799,12 +799,12 @@
       "season_en": "Year-Round Supply (Harvest Jul - Nov)",
       "packaging_ar": "أكياس 1 كجم، 2.5 كجم، كراتين تصدير 10 كجم وبطانات غذائية",
       "packaging_en": "1kg, 2.5kg Polybags / 10kg Industrial Cartons with Food-grade Liners",
-      "image_url": "assets/images/products/frozen_mango.jpg",
+      "image_url": "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_mango.jpg",
-        "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg"
+        "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
+        "assets/images/products/frozen_mango.jpg"
       ]
     },
     {
@@ -822,12 +822,12 @@
       "season_en": "Year-Round Supply (Harvest Aug - Nov)",
       "packaging_ar": "أكياس 1 كجم، 2.5 كجم، كراتين 10 كجم وبراميل 200 كجم للعصائر",
       "packaging_en": "1kg, 2.5kg Bags / 10kg Cartons / 200kg Aseptic Drums for Juices",
-      "image_url": "assets/images/products/frozen_guava.jpg",
+      "image_url": "assets/images/products/almasa_frozen_guava_1kg.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_guava.jpg",
-        "assets/images/products/almasa_frozen_guava_1kg.jpg"
+        "assets/images/products/almasa_frozen_guava_1kg.jpg",
+        "assets/images/products/frozen_guava.jpg"
       ]
     },
     {
@@ -867,12 +867,12 @@
       "season_en": "Year-Round Supply (Harvest Apr - Jul)",
       "packaging_ar": "أكياس 1 كجم، 2.5 كجم، كراتين 10 كجم للصناعات الغذائية",
       "packaging_en": "1kg, 2.5kg Bags / 10kg Master Cartons with inner polyethylene",
-      "image_url": "assets/images/products/frozen_peaches.jpg",
+      "image_url": "assets/images/products/almasa_frozen_peaches_1kg.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_peaches.jpg",
-        "assets/images/products/almasa_frozen_peaches_1kg.jpg"
+        "assets/images/products/almasa_frozen_peaches_1kg.jpg",
+        "assets/images/products/frozen_peaches.jpg"
       ]
     },
     {
@@ -890,12 +890,12 @@
       "season_en": "Year-Round Supply (Harvest Sep - Jan)",
       "packaging_ar": "أكياس 500 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم معقمة",
       "packaging_en": "500g, 1kg, 2.5kg Bags / 10kg Master Box / Palletized",
-      "image_url": "assets/images/products/frozen_pomegranate.jpg",
+      "image_url": "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_pomegranate.jpg",
-        "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg"
+        "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
+        "assets/images/products/frozen_pomegranate.jpg"
       ]
     },
     {
@@ -913,12 +913,12 @@
       "season_en": "June - December",
       "packaging_ar": "كرتون تصدير 4 كجم أو 5 كجم مفروش بالفوم لحماية الحراشف",
       "packaging_en": "4kg / 5kg export carton with protective foam nets",
-      "image_url": "assets/images/products/fresh_dragon_fruit.jpg",
+      "image_url": "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_dragon_fruit.jpg",
-        "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg"
+        "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
+        "assets/images/products/fresh_dragon_fruit.jpg"
       ]
     },
     {
@@ -936,12 +936,12 @@
       "season_en": "July - February",
       "packaging_ar": "كرتون تلسكوبي تصدير 2 كجم و 2.5 كجم مع فواصل ورقية",
       "packaging_en": "2kg & 2.5kg export cartons with partitioned cell trays",
-      "image_url": "assets/images/products/fresh_passion_fruit.jpg",
+      "image_url": "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_passion_fruit.jpg",
-        "assets/images/products/almasa_fresh_passion_fruit_400g.jpg"
+        "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
+        "assets/images/products/fresh_passion_fruit.jpg"
       ]
     },
     {
@@ -959,12 +959,12 @@
       "season_en": "June - August",
       "packaging_ar": "كرتونات مبردة 2 كجم و 4 كجم أو سلال شفافة 500 جم",
       "packaging_en": "2kg & 4kg ventilated cartons or 500g transparent clamshells",
-      "image_url": "assets/images/products/fresh_lychee.jpg",
+      "image_url": "assets/images/products/almasa_fresh_lychee_500g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_lychee.jpg",
-        "assets/images/products/almasa_fresh_lychee_500g.jpg"
+        "assets/images/products/almasa_fresh_lychee_500g.jpg",
+        "assets/images/products/fresh_lychee.jpg"
       ]
     },
     {
@@ -982,12 +982,12 @@
       "season_en": "Year-Round (Peak: September - May)",
       "packaging_ar": "كرتون تصدير مقوى 4.5 كجم و 5 كجم مع أكمام شبكية",
       "packaging_en": "4.5kg & 5kg heavy-duty cartons with protective mesh socks",
-      "image_url": "assets/images/products/fresh_papaya.jpg",
+      "image_url": "assets/images/products/almasa_fresh_papaya_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_papaya.jpg",
-        "assets/images/products/almasa_fresh_papaya_400g.jpg"
+        "assets/images/products/almasa_fresh_papaya_400g.jpg",
+        "assets/images/products/fresh_papaya.jpg"
       ]
     },
     {
@@ -1027,12 +1027,12 @@
       "season_en": "Year-Round",
       "packaging_ar": "كرتون عمودي/أفقي مقوى 12 كجم مع فواصل حماية التاج",
       "packaging_en": "12kg heavy-duty upright cartons with crown dividers",
-      "image_url": "assets/images/products/fresh_pineapple.jpg",
+      "image_url": "assets/images/products/almasa_fresh_pineapple_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/fresh_pineapple.jpg",
-        "assets/images/products/almasa_fresh_pineapple_400g.jpg"
+        "assets/images/products/almasa_fresh_pineapple_400g.jpg",
+        "assets/images/products/fresh_pineapple.jpg"
       ]
     },
     {
@@ -1727,12 +1727,12 @@
       "season_en": "Available Year-Round",
       "packaging_ar": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
       "packaging_en": "400g, 1kg, 2.5kg Bags / 10kg Master Box",
-      "image_url": "assets/images/products/frozen_peas_carrots.jpg",
+      "image_url": "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
       "is_featured": 1,
       "is_active": 1,
       "images": [
-        "assets/images/products/frozen_peas_carrots.jpg",
-        "assets/images/products/almasa_frozen_peas_carrots_400g.jpg"
+        "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
+        "assets/images/products/frozen_peas_carrots.jpg"
       ]
     },
     {

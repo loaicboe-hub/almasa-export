@@ -208,7 +208,7 @@ var ALMASA_DATA = {
         "name": "برتقال فالنسيا مصري للتصدير",
         "category": "citrus",
         "categoryName": "موالح",
-        "image": "assets/images/products/fresh_valencia_orange.jpg",
+        "image": "assets/images/products/almasa_valencia_orange_400g.jpg",
         "badge": "الأكثر طلباً عالمياً",
         "season": "يناير - مايو",
         "origin": "مصر (وادي النطرون والبحيرة)",
@@ -218,8 +218,8 @@ var ALMASA_DATA = {
         "specs": "نسبة عصير 45%+، بركس 11°+، قشرة ملساء ذهبية متماسكة، أطول فترة صلاحية شحن بحري بين أصناف الموالح.",
         "description": "الأكثر طلباً عالمياً",
         "images": [
-          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/almasa_valencia_orange_400g.jpg",
+          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -272,7 +272,7 @@ var ALMASA_DATA = {
         "name": "عنب مائدة مصري بدون بذور",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_grapes.jpg",
+        "image": "assets/images/products/almasa_fresh_grapes_500g.jpg",
         "badge": "أصناف سوبريور وفليم",
         "season": "مايو - سبتمبر",
         "origin": "مصر (مزارع الشركة الصحراوية)",
@@ -282,8 +282,8 @@ var ALMASA_DATA = {
         "specs": "عناقيد متماسكة مخروطية الشكل، حبات مقرمشة بنسبة سكريات عالية بركس 16-18°، مغطاة بشمع الحفظ الطبيعي.",
         "description": "أصناف سوبريور وفليم",
         "images": [
-          "assets/images/products/fresh_grapes.jpg",
           "assets/images/products/almasa_fresh_grapes_500g.jpg",
+          "assets/images/products/fresh_grapes.jpg",
           "assets/images/grapes.jpg"
         ]
       },
@@ -316,7 +316,7 @@ var ALMASA_DATA = {
         "name": "برتقال صيفي مصري",
         "category": "citrus",
         "categoryName": "موالح",
-        "image": "assets/images/products/fresh_summer_orange.jpg",
+        "image": "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
         "badge": "عصارة وفيرة وجودة تصدير",
         "season": "فبراير - مايو",
         "origin": "مصر (أراضي الاستصلاح الحديثة)",
@@ -326,8 +326,8 @@ var ALMASA_DATA = {
         "specs": "نسبة عصير مرتفعة تتجاوز 48%، حموضة متوازنة مع سكرية ناعمة، ممتاز للمائدة ومصانع العصائر العالمية.",
         "description": "عصارة وفيرة وجودة تصدير",
         "images": [
-          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
+          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -364,7 +364,7 @@ var ALMASA_DATA = {
         "name": "مانجو طازجة مصرية فاخرة",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_mango.jpg",
+        "image": "assets/images/products/almasa_fresh_mango_400g.jpg",
         "badge": "نخب أول خالي من الألياف",
         "season": "يوليو - نوفمبر",
         "origin": "مصر (الإسماعيلية ومزارع الشركة)",
@@ -374,8 +374,8 @@ var ALMASA_DATA = {
         "specs": "ثمار ناعمة خالية من الألياف، لون جذاب (أحمر، ذهبي، أخضر)، بركس 15-18°، عطر استوائي ساحر ونكهة سكرية غنية.",
         "description": "نخب أول خالي من الألياف",
         "images": [
-          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/almasa_fresh_mango_400g.jpg",
+          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/frozen_mango.jpg"
         ]
       },
@@ -385,7 +385,7 @@ var ALMASA_DATA = {
         "name": "توت أزرق طازج فاخر (بلو بيري)",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_blueberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blueberries_125g.jpg",
         "badge": "سوبر فود غني بمضادات الأكسدة",
         "season": "يناير - مايو",
         "origin": "مصر (البيوت المحمية الحديثة)",
@@ -395,8 +395,8 @@ var ALMASA_DATA = {
         "specs": "حبات صلبة زرقاء داكنة مغطاة بطبقة البلوم الشمعية الطبيعية، نكهة سكرية معتدلة وقيمة غذائية فائقة.",
         "description": "سوبر فود غني بمضادات الأكسدة",
         "images": [
-          "assets/images/products/fresh_blueberries.jpg",
-          "assets/images/products/almasa_fresh_blueberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blueberries_125g.jpg",
+          "assets/images/products/fresh_blueberries.jpg"
         ]
       },
       {
@@ -405,7 +405,7 @@ var ALMASA_DATA = {
         "name": "توت أسود وعليق طازج (بلاك بيري)",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_blackberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blackberries_125g.jpg",
         "badge": "حبات براقة وقوام لحمي ممتلئ",
         "season": "فبراير - يونيو",
         "origin": "مصر",
@@ -415,8 +415,8 @@ var ALMASA_DATA = {
         "specs": "حبات لامعة بلون أسود فحمي نضر، قوام لحمي متماسك خالي من الرطوبة الزائدة، طعم سكري منعش.",
         "description": "حبات براقة وقوام لحمي ممتلئ",
         "images": [
-          "assets/images/products/fresh_blackberries.jpg",
-          "assets/images/products/almasa_fresh_blackberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blackberries_125g.jpg",
+          "assets/images/products/fresh_blackberries.jpg"
         ]
       },
       {
@@ -425,7 +425,7 @@ var ALMASA_DATA = {
         "name": "توت أحمر طازج (راسبيري)",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_raspberries.jpg",
+        "image": "assets/images/products/almasa_fresh_raspberries_125g.jpg",
         "badge": "حبات مخملية حمراء ياقوتية",
         "season": "يناير - مايو",
         "origin": "مصر",
@@ -435,8 +435,8 @@ var ALMASA_DATA = {
         "specs": "لون أحمر قاني مخملي، ثمار طرية متماسكة غير مضغوطة، نكهة عطرية فائقة ونقاء تام.",
         "description": "حبات مخملية حمراء ياقوتية",
         "images": [
-          "assets/images/products/fresh_raspberries.jpg",
-          "assets/images/products/almasa_fresh_raspberries_125g.jpg"
+          "assets/images/products/almasa_fresh_raspberries_125g.jpg",
+          "assets/images/products/fresh_raspberries.jpg"
         ]
       },
       {
@@ -464,7 +464,7 @@ var ALMASA_DATA = {
         "name": "خوخ سكري وفلوريدا طازج",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_peaches.jpg",
+        "image": "assets/images/products/almasa_fresh_peaches_400g.jpg",
         "badge": "حبات مخملية ورائحة فواحة",
         "season": "أبريل - يوليو",
         "origin": "مصر (أراضي الاستصلاح وسيناء)",
@@ -474,8 +474,8 @@ var ALMASA_DATA = {
         "specs": "قشرة مخملية ناعمة بتوشيحات حمراء وذهبية، لب عصيري سكري متماسك، معبأ بعناية لمنع أي احتكاك.",
         "description": "حبات مخملية ورائحة فواحة",
         "images": [
-          "assets/images/products/fresh_peaches.jpg",
-          "assets/images/products/almasa_fresh_peaches_400g.jpg"
+          "assets/images/products/almasa_fresh_peaches_400g.jpg",
+          "assets/images/products/fresh_peaches.jpg"
         ]
       },
       {
@@ -484,7 +484,7 @@ var ALMASA_DATA = {
         "name": "جوافة بناتي بيضاء طازجة",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_guava.jpg",
+        "image": "assets/images/products/almasa_fresh_guava_400g.jpg",
         "badge": "رائحة عطرية نفاذة ومذاق سكري",
         "season": "أغسطس - نوفمبر",
         "origin": "مصر (البحيرة ومزارع الدلتا)",
@@ -494,8 +494,8 @@ var ALMASA_DATA = {
         "specs": "جوافة بناتي بيضاء قليلة البذور، قشرة صفراء فاتحة متماسكة، غنية جداً بفيتامين C وتتميز برائحتها الاستوائية القوية.",
         "description": "رائحة عطرية نفاذة ومذاق سكري",
         "images": [
-          "assets/images/products/fresh_guava.jpg",
-          "assets/images/products/almasa_fresh_guava_400g.jpg"
+          "assets/images/products/almasa_fresh_guava_400g.jpg",
+          "assets/images/products/fresh_guava.jpg"
         ]
       },
       {
@@ -504,7 +504,7 @@ var ALMASA_DATA = {
         "name": "ليمون بلدي مصري (لايم أخضر وأصفر)",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_lime.jpg",
+        "image": "assets/images/products/almasa_fresh_lime_400g.jpg",
         "badge": "عصارة وفيرة وزيوت عطرية فائقة",
         "season": "متوفر طوال العام (ذروة أغسطس - ديسمبر)",
         "origin": "مصر (الشرقية والبحيرة والدلتا)",
@@ -514,8 +514,8 @@ var ALMASA_DATA = {
         "specs": "ليمون بنزهير حامضي عالي الزيوت الطيارة، قشرة رقيقة ناعمة، عصيرية مركزة ونكهة لاذعة منعشة لا تضاهى.",
         "description": "عصارة وفيرة وزيوت عطرية فائقة",
         "images": [
-          "assets/images/products/fresh_lime.jpg",
-          "assets/images/products/almasa_fresh_lime_400g.jpg"
+          "assets/images/products/almasa_fresh_lime_400g.jpg",
+          "assets/images/products/fresh_lime.jpg"
         ]
       },
       {
@@ -524,7 +524,7 @@ var ALMASA_DATA = {
         "name": "ليمون أضاليا يوريكا مصري",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_eureka_lemon.jpg",
+        "image": "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
         "badge": "لون أصفر ذهبي وشكل بيضاوي مثالي",
         "season": "نوفمبر - أبريل",
         "origin": "مصر (مزارع النوبارية والصالحية)",
@@ -534,8 +534,8 @@ var ALMASA_DATA = {
         "specs": "شكل بيضاوي أنيق وحلمة بارزة، قشرة صفراء براقة سميكة، نسبة عصير 35%+ بدون بذور تقريباً، قدرة حفظ ممتازة.",
         "description": "لون أصفر ذهبي وشكل بيضاوي مثالي",
         "images": [
-          "assets/images/products/fresh_eureka_lemon.jpg",
-          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg"
+          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
+          "assets/images/products/fresh_eureka_lemon.jpg"
         ]
       },
       {
@@ -563,7 +563,7 @@ var ALMASA_DATA = {
         "name": "كانتلوب وشمام أناناس مصري",
         "category": "fresh-fruits",
         "categoryName": "فواكه طازجة",
-        "image": "assets/images/products/fresh_cantaloupe.jpg",
+        "image": "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
         "badge": "شبكة قشرية متناسقة ولحم سكري عطر",
         "season": "أبريل - أكتوبر",
         "origin": "مصر (الإسماعيلية والبحيرة)",
@@ -573,8 +573,8 @@ var ALMASA_DATA = {
         "specs": "أصناف جاليا وشارنتيز وكانتلوب، شبكة خشنة متجانسة، لب برتقالي وأخضر فاقع الحلاوة والرائحة الزكية.",
         "description": "شبكة قشرية متناسقة ولحم سكري عطر",
         "images": [
-          "assets/images/products/fresh_cantaloupe.jpg",
-          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg"
+          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
+          "assets/images/products/fresh_cantaloupe.jpg"
         ]
       },
       {
@@ -623,7 +623,7 @@ var ALMASA_DATA = {
         "name": "فلفل ألوان صبي ومحمي (أحمر، أصفر، برتقالي)",
         "category": "fresh-veg",
         "categoryName": "خضروات طازجة",
-        "image": "assets/images/products/fresh_bell_peppers.jpg",
+        "image": "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
         "badge": "زراعات محمية فائقة الجودة",
         "season": "أكتوبر - مايو",
         "origin": "مصر (مزارع الصوب الحديثة بالنوبارية والإسماعيلية)",
@@ -633,8 +633,8 @@ var ALMASA_DATA = {
         "specs": "جدار لحمي سميك عالي القرمشة واللمعان، خالي من الندب والإصابات الحشرية، مفرز بأحدث تقنيات الفرز.",
         "description": "زراعات محمية فائقة الجودة",
         "images": [
-          "assets/images/products/fresh_bell_peppers.jpg",
-          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg"
+          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
+          "assets/images/products/fresh_bell_peppers.jpg"
         ]
       },
       {
@@ -663,7 +663,7 @@ var ALMASA_DATA = {
         "name": "فاصوليا خضراء رفيعة فاخرة (فاين واكسترا فاين)",
         "category": "fresh-veg",
         "categoryName": "خضروات طازجة",
-        "image": "assets/images/products/fresh_green_beans.jpg",
+        "image": "assets/images/products/almasa_fresh_green_beans_500g.jpg",
         "badge": "قرون مستقيمة طازجة",
         "season": "أكتوبر - مايو",
         "origin": "مصر (مزارع وادي النطرون والدلتا)",
@@ -673,8 +673,8 @@ var ALMASA_DATA = {
         "specs": "قرون خضراء ناعمة خالية من الخيوط والألياف، مقطوفة يدوياً بعناية ومبردة مائياً فورياً Hydro-cooling.",
         "description": "قرون مستقيمة طازجة",
         "images": [
-          "assets/images/products/fresh_green_beans.jpg",
-          "assets/images/products/almasa_fresh_green_beans_500g.jpg"
+          "assets/images/products/almasa_fresh_green_beans_500g.jpg",
+          "assets/images/products/fresh_green_beans.jpg"
         ]
       },
       {
@@ -683,7 +683,7 @@ var ALMASA_DATA = {
         "name": "بسلة خضراء طازجة (قرون وحبوب)",
         "category": "fresh-veg",
         "categoryName": "خضروات طازجة",
-        "image": "assets/images/products/fresh_green_peas.jpg",
+        "image": "assets/images/products/almasa_fresh_green_peas_400g.jpg",
         "badge": "حبات سكرية ممتلئة",
         "season": "ديسمبر - أبريل",
         "origin": "مصر",
@@ -693,8 +693,8 @@ var ALMASA_DATA = {
         "specs": "قرون نضرة مقرمشة وحبات سكرية حلوة المذاق، خالية من المبيدات ومطابقة لمعايير التصدير الأوروبية.",
         "description": "حبات سكرية ممتلئة",
         "images": [
-          "assets/images/products/fresh_green_peas.jpg",
-          "assets/images/products/almasa_fresh_green_peas_400g.jpg"
+          "assets/images/products/almasa_fresh_green_peas_400g.jpg",
+          "assets/images/products/fresh_green_peas.jpg"
         ]
       },
       {
@@ -723,7 +723,7 @@ var ALMASA_DATA = {
         "name": "كرنب طازج أبيض وأحمر وسلطة",
         "category": "fresh-veg",
         "categoryName": "خضروات طازجة",
-        "image": "assets/images/products/fresh_cabbage.jpg",
+        "image": "assets/images/products/almasa_fresh_cabbage_400g.jpg",
         "badge": "رؤوس متماسكة صلبة",
         "season": "نوفمبر - مايو",
         "origin": "مصر",
@@ -733,8 +733,8 @@ var ALMASA_DATA = {
         "specs": "رؤوس صلبة نظيفة محكمة الالتفاف، خالية من التلف أو الحشرات، مقصوصة الأعناق بدقة.",
         "description": "رؤوس متماسكة صلبة",
         "images": [
-          "assets/images/products/fresh_cabbage.jpg",
-          "assets/images/products/almasa_fresh_cabbage_400g.jpg"
+          "assets/images/products/almasa_fresh_cabbage_400g.jpg",
+          "assets/images/products/fresh_cabbage.jpg"
         ]
       },
       {
@@ -762,7 +762,7 @@ var ALMASA_DATA = {
         "name": "فراولة مجمدة سريعة التجميد (IQF)",
         "category": "frozen-fruits",
         "categoryName": "فواكه مجمدة",
-        "image": "assets/images/products/frozen_strawberries.jpg",
+        "image": "assets/images/products/almasa_frozen_strawberries_400g.jpg",
         "badge": "تجميد فردي فائق",
         "season": "متوفر طوال العام (ذروة الحصاد نوفمبر - مايو)",
         "origin": "مصر (مزارع شركة الماسة ومحطات التجميد)",
@@ -772,8 +772,8 @@ var ALMASA_DATA = {
         "specs": "حبات كاملة منتقاة بعناية بدون تشوهات، درجة نضج مثالية ولون أحمر ياقوتي زاهي، خالية تماماً من المواد الحافظة.",
         "description": "تجميد فردي فائق",
         "images": [
-          "assets/images/products/frozen_strawberries.jpg",
-          "assets/images/products/almasa_frozen_strawberries_400g.jpg"
+          "assets/images/products/almasa_frozen_strawberries_400g.jpg",
+          "assets/images/products/frozen_strawberries.jpg"
         ]
       },
       {
@@ -782,7 +782,7 @@ var ALMASA_DATA = {
         "name": "مانجو مجمدة (شرائح ومكعبات IQF)",
         "category": "frozen-fruits",
         "categoryName": "فواكه مجمدة",
-        "image": "assets/images/products/frozen_mango.jpg",
+        "image": "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
         "badge": "نخب أول ذهبي",
         "season": "متوفر طوال العام (موسم الحصاد يوليو - نوفمبر)",
         "origin": "مصر (أراضي الاستصلاح ومزارع الإسماعيلية)",
@@ -792,8 +792,8 @@ var ALMASA_DATA = {
         "specs": "قطع وشرائح مانجو ذهبية نقية بدون ألياف، حلاوة طبيعية وقوام متماسك 100% طبيعي.",
         "description": "نخب أول ذهبي",
         "images": [
-          "assets/images/products/frozen_mango.jpg",
-          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg"
+          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
+          "assets/images/products/frozen_mango.jpg"
         ]
       },
       {
@@ -802,7 +802,7 @@ var ALMASA_DATA = {
         "name": "جوافة مجمدة (أنصاف وشرائح IQF)",
         "category": "frozen-fruits",
         "categoryName": "فواكه مجمدة",
-        "image": "assets/images/products/frozen_guava.jpg",
+        "image": "assets/images/products/almasa_frozen_guava_1kg.jpg",
         "badge": "رائحة ونكهة طبيعية",
         "season": "متوفر طوال العام (موسم الحصاد أغسطس - نوفمبر)",
         "origin": "مصر",
@@ -812,8 +812,8 @@ var ALMASA_DATA = {
         "specs": "جوافة مصرية نقية منزوعة البذور ذات عبير عطري فواح ونكهة استوائية غنية خالية من الألوان الصناعية.",
         "description": "رائحة ونكهة طبيعية",
         "images": [
-          "assets/images/products/frozen_guava.jpg",
-          "assets/images/products/almasa_frozen_guava_1kg.jpg"
+          "assets/images/products/almasa_frozen_guava_1kg.jpg",
+          "assets/images/products/frozen_guava.jpg"
         ]
       },
       {
@@ -841,7 +841,7 @@ var ALMASA_DATA = {
         "name": "خوخ مجمد (شرائح وأنصاف IQF)",
         "category": "frozen-fruits",
         "categoryName": "فواكه مجمدة",
-        "image": "assets/images/products/frozen_peaches.jpg",
+        "image": "assets/images/products/almasa_frozen_peaches_1kg.jpg",
         "badge": "جاهز للتصنيع والتجزئة",
         "season": "متوفر طوال العام (موسم الحصاد أبريل - يوليو)",
         "origin": "مصر",
@@ -851,8 +851,8 @@ var ALMASA_DATA = {
         "specs": "خوخ أصفر سكري عطري ناضج، منزوع النوى ومجمد فورياً بلون ذهبي مشرق وقوام متماسك.",
         "description": "جاهز للتصنيع والتجزئة",
         "images": [
-          "assets/images/products/frozen_peaches.jpg",
-          "assets/images/products/almasa_frozen_peaches_1kg.jpg"
+          "assets/images/products/almasa_frozen_peaches_1kg.jpg",
+          "assets/images/products/frozen_peaches.jpg"
         ]
       },
       {
@@ -861,7 +861,7 @@ var ALMASA_DATA = {
         "name": "حبوب رمان مجمدة (فصوص IQF)",
         "category": "frozen-fruits",
         "categoryName": "فواكه مجمدة",
-        "image": "assets/images/products/frozen_pomegranate.jpg",
+        "image": "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
         "badge": "حبات ياقوتية نقية 100%",
         "season": "متوفر طوال العام (موسم الحصاد سبتمبر - يناير)",
         "origin": "مصر (مزارع أسيوط والوجه البحري)",
@@ -871,8 +871,8 @@ var ALMASA_DATA = {
         "specs": "حبوب رمان ياقوتية مفروزة إلكترونياً بالليزر، نقية تماماً بدون شوائب أو قشور، غنية بمضادات الأكسدة.",
         "description": "حبات ياقوتية نقية 100%",
         "images": [
-          "assets/images/products/frozen_pomegranate.jpg",
-          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg"
+          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
+          "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
       {
@@ -881,7 +881,7 @@ var ALMASA_DATA = {
         "name": "دراجون فروت مصري فاخر (فاكهة التنين)",
         "category": "fresh-exotic",
         "categoryName": "فواكه استوائية ونادرة",
-        "image": "assets/images/products/fresh_dragon_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
         "badge": "لحم أحمر وأبيض عالي الجودة",
         "season": "يونيو - ديسمبر",
         "origin": "مصر (مزارع النوبارية والإسماعيلية)",
@@ -891,8 +891,8 @@ var ALMASA_DATA = {
         "specs": "بريكس 12-15°، ثمار متماسكة بحراشف خضراء يانعة، خالية من العيوب ومطابقة لمواصفات التصدير الدولية.",
         "description": "لحم أحمر وأبيض عالي الجودة",
         "images": [
-          "assets/images/products/fresh_dragon_fruit.jpg",
-          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
+          "assets/images/products/fresh_dragon_fruit.jpg"
         ]
       },
       {
@@ -901,7 +901,7 @@ var ALMASA_DATA = {
         "name": "باشن فروت مصري طازج (ماراكويا)",
         "category": "fresh-exotic",
         "categoryName": "فواكه استوائية ونادرة",
-        "image": "assets/images/products/fresh_passion_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
         "badge": "عطر فواح ونكهة مركزة",
         "season": "يوليو - فبراير",
         "origin": "مصر (مزارع النوبارية وطريق مصر إسكندرية الصحراوي)",
@@ -911,8 +911,8 @@ var ALMASA_DATA = {
         "specs": "نسبة عصير مركز 35%+، بريكس 15-18°، قشرة ناعمة لامعة خالية من التجاعيد المبكرة ومثالية للأسواق العالمية.",
         "description": "عطر فواح ونكهة مركزة",
         "images": [
-          "assets/images/products/fresh_passion_fruit.jpg",
-          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
+          "assets/images/products/fresh_passion_fruit.jpg"
         ]
       },
       {
@@ -921,7 +921,7 @@ var ALMASA_DATA = {
         "name": "ليتشي مصري طازج فاخر",
         "category": "fresh-exotic",
         "categoryName": "فواكه استوائية ونادرة",
-        "image": "assets/images/products/fresh_lychee.jpg",
+        "image": "assets/images/products/almasa_fresh_lychee_500g.jpg",
         "badge": "لب لؤلؤي سكري عالي النضارة",
         "season": "يونيو - أغسطس",
         "origin": "مصر (بساتين الدلتا والواحات)",
@@ -931,8 +931,8 @@ var ALMASA_DATA = {
         "specs": "بريكس 17-20°، قشرة وردية محمرة زاهية، لب لؤلؤي عصيري غني بالنكهة وخالٍ من المبيدات الضارة.",
         "description": "لب لؤلؤي سكري عالي النضارة",
         "images": [
-          "assets/images/products/fresh_lychee.jpg",
-          "assets/images/products/almasa_fresh_lychee_500g.jpg"
+          "assets/images/products/almasa_fresh_lychee_500g.jpg",
+          "assets/images/products/fresh_lychee.jpg"
         ]
       },
       {
@@ -941,7 +941,7 @@ var ALMASA_DATA = {
         "name": "بابايا مصرية طازجة (ريد ليدي)",
         "category": "fresh-exotic",
         "categoryName": "فواكه استوائية ونادرة",
-        "image": "assets/images/products/fresh_papaya.jpg",
+        "image": "assets/images/products/almasa_fresh_papaya_400g.jpg",
         "badge": "لب برتقالي ذهبي فائق الحلاوة",
         "season": "طوال العام (ذروة الإنتاج: سبتمبر - مايو)",
         "origin": "مصر (مزارع توشكى وصعيد مصر والبحيرة)",
@@ -951,8 +951,8 @@ var ALMASA_DATA = {
         "specs": "بريكس 12-14°، درجة نضج محكمة (Color Break 1/3 أو 1/2)، لب برتقالي داكن متماسك خالي من العيوب.",
         "description": "لب برتقالي ذهبي فائق الحلاوة",
         "images": [
-          "assets/images/products/fresh_papaya.jpg",
-          "assets/images/products/almasa_fresh_papaya_400g.jpg"
+          "assets/images/products/almasa_fresh_papaya_400g.jpg",
+          "assets/images/products/fresh_papaya.jpg"
         ]
       },
       {
@@ -980,7 +980,7 @@ var ALMASA_DATA = {
         "name": "أناناس سكري ذهبي طازج (MD2 Extra Sweet)",
         "category": "fresh-exotic",
         "categoryName": "فواكه استوائية ونادرة",
-        "image": "assets/images/products/fresh_pineapple.jpg",
+        "image": "assets/images/products/almasa_fresh_pineapple_400g.jpg",
         "badge": "حلاوة فائقة ولون ذهبي جذاب",
         "season": "طوال العام",
         "origin": "مزارع النوبارية وتوشكى ومشروعات الدلتا الجديدة",
@@ -990,8 +990,8 @@ var ALMASA_DATA = {
         "specs": "بريكس 14-17°، لون القشرة متدرج (Color 2-4)، تاج أخضر متناسق، لب أصفر ذهبي غني بالعصير وخالٍ من الألياف الخشنة.",
         "description": "حلاوة فائقة ولون ذهبي جذاب",
         "images": [
-          "assets/images/products/fresh_pineapple.jpg",
-          "assets/images/products/almasa_fresh_pineapple_400g.jpg"
+          "assets/images/products/almasa_fresh_pineapple_400g.jpg",
+          "assets/images/products/fresh_pineapple.jpg"
         ]
       },
       {
@@ -1587,7 +1587,7 @@ var ALMASA_DATA = {
         "name": "بسلة وجزر مكعبات مجمدة سريعة التجميد",
         "category": "frozen-veg",
         "categoryName": "خضروات مجمدة",
-        "image": "assets/images/products/frozen_peas_carrots.jpg",
+        "image": "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
         "badge": "نسبة 50/50 مكعبات متناسقة 10×10 مم",
         "season": "متوافر طوال العام",
         "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
@@ -1597,8 +1597,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "نسبة 50/50 مكعبات متناسقة 10×10 مم",
         "images": [
-          "assets/images/products/frozen_peas_carrots.jpg",
-          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg"
+          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
+          "assets/images/products/frozen_peas_carrots.jpg"
         ]
       },
       {
@@ -2763,7 +2763,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Valencia Oranges",
         "category": "citrus",
         "categoryName": "Citrus",
-        "image": "assets/images/products/fresh_valencia_orange.jpg",
+        "image": "assets/images/products/almasa_valencia_orange_400g.jpg",
         "badge": "Most Demanded Globally",
         "season": "January - May",
         "origin": "Wadi El Natrun & Beheira, Egypt",
@@ -2773,8 +2773,8 @@ var ALMASA_DATA = {
         "specs": "Juice ratio > 45%, Brix 11°+, smooth golden peel, the world's longest transit-life citrus variety.",
         "description": "Most Demanded Globally",
         "images": [
-          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/almasa_valencia_orange_400g.jpg",
+          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -2827,7 +2827,7 @@ var ALMASA_DATA = {
         "name": "Seedless Prime Table Grapes",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_grapes.jpg",
+        "image": "assets/images/products/almasa_fresh_grapes_500g.jpg",
         "badge": "Superior, Flame & Crimson",
         "season": "May - September",
         "origin": "ALMASA Desert Orchards, Egypt",
@@ -2837,8 +2837,8 @@ var ALMASA_DATA = {
         "specs": "Conical tight bunches, crisp berries with high natural brix (16-18°), intact natural bloom on stems.",
         "description": "Superior, Flame & Crimson",
         "images": [
-          "assets/images/products/fresh_grapes.jpg",
           "assets/images/products/almasa_fresh_grapes_500g.jpg",
+          "assets/images/products/fresh_grapes.jpg",
           "assets/images/grapes.jpg"
         ]
       },
@@ -2871,7 +2871,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Summer Oranges",
         "category": "citrus",
         "categoryName": "Citrus",
-        "image": "assets/images/products/fresh_summer_orange.jpg",
+        "image": "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
         "badge": "High Juice Summer Crop",
         "season": "February - May",
         "origin": "Reclamation Farmlands, Egypt",
@@ -2881,8 +2881,8 @@ var ALMASA_DATA = {
         "specs": "Exceptional juice content exceeding 48%, balanced brix-acid ratio, ideal for international retail and juice processors.",
         "description": "High Juice Summer Crop",
         "images": [
-          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
+          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -2919,7 +2919,7 @@ var ALMASA_DATA = {
         "name": "Premium Fresh Egyptian Mangoes",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_mango.jpg",
+        "image": "assets/images/products/almasa_fresh_mango_400g.jpg",
         "badge": "Luscious Fiber-Free Grade A",
         "season": "July - November",
         "origin": "Ismailia & ALMASA Orchards, Egypt",
@@ -2929,8 +2929,8 @@ var ALMASA_DATA = {
         "specs": "Silky fiberless pulp, radiant coloration (crimson, gold, jade), Brix 15-18°, hypnotic tropical aroma.",
         "description": "Luscious Fiber-Free Grade A",
         "images": [
-          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/almasa_fresh_mango_400g.jpg",
+          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/frozen_mango.jpg"
         ]
       },
@@ -2940,7 +2940,7 @@ var ALMASA_DATA = {
         "name": "Fresh Premium Blueberries",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_blueberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blueberries_125g.jpg",
         "badge": "Antioxidant-Rich Superfood",
         "season": "January - May",
         "origin": "Climate-Controlled Smart Greenhouses, Egypt",
@@ -2950,8 +2950,8 @@ var ALMASA_DATA = {
         "specs": "Firm, deep indigo berries with intact natural silvery-white bloom, crisp bite, and sweet-tart balance.",
         "description": "Antioxidant-Rich Superfood",
         "images": [
-          "assets/images/products/fresh_blueberries.jpg",
-          "assets/images/products/almasa_fresh_blueberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blueberries_125g.jpg",
+          "assets/images/products/fresh_blueberries.jpg"
         ]
       },
       {
@@ -2960,7 +2960,7 @@ var ALMASA_DATA = {
         "name": "Fresh Blackberries",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_blackberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blackberries_125g.jpg",
         "badge": "Glossy Plump Blackberries",
         "season": "February - June",
         "origin": "Egypt",
@@ -2970,8 +2970,8 @@ var ALMASA_DATA = {
         "specs": "Lustrous jet-black sheen, juicy drupelets, zero excess moisture, robust antioxidant profile.",
         "description": "Glossy Plump Blackberries",
         "images": [
-          "assets/images/products/fresh_blackberries.jpg",
-          "assets/images/products/almasa_fresh_blackberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blackberries_125g.jpg",
+          "assets/images/products/fresh_blackberries.jpg"
         ]
       },
       {
@@ -2980,7 +2980,7 @@ var ALMASA_DATA = {
         "name": "Fresh Raspberries & Red Currants",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_raspberries.jpg",
+        "image": "assets/images/products/almasa_fresh_raspberries_125g.jpg",
         "badge": "Velvety Ruby Red Berries",
         "season": "January - May",
         "origin": "Egypt",
@@ -2990,8 +2990,8 @@ var ALMASA_DATA = {
         "specs": "Vibrant scarlet-red color, delicate yet firm structure, intense berry fragrance and pure sweet taste.",
         "description": "Velvety Ruby Red Berries",
         "images": [
-          "assets/images/products/fresh_raspberries.jpg",
-          "assets/images/products/almasa_fresh_raspberries_125g.jpg"
+          "assets/images/products/almasa_fresh_raspberries_125g.jpg",
+          "assets/images/products/fresh_raspberries.jpg"
         ]
       },
       {
@@ -3019,7 +3019,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Sweet & Florida Peaches",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_peaches.jpg",
+        "image": "assets/images/products/almasa_fresh_peaches_400g.jpg",
         "badge": "Aromatic Sweet Stone Fruit",
         "season": "April - July",
         "origin": "Sinai & Desert Reclamation Lands, Egypt",
@@ -3029,8 +3029,8 @@ var ALMASA_DATA = {
         "specs": "Soft velvety skin with golden-crimson blush, juicy sweet flesh, packed with precision to prevent bruising.",
         "description": "Aromatic Sweet Stone Fruit",
         "images": [
-          "assets/images/products/fresh_peaches.jpg",
-          "assets/images/products/almasa_fresh_peaches_400g.jpg"
+          "assets/images/products/almasa_fresh_peaches_400g.jpg",
+          "assets/images/products/fresh_peaches.jpg"
         ]
       },
       {
@@ -3039,7 +3039,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Baladi & Banati Guava",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_guava.jpg",
+        "image": "assets/images/products/almasa_fresh_guava_400g.jpg",
         "badge": "Intensely Aromatic Tropical Guava",
         "season": "August - November",
         "origin": "Beheira & Nile Delta, Egypt",
@@ -3049,8 +3049,8 @@ var ALMASA_DATA = {
         "specs": "White Banati guava with minimal seeds, smooth pale yellow skin, extremely rich in vitamin C and tropical aroma.",
         "description": "Intensely Aromatic Tropical Guava",
         "images": [
-          "assets/images/products/fresh_guava.jpg",
-          "assets/images/products/almasa_fresh_guava_400g.jpg"
+          "assets/images/products/almasa_fresh_guava_400g.jpg",
+          "assets/images/products/fresh_guava.jpg"
         ]
       },
       {
@@ -3059,7 +3059,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Baladi Lime & Green Lemon",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_lime.jpg",
+        "image": "assets/images/products/almasa_fresh_lime_400g.jpg",
         "badge": "Zesty High-Juice Egyptian Lime",
         "season": "Year-Round (Peak Aug - Dec)",
         "origin": "Sharqia & Beheira Farmlands, Egypt",
@@ -3069,8 +3069,8 @@ var ALMASA_DATA = {
         "specs": "Acidic Key Lime high in essential oils, thin smooth peel, concentrated juice, and unmatched tangy aroma.",
         "description": "Zesty High-Juice Egyptian Lime",
         "images": [
-          "assets/images/products/fresh_lime.jpg",
-          "assets/images/products/almasa_fresh_lime_400g.jpg"
+          "assets/images/products/almasa_fresh_lime_400g.jpg",
+          "assets/images/products/fresh_lime.jpg"
         ]
       },
       {
@@ -3079,7 +3079,7 @@ var ALMASA_DATA = {
         "name": "Fresh Eureka & Adalia Lemons",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_eureka_lemon.jpg",
+        "image": "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
         "badge": "Smooth Bright Yellow Lemons",
         "season": "November - April",
         "origin": "Nubaria & Salhia Farms, Egypt",
@@ -3089,8 +3089,8 @@ var ALMASA_DATA = {
         "specs": "Elegant oval shape with prominent nipple, bright yellow thick peel, juice yield > 35%, virtually seedless.",
         "description": "Smooth Bright Yellow Lemons",
         "images": [
-          "assets/images/products/fresh_eureka_lemon.jpg",
-          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg"
+          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
+          "assets/images/products/fresh_eureka_lemon.jpg"
         ]
       },
       {
@@ -3118,7 +3118,7 @@ var ALMASA_DATA = {
         "name": "Fresh Cantaloupe & Galia Melon",
         "category": "fresh-fruits",
         "categoryName": "Fresh Fruits",
-        "image": "assets/images/products/fresh_cantaloupe.jpg",
+        "image": "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
         "badge": "Sweet Aromatic Galia & Cantaloupe",
         "season": "April - October",
         "origin": "Ismailia & Beheira, Egypt",
@@ -3128,8 +3128,8 @@ var ALMASA_DATA = {
         "specs": "Galia and Cantaloupe varieties, uniform coarse netting, highly aromatic orange and lime-green flesh with high sugar content.",
         "description": "Sweet Aromatic Galia & Cantaloupe",
         "images": [
-          "assets/images/products/fresh_cantaloupe.jpg",
-          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg"
+          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
+          "assets/images/products/fresh_cantaloupe.jpg"
         ]
       },
       {
@@ -3178,7 +3178,7 @@ var ALMASA_DATA = {
         "name": "Fresh Colored Bell Peppers (Red, Yellow, Orange)",
         "category": "fresh-veg",
         "categoryName": "Fresh Vegetables",
-        "image": "assets/images/products/fresh_bell_peppers.jpg",
+        "image": "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
         "badge": "Greenhouse Grade A",
         "season": "October - May",
         "origin": "Climate-Controlled Greenhouses, Egypt",
@@ -3188,8 +3188,8 @@ var ALMASA_DATA = {
         "specs": "Thick crunchy flesh, glossy vibrant surface, zero pest blemishes or pesticide residues.",
         "description": "Greenhouse Grade A",
         "images": [
-          "assets/images/products/fresh_bell_peppers.jpg",
-          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg"
+          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
+          "assets/images/products/fresh_bell_peppers.jpg"
         ]
       },
       {
@@ -3218,7 +3218,7 @@ var ALMASA_DATA = {
         "name": "Fresh Fine & Extra Fine Green Beans",
         "category": "fresh-veg",
         "categoryName": "Fresh Vegetables",
-        "image": "assets/images/products/fresh_green_beans.jpg",
+        "image": "assets/images/products/almasa_fresh_green_beans_500g.jpg",
         "badge": "Hand-Picked Extra Fine",
         "season": "October - May",
         "origin": "Wadi El Natrun & Delta Farms, Egypt",
@@ -3228,8 +3228,8 @@ var ALMASA_DATA = {
         "specs": "Straight stringless tender pods, intense green color, hydro-cooled within 2 hours of harvest.",
         "description": "Hand-Picked Extra Fine",
         "images": [
-          "assets/images/products/fresh_green_beans.jpg",
-          "assets/images/products/almasa_fresh_green_beans_500g.jpg"
+          "assets/images/products/almasa_fresh_green_beans_500g.jpg",
+          "assets/images/products/fresh_green_beans.jpg"
         ]
       },
       {
@@ -3238,7 +3238,7 @@ var ALMASA_DATA = {
         "name": "Fresh Green Peas & Sugar Pods",
         "category": "fresh-veg",
         "categoryName": "Fresh Vegetables",
-        "image": "assets/images/products/fresh_green_peas.jpg",
+        "image": "assets/images/products/almasa_fresh_green_peas_400g.jpg",
         "badge": "Sweet & Tender Pods",
         "season": "December - April",
         "origin": "Egypt",
@@ -3248,8 +3248,8 @@ var ALMASA_DATA = {
         "specs": "Crunchy edible pods and plump sweet peas, 100% natural and chemical-free.",
         "description": "Sweet & Tender Pods",
         "images": [
-          "assets/images/products/fresh_green_peas.jpg",
-          "assets/images/products/almasa_fresh_green_peas_400g.jpg"
+          "assets/images/products/almasa_fresh_green_peas_400g.jpg",
+          "assets/images/products/fresh_green_peas.jpg"
         ]
       },
       {
@@ -3278,7 +3278,7 @@ var ALMASA_DATA = {
         "name": "Fresh White & Red Head Cabbage",
         "category": "fresh-veg",
         "categoryName": "Fresh Vegetables",
-        "image": "assets/images/products/fresh_cabbage.jpg",
+        "image": "assets/images/products/almasa_fresh_cabbage_400g.jpg",
         "badge": "Firm Export Heads",
         "season": "November - May",
         "origin": "Egypt",
@@ -3288,8 +3288,8 @@ var ALMASA_DATA = {
         "specs": "Firm compact heads, cleanly trimmed base, zero pest damage or disease.",
         "description": "Firm Export Heads",
         "images": [
-          "assets/images/products/fresh_cabbage.jpg",
-          "assets/images/products/almasa_fresh_cabbage_400g.jpg"
+          "assets/images/products/almasa_fresh_cabbage_400g.jpg",
+          "assets/images/products/fresh_cabbage.jpg"
         ]
       },
       {
@@ -3317,7 +3317,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Whole Strawberries",
         "category": "frozen-fruits",
         "categoryName": "Frozen Fruits",
-        "image": "assets/images/products/frozen_strawberries.jpg",
+        "image": "assets/images/products/almasa_frozen_strawberries_400g.jpg",
         "badge": "Grade A Whole IQF",
         "season": "Year-Round Supply (Harvest Nov - May)",
         "origin": "Egypt (ALMASA Farmlands & Modern Freezing Plants)",
@@ -3327,8 +3327,8 @@ var ALMASA_DATA = {
         "specs": "100% whole sound berries, rich natural ruby red color, high brix, zero additives or preservatives.",
         "description": "Grade A Whole IQF",
         "images": [
-          "assets/images/products/frozen_strawberries.jpg",
-          "assets/images/products/almasa_frozen_strawberries_400g.jpg"
+          "assets/images/products/almasa_frozen_strawberries_400g.jpg",
+          "assets/images/products/frozen_strawberries.jpg"
         ]
       },
       {
@@ -3337,7 +3337,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Mango Slices & Diced Chunks",
         "category": "frozen-fruits",
         "categoryName": "Frozen Fruits",
-        "image": "assets/images/products/frozen_mango.jpg",
+        "image": "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
         "badge": "100% Sweet Natural",
         "season": "Year-Round Supply (Harvest Jul - Nov)",
         "origin": "Egypt (Ismailia & Reclamation Estates)",
@@ -3347,8 +3347,8 @@ var ALMASA_DATA = {
         "specs": "Fiberless golden mango cuts, high natural sweetness, firm texture without clumping.",
         "description": "100% Sweet Natural",
         "images": [
-          "assets/images/products/frozen_mango.jpg",
-          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg"
+          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
+          "assets/images/products/frozen_mango.jpg"
         ]
       },
       {
@@ -3357,7 +3357,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Guava Halves & Slices",
         "category": "frozen-fruits",
         "categoryName": "Frozen Fruits",
-        "image": "assets/images/products/frozen_guava.jpg",
+        "image": "assets/images/products/almasa_frozen_guava_1kg.jpg",
         "badge": "Aromatic Pulp & Slices",
         "season": "Year-Round Supply (Harvest Aug - Nov)",
         "origin": "Egypt",
@@ -3367,8 +3367,8 @@ var ALMASA_DATA = {
         "specs": "Deseeded aromatic guava halves, rich tropical bouquet, pure natural fruit without artificial coloring.",
         "description": "Aromatic Pulp & Slices",
         "images": [
-          "assets/images/products/frozen_guava.jpg",
-          "assets/images/products/almasa_frozen_guava_1kg.jpg"
+          "assets/images/products/almasa_frozen_guava_1kg.jpg",
+          "assets/images/products/frozen_guava.jpg"
         ]
       },
       {
@@ -3396,7 +3396,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Peach Slices & Halves",
         "category": "frozen-fruits",
         "categoryName": "Frozen Fruits",
-        "image": "assets/images/products/frozen_peaches.jpg",
+        "image": "assets/images/products/almasa_frozen_peaches_1kg.jpg",
         "badge": "Industrial & Retail Grade",
         "season": "Year-Round Supply (Harvest Apr - Jul)",
         "origin": "Egypt",
@@ -3406,8 +3406,8 @@ var ALMASA_DATA = {
         "specs": "Sweet aromatic ripe yellow peaches, pitted, sliced and frozen with vivid golden color and firm bite.",
         "description": "Industrial & Retail Grade",
         "images": [
-          "assets/images/products/frozen_peaches.jpg",
-          "assets/images/products/almasa_frozen_peaches_1kg.jpg"
+          "assets/images/products/almasa_frozen_peaches_1kg.jpg",
+          "assets/images/products/frozen_peaches.jpg"
         ]
       },
       {
@@ -3416,7 +3416,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Pomegranate Arils",
         "category": "frozen-fruits",
         "categoryName": "Frozen Fruits",
-        "image": "assets/images/products/frozen_pomegranate.jpg",
+        "image": "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
         "badge": "100% Pure Ruby Arils",
         "season": "Year-Round Supply (Harvest Sep - Jan)",
         "origin": "Egypt (Assiut & Delta Estates)",
@@ -3426,8 +3426,8 @@ var ALMASA_DATA = {
         "specs": "Laser sorted pure ruby red pomegranate arils, 100% free of rind or membranes, rich in natural antioxidants.",
         "description": "100% Pure Ruby Arils",
         "images": [
-          "assets/images/products/frozen_pomegranate.jpg",
-          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg"
+          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
+          "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
       {
@@ -3436,7 +3436,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Dragon Fruit (Pitaya)",
         "category": "fresh-exotic",
         "categoryName": "Fresh Exotic & Tropical Fruits",
-        "image": "assets/images/products/fresh_dragon_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
         "badge": "White & Red Flesh Varieties",
         "season": "June - December",
         "origin": "Egypt (Nubaria & Ismailia Specialized Farms)",
@@ -3446,8 +3446,8 @@ var ALMASA_DATA = {
         "specs": "Brix 12-15°, vibrant pink skin with fresh green scales, zero blemishes, premium export quality.",
         "description": "White & Red Flesh Varieties",
         "images": [
-          "assets/images/products/fresh_dragon_fruit.jpg",
-          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
+          "assets/images/products/fresh_dragon_fruit.jpg"
         ]
       },
       {
@@ -3456,7 +3456,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Passion Fruit (Maracuja)",
         "category": "fresh-exotic",
         "categoryName": "Fresh Exotic & Tropical Fruits",
-        "image": "assets/images/products/fresh_passion_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
         "badge": "Intense Aroma & High Juice Yield",
         "season": "July - February",
         "origin": "Egypt (Nubaria & Alex-Desert Road Agro-Farms)",
@@ -3466,8 +3466,8 @@ var ALMASA_DATA = {
         "specs": "Pulp yield > 35%, Brix 15-18°, smooth glossy dark purple skin, rich exotic aroma.",
         "description": "Intense Aroma & High Juice Yield",
         "images": [
-          "assets/images/products/fresh_passion_fruit.jpg",
-          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
+          "assets/images/products/fresh_passion_fruit.jpg"
         ]
       },
       {
@@ -3476,7 +3476,7 @@ var ALMASA_DATA = {
         "name": "Fresh Premium Lychee Fruit",
         "category": "fresh-exotic",
         "categoryName": "Fresh Exotic & Tropical Fruits",
-        "image": "assets/images/products/fresh_lychee.jpg",
+        "image": "assets/images/products/almasa_fresh_lychee_500g.jpg",
         "badge": "Sweet Translucent Pearl Pulp",
         "season": "June - August",
         "origin": "Egypt (Specialized Tropical Delta Orchards)",
@@ -3486,8 +3486,8 @@ var ALMASA_DATA = {
         "specs": "Brix 17-20°, vibrant rose-red shell, sweet translucent juicy flesh, GlobalG.A.P. certified.",
         "description": "Sweet Translucent Pearl Pulp",
         "images": [
-          "assets/images/products/fresh_lychee.jpg",
-          "assets/images/products/almasa_fresh_lychee_500g.jpg"
+          "assets/images/products/almasa_fresh_lychee_500g.jpg",
+          "assets/images/products/fresh_lychee.jpg"
         ]
       },
       {
@@ -3496,7 +3496,7 @@ var ALMASA_DATA = {
         "name": "Fresh Egyptian Papaya (Red Lady)",
         "category": "fresh-exotic",
         "categoryName": "Fresh Exotic & Tropical Fruits",
-        "image": "assets/images/products/fresh_papaya.jpg",
+        "image": "assets/images/products/almasa_fresh_papaya_400g.jpg",
         "badge": "Golden Orange Sweet Flesh",
         "season": "Year-Round (Peak: September - May)",
         "origin": "Egypt (Toshka, Upper Egypt & Beheira Agro-estates)",
@@ -3506,8 +3506,8 @@ var ALMASA_DATA = {
         "specs": "Brix 12-14°, controlled color break (30-50% turning yellow), firm deep orange flesh, pest-free.",
         "description": "Golden Orange Sweet Flesh",
         "images": [
-          "assets/images/products/fresh_papaya.jpg",
-          "assets/images/products/almasa_fresh_papaya_400g.jpg"
+          "assets/images/products/almasa_fresh_papaya_400g.jpg",
+          "assets/images/products/fresh_papaya.jpg"
         ]
       },
       {
@@ -3535,7 +3535,7 @@ var ALMASA_DATA = {
         "name": "Fresh Golden MD2 Pineapple (Extra Sweet)",
         "category": "fresh-exotic",
         "categoryName": "Fresh Exotic & Tropical Fruits",
-        "image": "assets/images/products/fresh_pineapple.jpg",
+        "image": "assets/images/products/almasa_fresh_pineapple_400g.jpg",
         "badge": "Extra Sweet & High Juice Content",
         "season": "Year-Round",
         "origin": "Nubaria, Toshka & New Delta Agricultural Projects",
@@ -3545,8 +3545,8 @@ var ALMASA_DATA = {
         "specs": "Brix 14-17°, color grade 2-4, fresh green compact crown, golden juicy pulp with low acidity.",
         "description": "Extra Sweet & High Juice Content",
         "images": [
-          "assets/images/products/fresh_pineapple.jpg",
-          "assets/images/products/almasa_fresh_pineapple_400g.jpg"
+          "assets/images/products/almasa_fresh_pineapple_400g.jpg",
+          "assets/images/products/fresh_pineapple.jpg"
         ]
       },
       {
@@ -4142,7 +4142,7 @@ var ALMASA_DATA = {
         "name": "IQF Frozen Green Peas & Diced Carrots",
         "category": "frozen-veg",
         "categoryName": "Frozen Vegetables",
-        "image": "assets/images/products/frozen_peas_carrots.jpg",
+        "image": "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
         "badge": "50/50 Premium Blend / 10x10mm Diced",
         "season": "Available Year-Round",
         "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
@@ -4152,8 +4152,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "50/50 Premium Blend / 10x10mm Diced",
         "images": [
-          "assets/images/products/frozen_peas_carrots.jpg",
-          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg"
+          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
+          "assets/images/products/frozen_peas_carrots.jpg"
         ]
       },
       {
@@ -5334,7 +5334,7 @@ var ALMASA_DATA = {
         "scientificName": "Citrus sinensis (Valencia Late)",
         "brief": "Oranges Valencia renommées pour leur forte teneur en jus, leur arôme intense et leur équilibre parfait sucre/acidité, produit phare d'exportation.",
         "description": "La plus demandée au monde",
-        "image": "assets/images/products/fresh_valencia_orange.jpg",
+        "image": "assets/images/products/almasa_valencia_orange_400g.jpg",
         "origin": "Égypte (Wadi Al-Natrun & Beheira)",
         "season": "Janvier - Mai",
         "temp": "+3°C à +5°C (Ventilation 15-20 CBM)",
@@ -5343,8 +5343,8 @@ var ALMASA_DATA = {
         "specs": "Teneur en jus min 45%, Brix 11°+, peau lisse dorée, variété d'agrumes la plus robuste au monde.",
         "badge": "La plus demandée au monde",
         "images": [
-          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/almasa_valencia_orange_400g.jpg",
+          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -5404,7 +5404,7 @@ var ALMASA_DATA = {
         "scientificName": "Vitis vinifera (Superior Seedless, Flame, Crimson)",
         "brief": "Raisins blancs et rouges sans pépins, croquants, grappes aérées et calibrées, emballés sous sachets micro-perforés avec pads absorbeurs SO2.",
         "description": "Superior, Flame et Crimson",
-        "image": "assets/images/products/fresh_grapes.jpg",
+        "image": "assets/images/products/almasa_fresh_grapes_500g.jpg",
         "origin": "Égypte (Désert Ouest & Nubaria)",
         "season": "Mai - Septembre",
         "temp": "0°C à +1°C (Humidité 95%)",
@@ -5413,8 +5413,8 @@ var ALMASA_DATA = {
         "specs": "Brix min 16° pour blanc et 17°+ pour rouge, baies fermes sans brunissement.",
         "badge": "Superior, Flame et Crimson",
         "images": [
-          "assets/images/products/fresh_grapes.jpg",
           "assets/images/products/almasa_fresh_grapes_500g.jpg",
+          "assets/images/products/fresh_grapes.jpg",
           "assets/images/grapes.jpg"
         ]
       },
@@ -5452,7 +5452,7 @@ var ALMASA_DATA = {
         "scientificName": "Citrus sinensis (Summer Orange)",
         "brief": "Oranges de saison estivale à forte teneur en jus et acidité équilibrée, particulièrement appréciées pour la table et l'industrie du jus.",
         "description": "Récolte d'été à fort rendement en jus",
-        "image": "assets/images/products/fresh_summer_orange.jpg",
+        "image": "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
         "origin": "Égypte (Terres d'Agrumes Nouvelles)",
         "season": "Février - Mai",
         "temp": "+3°C à +5°C",
@@ -5461,8 +5461,8 @@ var ALMASA_DATA = {
         "specs": "Teneur en jus supérieure à 48%, Brix 11°+, peau lisse et coloration dorée.",
         "badge": "Récolte d'été à fort rendement en jus",
         "images": [
-          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
+          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -5504,7 +5504,7 @@ var ALMASA_DATA = {
         "scientificName": "Mangifera indica (Keitt, Kent, Naomi, Tommy, Zebdia)",
         "brief": "Mangues égyptiennes parfumées et sans fibres, aux couleurs éclatantes et à la chair fondante et très sucrée.",
         "description": "Chair fondante sans fibres, catégorie A",
-        "image": "assets/images/products/fresh_mango.jpg",
+        "image": "assets/images/products/almasa_fresh_mango_400g.jpg",
         "origin": "Égypte (Ismaïlia & Domaines ALMASA)",
         "season": "Juillet - Novembre",
         "temp": "+10°C à +12°C",
@@ -5513,8 +5513,8 @@ var ALMASA_DATA = {
         "specs": "Chair fondante sans fibres, Brix 15-18°, arôme tropical envoûtant, zéro résidu chimique.",
         "badge": "Chair fondante sans fibres, catégorie A",
         "images": [
-          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/almasa_fresh_mango_400g.jpg",
+          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/frozen_mango.jpg"
         ]
       },
@@ -5527,7 +5527,7 @@ var ALMASA_DATA = {
         "scientificName": "Vaccinium corymbosum",
         "brief": "Myrtilles cultivées sous serres haute technologie, baies fermes bleu nuit avec pruine naturelle intacte, riches en antioxydants.",
         "description": "Superaliment riche en antioxydants",
-        "image": "assets/images/products/fresh_blueberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blueberries_125g.jpg",
         "origin": "Égypte (Serres Modernes Contrôlées)",
         "season": "Janvier - Mai",
         "temp": "0°C à +1°C (Humidité 95%)",
@@ -5536,8 +5536,8 @@ var ALMASA_DATA = {
         "specs": "Baies fermes indigo, pruine blanche naturelle protectrice, saveur douce et croquante.",
         "badge": "Superaliment riche en antioxydants",
         "images": [
-          "assets/images/products/fresh_blueberries.jpg",
-          "assets/images/products/almasa_fresh_blueberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blueberries_125g.jpg",
+          "assets/images/products/fresh_blueberries.jpg"
         ]
       },
       {
@@ -5549,7 +5549,7 @@ var ALMASA_DATA = {
         "scientificName": "Rubus fruticosus",
         "brief": "Mûres fraîches d'un noir profond et lustré, drupes charnues très juteuses et saveur sucrée délicate.",
         "description": "Mûres brillantes et charnues",
-        "image": "assets/images/products/fresh_blackberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blackberries_125g.jpg",
         "origin": "Égypte",
         "season": "Février - Juin",
         "temp": "0°C à +1°C",
@@ -5558,8 +5558,8 @@ var ALMASA_DATA = {
         "specs": "Éclat noir ébène, chair ferme sans excès d'humidité, arôme fruité intense.",
         "badge": "Mûres brillantes et charnues",
         "images": [
-          "assets/images/products/fresh_blackberries.jpg",
-          "assets/images/products/almasa_fresh_blackberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blackberries_125g.jpg",
+          "assets/images/products/fresh_blackberries.jpg"
         ]
       },
       {
@@ -5571,7 +5571,7 @@ var ALMASA_DATA = {
         "scientificName": "Rubus idaeus",
         "brief": "Framboises fraîches veloutées d'un rouge écarlate éclatant, cueillies à la main avec une infinie délicatesse.",
         "description": "Baies rubis veloutées",
-        "image": "assets/images/products/fresh_raspberries.jpg",
+        "image": "assets/images/products/almasa_fresh_raspberries_125g.jpg",
         "origin": "Égypte",
         "season": "Janvier - Mai",
         "temp": "0°C à +1°C",
@@ -5580,8 +5580,8 @@ var ALMASA_DATA = {
         "specs": "Couleur rouge rubis vif, chair tendre sans écrasement, arôme exceptionnel.",
         "badge": "Baies rubis veloutées",
         "images": [
-          "assets/images/products/fresh_raspberries.jpg",
-          "assets/images/products/almasa_fresh_raspberries_125g.jpg"
+          "assets/images/products/almasa_fresh_raspberries_125g.jpg",
+          "assets/images/products/fresh_raspberries.jpg"
         ]
       },
       {
@@ -5614,7 +5614,7 @@ var ALMASA_DATA = {
         "scientificName": "Prunus persica (Florida Prince, Desert Red)",
         "brief": "Pêches à peau veloutée dorée et rouge carmin, chair sucrée et parfumée, récoltées tôt en saison avec protection anti-choc.",
         "description": "Fruit à noyau sucré et aromatique",
-        "image": "assets/images/products/fresh_peaches.jpg",
+        "image": "assets/images/products/almasa_fresh_peaches_400g.jpg",
         "origin": "Égypte (Sinaï & Terres d'Arboriculture)",
         "season": "Avril - Juillet",
         "temp": "0°C à +2°C",
@@ -5623,8 +5623,8 @@ var ALMASA_DATA = {
         "specs": "Peau veloutée bicolore, chair ferme juteuse et parfumée, sans meurtrissures.",
         "badge": "Fruit à noyau sucré et aromatique",
         "images": [
-          "assets/images/products/fresh_peaches.jpg",
-          "assets/images/products/almasa_fresh_peaches_400g.jpg"
+          "assets/images/products/almasa_fresh_peaches_400g.jpg",
+          "assets/images/products/fresh_peaches.jpg"
         ]
       },
       {
@@ -5636,7 +5636,7 @@ var ALMASA_DATA = {
         "scientificName": "Psidium guajava",
         "brief": "Goyaves blanches égyptiennes réputées pour leur parfum tropical puissant, leur pulpe croquante et leur richesse record en vitamine C.",
         "description": "Goyave tropicale intensément aromatique",
-        "image": "assets/images/products/fresh_guava.jpg",
+        "image": "assets/images/products/almasa_fresh_guava_400g.jpg",
         "origin": "Égypte (Gouvernorat de Beheira & Delta)",
         "season": "Août - Novembre",
         "temp": "+7°C à +9°C",
@@ -5645,8 +5645,8 @@ var ALMASA_DATA = {
         "specs": "Goyave blanche Banati à pépins réduits, peau jaune pâle ferme, arôme tropical envoûtant.",
         "badge": "Goyave tropicale intensément aromatique",
         "images": [
-          "assets/images/products/fresh_guava.jpg",
-          "assets/images/products/almasa_fresh_guava_400g.jpg"
+          "assets/images/products/almasa_fresh_guava_400g.jpg",
+          "assets/images/products/fresh_guava.jpg"
         ]
       },
       {
@@ -5658,7 +5658,7 @@ var ALMASA_DATA = {
         "scientificName": "Citrus aurantifolia (Key Lime)",
         "brief": "Petits citrons verts et jaunes égyptiens (Lime Baladi) célèbres pour leur forte concentration en huiles essentielles et leur saveur acidulée inimitable.",
         "description": "Citron vert égyptien juteux et acidulé",
-        "image": "assets/images/products/fresh_lime.jpg",
+        "image": "assets/images/products/almasa_fresh_lime_400g.jpg",
         "origin": "Égypte (Sharqia, Beheira & Delta)",
         "season": "Toute l'année (pic Août - Déc)",
         "temp": "+8°C à +10°C",
@@ -5667,8 +5667,8 @@ var ALMASA_DATA = {
         "specs": "Peau fine très aromatique, teneur en jus exceptionnelle, saveur fraîche et intense.",
         "badge": "Citron vert égyptien juteux et acidulé",
         "images": [
-          "assets/images/products/fresh_lime.jpg",
-          "assets/images/products/almasa_fresh_lime_400g.jpg"
+          "assets/images/products/almasa_fresh_lime_400g.jpg",
+          "assets/images/products/fresh_lime.jpg"
         ]
       },
       {
@@ -5680,7 +5680,7 @@ var ALMASA_DATA = {
         "scientificName": "Citrus limon (Eureka & Adalia)",
         "brief": "Citrons jaunes ovales à peau lisse et brillante, très riches en jus limpide et quasiment sans pépins, parfaits pour la grande distribution.",
         "description": "Citrons jaunes lisses et lumineux",
-        "image": "assets/images/products/fresh_eureka_lemon.jpg",
+        "image": "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
         "origin": "Égypte (Vergers Nubaria & Salhia)",
         "season": "Novembre - Avril",
         "temp": "+8°C à +10°C",
@@ -5689,8 +5689,8 @@ var ALMASA_DATA = {
         "specs": "Forme ovale élégante, peau jaune vive, rendement en jus > 35%, sans pépins.",
         "badge": "Citrons jaunes lisses et lumineux",
         "images": [
-          "assets/images/products/fresh_eureka_lemon.jpg",
-          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg"
+          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
+          "assets/images/products/fresh_eureka_lemon.jpg"
         ]
       },
       {
@@ -5723,7 +5723,7 @@ var ALMASA_DATA = {
         "scientificName": "Cucumis melo (Galia & Cantaloup)",
         "brief": "Melons ronds à broderie fine et régulière, chair orangée et vert lime très parfumée et remarquablement sucrée.",
         "description": "Galia et cantaloup sucrés et parfumés",
-        "image": "assets/images/products/fresh_cantaloupe.jpg",
+        "image": "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
         "origin": "Égypte (Ismaïlia & Beheira)",
         "season": "Avril - Octobre",
         "temp": "+4°C à +6°C",
@@ -5732,8 +5732,8 @@ var ALMASA_DATA = {
         "specs": "Broderie dense régulière, chair aromatique très douce et juteuse, Brix élevé.",
         "badge": "Galia et cantaloup sucrés et parfumés",
         "images": [
-          "assets/images/products/fresh_cantaloupe.jpg",
-          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg"
+          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
+          "assets/images/products/fresh_cantaloupe.jpg"
         ]
       },
       {
@@ -5789,7 +5789,7 @@ var ALMASA_DATA = {
         "scientificName": "Capsicum annuum (Bloc 3-4 lobes)",
         "brief": "Poivrons doux colorés sous serres climatisées modernes, chair épaisse et ultra-croquante, triés optiquement pour une régularité parfaite.",
         "description": "Culture sous serre, catégorie A",
-        "image": "assets/images/products/fresh_bell_peppers.jpg",
+        "image": "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
         "origin": "Serres Climatisées Nubaria & Salhia - Égypte",
         "season": "Octobre - Mai",
         "temp": "+7°C à +9°C",
@@ -5798,8 +5798,8 @@ var ALMASA_DATA = {
         "specs": "Peau lisse et brillante, chair épaisse croquante, zéro résidu de pesticides.",
         "badge": "Culture sous serre, catégorie A",
         "images": [
-          "assets/images/products/fresh_bell_peppers.jpg",
-          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg"
+          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
+          "assets/images/products/fresh_bell_peppers.jpg"
         ]
       },
       {
@@ -5833,7 +5833,7 @@ var ALMASA_DATA = {
         "scientificName": "Phaseolus vulgaris (Paulista, Valentino)",
         "brief": "Haricots verts cueillis à la main sans fil, d'un vert profond, hydro-refroidis en moins de 2 heures après récolte pour conserver leur fraîcheur.",
         "description": "Cueilli à la main, extra fin",
-        "image": "assets/images/products/fresh_green_beans.jpg",
+        "image": "assets/images/products/almasa_fresh_green_beans_500g.jpg",
         "origin": "Domaines Wadi El Natrun & Delta - Égypte",
         "season": "Octobre - Mai",
         "temp": "+4°C à +6°C",
@@ -5842,8 +5842,8 @@ var ALMASA_DATA = {
         "specs": "Gousses droites sans fils, couleur vert intense, zéro défaut végétal.",
         "badge": "Cueilli à la main, extra fin",
         "images": [
-          "assets/images/products/fresh_green_beans.jpg",
-          "assets/images/products/almasa_fresh_green_beans_500g.jpg"
+          "assets/images/products/almasa_fresh_green_beans_500g.jpg",
+          "assets/images/products/fresh_green_beans.jpg"
         ]
       },
       {
@@ -5855,7 +5855,7 @@ var ALMASA_DATA = {
         "scientificName": "Pisum sativum (Sugar Snap & Garden Peas)",
         "brief": "Petits pois tendres et sucrés en cosses fraîches, sélectionnés pour leur teneur élevée en sucre naturel et leur croquant savoureux.",
         "description": "Cosses sucrées et tendres",
-        "image": "assets/images/products/fresh_green_peas.jpg",
+        "image": "assets/images/products/almasa_fresh_green_peas_400g.jpg",
         "origin": "Terres Horticoles de Beheira - Égypte",
         "season": "Décembre - Avril",
         "temp": "+1°C à +3°C",
@@ -5864,8 +5864,8 @@ var ALMASA_DATA = {
         "specs": "Cosses vertes brillantes et fermes, grains croquants et très sucrés.",
         "badge": "Cosses sucrées et tendres",
         "images": [
-          "assets/images/products/fresh_green_peas.jpg",
-          "assets/images/products/almasa_fresh_green_peas_400g.jpg"
+          "assets/images/products/almasa_fresh_green_peas_400g.jpg",
+          "assets/images/products/fresh_green_peas.jpg"
         ]
       },
       {
@@ -5899,7 +5899,7 @@ var ALMASA_DATA = {
         "scientificName": "Brassica oleracea var. capitata",
         "brief": "Têtes de chou compactes et fermes, parées proprement à la base, dotées d'une excellente durabilité et résistance au transport maritime.",
         "description": "Pommes fermes qualité export",
-        "image": "assets/images/products/fresh_cabbage.jpg",
+        "image": "assets/images/products/almasa_fresh_cabbage_400g.jpg",
         "origin": "Égypte",
         "season": "Novembre - Mai",
         "temp": "0°C à +2°C",
@@ -5908,8 +5908,8 @@ var ALMASA_DATA = {
         "specs": "Têtes denses fermées, base coupée nette, exemptes de tout dommage parasitaire.",
         "badge": "Pommes fermes qualité export",
         "images": [
-          "assets/images/products/fresh_cabbage.jpg",
-          "assets/images/products/almasa_fresh_cabbage_400g.jpg"
+          "assets/images/products/almasa_fresh_cabbage_400g.jpg",
+          "assets/images/products/fresh_cabbage.jpg"
         ]
       },
       {
@@ -5942,7 +5942,7 @@ var ALMASA_DATA = {
         "scientificName": "Fragaria ananassa IQF",
         "brief": "Fraises égyptiennes entières surgelées individuellement par tunnel cryogénique, calibrées (25-35 mm), rouge écarlate et richesse aromatique préservée.",
         "description": "Catégorie A, entiers, IQF",
-        "image": "assets/images/products/frozen_strawberries.jpg",
+        "image": "assets/images/products/almasa_frozen_strawberries_400g.jpg",
         "origin": "Égypte (Domaines ALMASA & Stations IQF)",
         "season": "Approvisionnement toute l'année (récolte Nov - Mai)",
         "temp": "-18°C ou inférieur",
@@ -5951,8 +5951,8 @@ var ALMASA_DATA = {
         "specs": "100% fruits entiers sans défauts, Brix élevé, sans aucun additif ni conservateur.",
         "badge": "Catégorie A, entiers, IQF",
         "images": [
-          "assets/images/products/frozen_strawberries.jpg",
-          "assets/images/products/almasa_frozen_strawberries_400g.jpg"
+          "assets/images/products/almasa_frozen_strawberries_400g.jpg",
+          "assets/images/products/frozen_strawberries.jpg"
         ]
       },
       {
@@ -5964,7 +5964,7 @@ var ALMASA_DATA = {
         "scientificName": "Mangifera indica IQF",
         "brief": "Tranches et cubes de mangues dorées égyptiennes sans fibres surgelés individuellement, idéal pour pâtisseries, smoothies et restauration haut de gamme.",
         "description": "100 % naturel et sucré",
-        "image": "assets/images/products/frozen_mango.jpg",
+        "image": "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
         "origin": "Égypte (Ismaïlia & Vergers ALMASA)",
         "season": "Approvisionnement toute l'année (récolte Juil - Nov)",
         "temp": "-18°C ou inférieur",
@@ -5973,8 +5973,8 @@ var ALMASA_DATA = {
         "specs": "Chair dorée fondante sans fibres, 100% naturelle et sucrée.",
         "badge": "100 % naturel et sucré",
         "images": [
-          "assets/images/products/frozen_mango.jpg",
-          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg"
+          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
+          "assets/images/products/frozen_mango.jpg"
         ]
       },
       {
@@ -5986,7 +5986,7 @@ var ALMASA_DATA = {
         "scientificName": "Psidium guajava IQF",
         "brief": "Goyave blanche et rose égyptienne épépinée surgelée IQF, arôme tropical envoûtant et texture ferme pour les usines de jus et nectars.",
         "description": "Pulpe et tranches aromatiques",
-        "image": "assets/images/products/frozen_guava.jpg",
+        "image": "assets/images/products/almasa_frozen_guava_1kg.jpg",
         "origin": "Égypte",
         "season": "Approvisionnement toute l'année (récolte Août - Nov)",
         "temp": "-18°C ou inférieur",
@@ -5995,8 +5995,8 @@ var ALMASA_DATA = {
         "specs": "Sans pépins, arôme intense naturel, sans colorants artificiels.",
         "badge": "Pulpe et tranches aromatiques",
         "images": [
-          "assets/images/products/frozen_guava.jpg",
-          "assets/images/products/almasa_frozen_guava_1kg.jpg"
+          "assets/images/products/almasa_frozen_guava_1kg.jpg",
+          "assets/images/products/frozen_guava.jpg"
         ]
       },
       {
@@ -6029,7 +6029,7 @@ var ALMASA_DATA = {
         "scientificName": "Prunus persica IQF",
         "brief": "Oreillons et lamelles de pêches jaunes sucrées surgelées rapidement, préservant la teinte dorée et la fermeté pour desserts et confitures.",
         "description": "Qualité industrielle et détail",
-        "image": "assets/images/products/frozen_peaches.jpg",
+        "image": "assets/images/products/almasa_frozen_peaches_1kg.jpg",
         "origin": "Égypte",
         "season": "Approvisionnement toute l'année (récolte Avr - Juil)",
         "temp": "-18°C ou inférieur",
@@ -6038,8 +6038,8 @@ var ALMASA_DATA = {
         "specs": "Chair ferme dorée, équilibre sucre/acidité optimal.",
         "badge": "Qualité industrielle et détail",
         "images": [
-          "assets/images/products/frozen_peaches.jpg",
-          "assets/images/products/almasa_frozen_peaches_1kg.jpg"
+          "assets/images/products/almasa_frozen_peaches_1kg.jpg",
+          "assets/images/products/frozen_peaches.jpg"
         ]
       },
       {
@@ -6051,7 +6051,7 @@ var ALMASA_DATA = {
         "scientificName": "Punica granatum (Arilles IQF)",
         "brief": "Grains de grenade rouge rubis triés au laser et surgelés IQF, exempts de membranes et résidus, riches en puissants antioxydants naturels.",
         "description": "Arilles rubis 100 % purs",
-        "image": "assets/images/products/frozen_pomegranate.jpg",
+        "image": "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
         "origin": "Égypte (Assiout & Haute-Égypte)",
         "season": "Approvisionnement toute l'année (récolte Sep - Jan)",
         "temp": "-18°C ou inférieur",
@@ -6060,8 +6060,8 @@ var ALMASA_DATA = {
         "specs": "Tri optique laser 100% pur arille, zéro membrane, rouge profond.",
         "badge": "Arilles rubis 100 % purs",
         "images": [
-          "assets/images/products/frozen_pomegranate.jpg",
-          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg"
+          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
+          "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
       {
@@ -6073,7 +6073,7 @@ var ALMASA_DATA = {
         "scientificName": "Hylocereus undatus / polyrhizus",
         "brief": "Pitayas frais égyptiens d'une fraîcheur éclatante, à chair douce parsemée de graines croquantes, riches en antioxydants.",
         "description": "Variétés à chair blanche et rouge",
-        "image": "assets/images/products/fresh_dragon_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
         "origin": "Égypte (Vergers de Nubaria & Ismailia)",
         "season": "Juin - Décembre",
         "temp": "+6°C à +8°C (Humidité 85-90%)",
@@ -6082,8 +6082,8 @@ var ALMASA_DATA = {
         "specs": "Brix 12-15°, écailles vertes bien fraîches, peau rose éclatante sans défauts, conforme aux normes UE.",
         "badge": "Variétés à chair blanche et rouge",
         "images": [
-          "assets/images/products/fresh_dragon_fruit.jpg",
-          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
+          "assets/images/products/fresh_dragon_fruit.jpg"
         ]
       },
       {
@@ -6095,7 +6095,7 @@ var ALMASA_DATA = {
         "scientificName": "Passiflora edulis",
         "brief": "Fruits de la passion pourpres frais d'Égypte au parfum enivrant et à la pulpe dorée intensément aromatique.",
         "description": "Arôme intense et fort rendement en jus",
-        "image": "assets/images/products/fresh_passion_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
         "origin": "Égypte (Domaines de Nubaria & Route du Désert)",
         "season": "Juillet - Février",
         "temp": "+7°C à +10°C (Humidité 85-90%)",
@@ -6104,8 +6104,8 @@ var ALMASA_DATA = {
         "specs": "Teneur en pulpe > 35%, Brix 15-18°, épiderme pourpre lisse et brillant, qualité export supérieure.",
         "badge": "Arôme intense et fort rendement en jus",
         "images": [
-          "assets/images/products/fresh_passion_fruit.jpg",
-          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
+          "assets/images/products/fresh_passion_fruit.jpg"
         ]
       },
       {
@@ -6117,7 +6117,7 @@ var ALMASA_DATA = {
         "scientificName": "Litchi chinensis",
         "brief": "Litchis frais d'exception, à la saveur florale délicate et à la texture juteuse, expédiés par fret réfrigéré.",
         "description": "Pulpe nacrée translucide et sucrée",
-        "image": "assets/images/products/fresh_lychee.jpg",
+        "image": "assets/images/products/almasa_fresh_lychee_500g.jpg",
         "origin": "Égypte (Vergers Tropicaux du Delta)",
         "season": "Juin - Août",
         "temp": "+2°C à +4°C (Humidité 90-95%)",
@@ -6126,8 +6126,8 @@ var ALMASA_DATA = {
         "specs": "Brix 17-20°, écorce rouge rosé attrayante, chair translucide juteuse et très parfumée.",
         "badge": "Pulpe nacrée translucide et sucrée",
         "images": [
-          "assets/images/products/fresh_lychee.jpg",
-          "assets/images/products/almasa_fresh_lychee_500g.jpg"
+          "assets/images/products/almasa_fresh_lychee_500g.jpg",
+          "assets/images/products/fresh_lychee.jpg"
         ]
       },
       {
@@ -6139,7 +6139,7 @@ var ALMASA_DATA = {
         "scientificName": "Carica papaya",
         "brief": "Papayes fraîches Red Lady à la texture fondante et au goût subtilement sucré, riches en papaïne et vitamines.",
         "description": "Chair orangée dorée et sucrée",
-        "image": "assets/images/products/fresh_papaya.jpg",
+        "image": "assets/images/products/almasa_fresh_papaya_400g.jpg",
         "origin": "Égypte (Domaines de Toshka & Haute-Égypte)",
         "season": "Toute l'année (pic : Septembre - Mai)",
         "temp": "+10°C à +12°C (Humidité 85-90%)",
@@ -6148,8 +6148,8 @@ var ALMASA_DATA = {
         "specs": "Brix 12-14°, virage de couleur contrôlé (30-50%), pulpe ferme orange vif sans amertume.",
         "badge": "Chair orangée dorée et sucrée",
         "images": [
-          "assets/images/products/fresh_papaya.jpg",
-          "assets/images/products/almasa_fresh_papaya_400g.jpg"
+          "assets/images/products/almasa_fresh_papaya_400g.jpg",
+          "assets/images/products/fresh_papaya.jpg"
         ]
       },
       {
@@ -6182,7 +6182,7 @@ var ALMASA_DATA = {
         "scientificName": "Ananas comosus (MD2)",
         "brief": "Ananas MD2 Extra Sweet d'une douceur exceptionnelle et d'une jutosité intense, gorgé de soleil.",
         "description": "Extra sucré et très riche en jus",
-        "image": "assets/images/products/fresh_pineapple.jpg",
+        "image": "assets/images/products/almasa_fresh_pineapple_400g.jpg",
         "origin": "Nubaria, Toshka & Projets Agricoles du Nouveau Delta",
         "season": "Toute l'année",
         "temp": "+7°C à +10°C (Humidité 85-90%)",
@@ -6191,8 +6191,8 @@ var ALMASA_DATA = {
         "specs": "Brix 14-17°, coloration 2-4, couronne verte vigoureuse, chair jaune dorée sans fibres dures.",
         "badge": "Extra sucré et très riche en jus",
         "images": [
-          "assets/images/products/fresh_pineapple.jpg",
-          "assets/images/products/almasa_fresh_pineapple_400g.jpg"
+          "assets/images/products/almasa_fresh_pineapple_400g.jpg",
+          "assets/images/products/fresh_pineapple.jpg"
         ]
       },
       {
@@ -6821,7 +6821,7 @@ var ALMASA_DATA = {
         "scientificName": "Pisum sativum & Daucus carota",
         "brief": "Mélange classique et équilibré de petits pois tendres et de carottes coupées en dés réguliers.",
         "description": "Mélange premium 50/50 / en dés 10x10 mm",
-        "image": "assets/images/products/frozen_peas_carrots.jpg",
+        "image": "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
         "origin": "Égypte",
         "season": "Disponible toute l'année",
         "temp": "-18°C",
@@ -6830,8 +6830,8 @@ var ALMASA_DATA = {
         "specs": "Dés de carottes réguliers, pois tendres, surgélation individuelle fluide.",
         "badge": "Mélange premium 50/50 / en dés 10x10 mm",
         "images": [
-          "assets/images/products/frozen_peas_carrots.jpg",
-          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg"
+          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
+          "assets/images/products/frozen_peas_carrots.jpg"
         ]
       },
       {
@@ -8014,7 +8014,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "citrus",
         "categoryName": "Цитрусовые",
-        "image": "assets/images/products/fresh_valencia_orange.jpg",
+        "image": "assets/images/products/almasa_valencia_orange_400g.jpg",
         "badge": "Самый востребованный в мире",
         "season": "Январь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8024,8 +8024,8 @@ var ALMASA_DATA = {
         "specs": "Сочность 45%+, насыщенный цвет и плотная мякоть, эталонный сорт для глобального экспорта.",
         "description": "Самый востребованный в мире",
         "images": [
-          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/almasa_valencia_orange_400g.jpg",
+          "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -8078,7 +8078,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_grapes.jpg",
+        "image": "assets/images/products/almasa_fresh_grapes_500g.jpg",
         "badge": "Супериор, Флейм и Кримсон",
         "season": "Май - Сентябрь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8088,8 +8088,8 @@ var ALMASA_DATA = {
         "specs": "Крепкие хрустящие ягоды, прочные зеленые гребни, сахар от 16 до 20 Brix.",
         "description": "Супериор, Флейм и Кримсон",
         "images": [
-          "assets/images/products/fresh_grapes.jpg",
           "assets/images/products/almasa_fresh_grapes_500g.jpg",
+          "assets/images/products/fresh_grapes.jpg",
           "assets/images/grapes.jpg"
         ]
       },
@@ -8122,7 +8122,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "citrus",
         "categoryName": "Цитрусовые",
-        "image": "assets/images/products/fresh_summer_orange.jpg",
+        "image": "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
         "badge": "Летний урожай с высоким выходом сока",
         "season": "Февраль - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8132,8 +8132,8 @@ var ALMASA_DATA = {
         "specs": "Высокое содержание натурального сока (48%+), сбалансированный кисло-сладкий вкус, отличная лежкость при транспортировке.",
         "description": "Летний урожай с высоким выходом сока",
         "images": [
-          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/almasa_fresh_summer_orange_1kg.jpg",
+          "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -8170,7 +8170,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_mango.jpg",
+        "image": "assets/images/products/almasa_fresh_mango_400g.jpg",
         "badge": "Нежная мякоть без волокон, класс А",
         "season": "Июль - Ноябрь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8180,8 +8180,8 @@ var ALMASA_DATA = {
         "specs": "Безупречная мякоть без волокон, богатейший тропический аромат и естественная сладость.",
         "description": "Нежная мякоть без волокон, класс А",
         "images": [
-          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/almasa_fresh_mango_400g.jpg",
+          "assets/images/products/fresh_mango.jpg",
           "assets/images/products/frozen_mango.jpg"
         ]
       },
@@ -8191,7 +8191,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_blueberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blueberries_125g.jpg",
         "badge": "Суперфуд, богатый антиоксидантами",
         "season": "Январь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8201,8 +8201,8 @@ var ALMASA_DATA = {
         "specs": "Плотная ягода с естественным матовым налетом, сладкий сбалансированный вкус.",
         "description": "Суперфуд, богатый антиоксидантами",
         "images": [
-          "assets/images/products/fresh_blueberries.jpg",
-          "assets/images/products/almasa_fresh_blueberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blueberries_125g.jpg",
+          "assets/images/products/fresh_blueberries.jpg"
         ]
       },
       {
@@ -8211,7 +8211,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_blackberries.jpg",
+        "image": "assets/images/products/almasa_fresh_blackberries_125g.jpg",
         "badge": "Глянцевая крупная ежевика",
         "season": "Февраль - Июнь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8221,8 +8221,8 @@ var ALMASA_DATA = {
         "specs": "Глянцево-черный цвет, плотная консистенция, насыщенный ягодный аромат.",
         "description": "Глянцевая крупная ежевика",
         "images": [
-          "assets/images/products/fresh_blackberries.jpg",
-          "assets/images/products/almasa_fresh_blackberries_125g.jpg"
+          "assets/images/products/almasa_fresh_blackberries_125g.jpg",
+          "assets/images/products/fresh_blackberries.jpg"
         ]
       },
       {
@@ -8231,7 +8231,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_raspberries.jpg",
+        "image": "assets/images/products/almasa_fresh_raspberries_125g.jpg",
         "badge": "Бархатистые рубиновые ягоды",
         "season": "Январь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8241,8 +8241,8 @@ var ALMASA_DATA = {
         "specs": "Бережный ручной сбор в защитных перчатках, мгновенное охлаждение.",
         "description": "Бархатистые рубиновые ягоды",
         "images": [
-          "assets/images/products/fresh_raspberries.jpg",
-          "assets/images/products/almasa_fresh_raspberries_125g.jpg"
+          "assets/images/products/almasa_fresh_raspberries_125g.jpg",
+          "assets/images/products/fresh_raspberries.jpg"
         ]
       },
       {
@@ -8270,7 +8270,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_peaches.jpg",
+        "image": "assets/images/products/almasa_fresh_peaches_400g.jpg",
         "badge": "Ароматный сладкий косточковый плод",
         "season": "Апрель - Июль",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8280,8 +8280,8 @@ var ALMASA_DATA = {
         "specs": "Бархатистая кожица, сочная волокнистая мякоть, высокий уровень сахаристости.",
         "description": "Ароматный сладкий косточковый плод",
         "images": [
-          "assets/images/products/fresh_peaches.jpg",
-          "assets/images/products/almasa_fresh_peaches_400g.jpg"
+          "assets/images/products/almasa_fresh_peaches_400g.jpg",
+          "assets/images/products/fresh_peaches.jpg"
         ]
       },
       {
@@ -8290,7 +8290,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_guava.jpg",
+        "image": "assets/images/products/almasa_fresh_guava_400g.jpg",
         "badge": "Тропическая гуава с ярким ароматом",
         "season": "Август - Ноябрь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8300,8 +8300,8 @@ var ALMASA_DATA = {
         "specs": "Знаменитый интенсивный аромат египетской гуавы, плотная мякоть, высочайший витаминный профиль.",
         "description": "Тропическая гуава с ярким ароматом",
         "images": [
-          "assets/images/products/fresh_guava.jpg",
-          "assets/images/products/almasa_fresh_guava_400g.jpg"
+          "assets/images/products/almasa_fresh_guava_400g.jpg",
+          "assets/images/products/fresh_guava.jpg"
         ]
       },
       {
@@ -8310,7 +8310,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_lime.jpg",
+        "image": "assets/images/products/almasa_fresh_lime_400g.jpg",
         "badge": "Египетский лайм, сочный и с яркой кислинкой",
         "season": "Круглый год (пик Авг - Дек)",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8320,8 +8320,8 @@ var ALMASA_DATA = {
         "specs": "Ярко-зеленая кожура, высокая концентрация эфирных масел и сока, длительный срок хранения.",
         "description": "Египетский лайм, сочный и с яркой кислинкой",
         "images": [
-          "assets/images/products/fresh_lime.jpg",
-          "assets/images/products/almasa_fresh_lime_400g.jpg"
+          "assets/images/products/almasa_fresh_lime_400g.jpg",
+          "assets/images/products/fresh_lime.jpg"
         ]
       },
       {
@@ -8330,7 +8330,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_eureka_lemon.jpg",
+        "image": "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
         "badge": "Гладкие ярко-жёлтые лимоны",
         "season": "Ноябрь - Апрель",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8340,8 +8340,8 @@ var ALMASA_DATA = {
         "specs": "Глянцевая желтая кожура, сочность свыше 35%, сорт Эврика и Адалия без дефектов.",
         "description": "Гладкие ярко-жёлтые лимоны",
         "images": [
-          "assets/images/products/fresh_eureka_lemon.jpg",
-          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg"
+          "assets/images/products/almasa_fresh_eureka_lemon_400g.jpg",
+          "assets/images/products/fresh_eureka_lemon.jpg"
         ]
       },
       {
@@ -8369,7 +8369,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-fruits",
         "categoryName": "Свежие фрукты",
-        "image": "assets/images/products/fresh_cantaloupe.jpg",
+        "image": "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
         "badge": "Сладкие ароматные Galia и канталупа",
         "season": "Апрель - Октябрь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8379,8 +8379,8 @@ var ALMASA_DATA = {
         "specs": "Сетчатая кожура, нежная зеленовато-оранжевая мякоть, высокий уровень сладости (Brix 12%+).",
         "description": "Сладкие ароматные Galia и канталупа",
         "images": [
-          "assets/images/products/fresh_cantaloupe.jpg",
-          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg"
+          "assets/images/products/almasa_fresh_cantaloupe_400g.jpg",
+          "assets/images/products/fresh_cantaloupe.jpg"
         ]
       },
       {
@@ -8429,7 +8429,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-veg",
         "categoryName": "Свежие овощи",
-        "image": "assets/images/products/fresh_bell_peppers.jpg",
+        "image": "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
         "badge": "Тепличный, класс А",
         "season": "Октябрь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8439,8 +8439,8 @@ var ALMASA_DATA = {
         "specs": "Толстостенный, плотный, сочный перец кубовидной формы без трещин и солнечных ожогов.",
         "description": "Тепличный, класс А",
         "images": [
-          "assets/images/products/fresh_bell_peppers.jpg",
-          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg"
+          "assets/images/products/almasa_fresh_bell_peppers_500g.jpg",
+          "assets/images/products/fresh_bell_peppers.jpg"
         ]
       },
       {
@@ -8469,7 +8469,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-veg",
         "categoryName": "Свежие овощи",
-        "image": "assets/images/products/fresh_green_beans.jpg",
+        "image": "assets/images/products/almasa_fresh_green_beans_500g.jpg",
         "badge": "Собран вручную, экстра тонкий",
         "season": "Октябрь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8479,8 +8479,8 @@ var ALMASA_DATA = {
         "specs": "Тонкие нежные стручки без жестких волокон, ярко-зеленый цвет, строгий ручной отбор.",
         "description": "Собран вручную, экстра тонкий",
         "images": [
-          "assets/images/products/fresh_green_beans.jpg",
-          "assets/images/products/almasa_fresh_green_beans_500g.jpg"
+          "assets/images/products/almasa_fresh_green_beans_500g.jpg",
+          "assets/images/products/fresh_green_beans.jpg"
         ]
       },
       {
@@ -8489,7 +8489,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-veg",
         "categoryName": "Свежие овощи",
-        "image": "assets/images/products/fresh_green_peas.jpg",
+        "image": "assets/images/products/almasa_fresh_green_peas_400g.jpg",
         "badge": "Сладкие и нежные стручки",
         "season": "Декабрь - Апрель",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8499,8 +8499,8 @@ var ALMASA_DATA = {
         "specs": "Молодая сладкая фасоль и горошек, сохраняющие природную сочность и витамины.",
         "description": "Сладкие и нежные стручки",
         "images": [
-          "assets/images/products/fresh_green_peas.jpg",
-          "assets/images/products/almasa_fresh_green_peas_400g.jpg"
+          "assets/images/products/almasa_fresh_green_peas_400g.jpg",
+          "assets/images/products/fresh_green_peas.jpg"
         ]
       },
       {
@@ -8529,7 +8529,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-veg",
         "categoryName": "Свежие овощи",
-        "image": "assets/images/products/fresh_cabbage.jpg",
+        "image": "assets/images/products/almasa_fresh_cabbage_400g.jpg",
         "badge": "Плотные кочаны экспортного качества",
         "season": "Ноябрь - Май",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8539,8 +8539,8 @@ var ALMASA_DATA = {
         "specs": "Плотная структура, гладкие листья, отличная транспортабельность на дальние расстояния.",
         "description": "Плотные кочаны экспортного качества",
         "images": [
-          "assets/images/products/fresh_cabbage.jpg",
-          "assets/images/products/almasa_fresh_cabbage_400g.jpg"
+          "assets/images/products/almasa_fresh_cabbage_400g.jpg",
+          "assets/images/products/fresh_cabbage.jpg"
         ]
       },
       {
@@ -8568,7 +8568,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-fruits",
         "categoryName": "Замороженные фрукты",
-        "image": "assets/images/products/frozen_strawberries.jpg",
+        "image": "assets/images/products/almasa_frozen_strawberries_400g.jpg",
         "badge": "Класс А, целые, IQF",
         "season": "Поставки круглый год (урожай Ноя - Май)",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -8578,8 +8578,8 @@ var ALMASA_DATA = {
         "specs": "Шоковая заморозка IQF, индивидуально замороженные ягоды без ледяной глазури, 100% натуральный продукт.",
         "description": "Класс А, целые, IQF",
         "images": [
-          "assets/images/products/frozen_strawberries.jpg",
-          "assets/images/products/almasa_frozen_strawberries_400g.jpg"
+          "assets/images/products/almasa_frozen_strawberries_400g.jpg",
+          "assets/images/products/frozen_strawberries.jpg"
         ]
       },
       {
@@ -8588,7 +8588,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-fruits",
         "categoryName": "Замороженные фрукты",
-        "image": "assets/images/products/frozen_mango.jpg",
+        "image": "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
         "badge": "100% натуральный и сладкий",
         "season": "Поставки круглый год (урожай Июл - Ноя)",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -8598,8 +8598,8 @@ var ALMASA_DATA = {
         "specs": "Спелое манго сорта Кейт без волокон, сохраняет идеальную форму и сладость при размораживании.",
         "description": "100% натуральный и сладкий",
         "images": [
-          "assets/images/products/frozen_mango.jpg",
-          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg"
+          "assets/images/products/almasa_frozen_mango_slices_chunks_1kg.jpg",
+          "assets/images/products/frozen_mango.jpg"
         ]
       },
       {
@@ -8608,7 +8608,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-fruits",
         "categoryName": "Замороженные фрукты",
-        "image": "assets/images/products/frozen_guava.jpg",
+        "image": "assets/images/products/almasa_frozen_guava_1kg.jpg",
         "badge": "Ароматная мякоть и ломтики",
         "season": "Поставки круглый год (урожай Авг - Ноя)",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -8618,8 +8618,8 @@ var ALMASA_DATA = {
         "specs": "Натуральная белая гуава с сохранением насыщенного тропического аромата.",
         "description": "Ароматная мякоть и ломтики",
         "images": [
-          "assets/images/products/frozen_guava.jpg",
-          "assets/images/products/almasa_frozen_guava_1kg.jpg"
+          "assets/images/products/almasa_frozen_guava_1kg.jpg",
+          "assets/images/products/frozen_guava.jpg"
         ]
       },
       {
@@ -8647,7 +8647,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-fruits",
         "categoryName": "Замороженные фрукты",
-        "image": "assets/images/products/frozen_peaches.jpg",
+        "image": "assets/images/products/almasa_frozen_peaches_1kg.jpg",
         "badge": "Промышленный и розничный сорт",
         "season": "Поставки круглый год (урожай Апр - Июл)",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -8657,8 +8657,8 @@ var ALMASA_DATA = {
         "specs": "Спелые персики желтомясых сортов, бланшированные, без кожуры или с тонкой кожурой.",
         "description": "Промышленный и розничный сорт",
         "images": [
-          "assets/images/products/frozen_peaches.jpg",
-          "assets/images/products/almasa_frozen_peaches_1kg.jpg"
+          "assets/images/products/almasa_frozen_peaches_1kg.jpg",
+          "assets/images/products/frozen_peaches.jpg"
         ]
       },
       {
@@ -8667,7 +8667,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-fruits",
         "categoryName": "Замороженные фрукты",
-        "image": "assets/images/products/frozen_pomegranate.jpg",
+        "image": "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
         "badge": "100% чистые рубиновые зёрна",
         "season": "Поставки круглый год (урожай Сен - Янв)",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -8677,8 +8677,8 @@ var ALMASA_DATA = {
         "specs": "Оптическая сепарация зерен, отсутствие белых перепонок, чистота 99.9%.",
         "description": "100% чистые рубиновые зёрна",
         "images": [
-          "assets/images/products/frozen_pomegranate.jpg",
-          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg"
+          "assets/images/products/almasa_frozen_pomegranate_arils_500g.jpg",
+          "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
       {
@@ -8687,7 +8687,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-exotic",
         "categoryName": "Экзотические фрукты",
-        "image": "assets/images/products/fresh_dragon_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
         "badge": "Сорта с белой и красной мякотью",
         "season": "Июнь - Декабрь",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8697,8 +8697,8 @@ var ALMASA_DATA = {
         "specs": "Яркие чешуйки, сочная освежающая мякоть с микросеменами, высокое содержание железа.",
         "description": "Сорта с белой и красной мякотью",
         "images": [
-          "assets/images/products/fresh_dragon_fruit.jpg",
-          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_dragon_fruit_400g.jpg",
+          "assets/images/products/fresh_dragon_fruit.jpg"
         ]
       },
       {
@@ -8707,7 +8707,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-exotic",
         "categoryName": "Экзотические фрукты",
-        "image": "assets/images/products/fresh_passion_fruit.jpg",
+        "image": "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
         "badge": "Насыщенный аромат и высокий выход сока",
         "season": "Июль - Февраль",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8717,8 +8717,8 @@ var ALMASA_DATA = {
         "specs": "Высокая концентрация сока, насыщенный кисло-сладкий аромат тропиков.",
         "description": "Насыщенный аромат и высокий выход сока",
         "images": [
-          "assets/images/products/fresh_passion_fruit.jpg",
-          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg"
+          "assets/images/products/almasa_fresh_passion_fruit_400g.jpg",
+          "assets/images/products/fresh_passion_fruit.jpg"
         ]
       },
       {
@@ -8727,7 +8727,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-exotic",
         "categoryName": "Экзотические фрукты",
-        "image": "assets/images/products/fresh_lychee.jpg",
+        "image": "assets/images/products/almasa_fresh_lychee_500g.jpg",
         "badge": "Сладкая полупрозрачная жемчужная мякоть",
         "season": "Июнь - Август",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8737,8 +8737,8 @@ var ALMASA_DATA = {
         "specs": "Розовая бугристая кожура, полупрозрачная сочная сладкая мякоть с цветочным ароматом.",
         "description": "Сладкая полупрозрачная жемчужная мякоть",
         "images": [
-          "assets/images/products/fresh_lychee.jpg",
-          "assets/images/products/almasa_fresh_lychee_500g.jpg"
+          "assets/images/products/almasa_fresh_lychee_500g.jpg",
+          "assets/images/products/fresh_lychee.jpg"
         ]
       },
       {
@@ -8747,7 +8747,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-exotic",
         "categoryName": "Экзотические фрукты",
-        "image": "assets/images/products/fresh_papaya.jpg",
+        "image": "assets/images/products/almasa_fresh_papaya_400g.jpg",
         "badge": "Золотисто-оранжевая сладкая мякоть",
         "season": "Круглый год (пик: Сентябрь - Май)",
         "origin": "Египет (Фермы «Аль-Маса»)",
@@ -8757,8 +8757,8 @@ var ALMASA_DATA = {
         "specs": "Оранжево-красная сладкая мякоть, отсутствие горечи, высокое содержание папаина.",
         "description": "Золотисто-оранжевая сладкая мякоть",
         "images": [
-          "assets/images/products/fresh_papaya.jpg",
-          "assets/images/products/almasa_fresh_papaya_400g.jpg"
+          "assets/images/products/almasa_fresh_papaya_400g.jpg",
+          "assets/images/products/fresh_papaya.jpg"
         ]
       },
       {
@@ -8786,7 +8786,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "fresh-exotic",
         "categoryName": "Экзотические фрукты",
-        "image": "assets/images/products/fresh_pineapple.jpg",
+        "image": "assets/images/products/almasa_fresh_pineapple_400g.jpg",
         "badge": "Особо сладкий и очень сочный",
         "season": "Круглый год",
         "origin": "Отборный импорт «Аль-Маса»",
@@ -8796,8 +8796,8 @@ var ALMASA_DATA = {
         "specs": "Золотистая мякоть, повышенное содержание сахара, низкая кислотность.",
         "description": "Особо сладкий и очень сочный",
         "images": [
-          "assets/images/products/fresh_pineapple.jpg",
-          "assets/images/products/almasa_fresh_pineapple_400g.jpg"
+          "assets/images/products/almasa_fresh_pineapple_400g.jpg",
+          "assets/images/products/fresh_pineapple.jpg"
         ]
       },
       {
@@ -9393,7 +9393,7 @@ var ALMASA_DATA = {
         "tradeType": "export",
         "category": "frozen-veg",
         "categoryName": "Замороженные овощи",
-        "image": "assets/images/products/frozen_peas_carrots.jpg",
+        "image": "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
         "badge": "Премиальная смесь 50/50 / кубик 10x10 мм",
         "season": "Доступно круглый год",
         "origin": "Египет (Заводы «Аль-Маса»)",
@@ -9403,8 +9403,8 @@ var ALMASA_DATA = {
         "specs": "Равномерная нарезка кубиков моркови и нежный сладкий горошек.",
         "description": "Премиальная смесь 50/50 / кубик 10x10 мм",
         "images": [
-          "assets/images/products/frozen_peas_carrots.jpg",
-          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg"
+          "assets/images/products/almasa_frozen_peas_carrots_400g.jpg",
+          "assets/images/products/frozen_peas_carrots.jpg"
         ]
       },
       {
