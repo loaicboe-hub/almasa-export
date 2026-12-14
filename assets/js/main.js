@@ -258,7 +258,7 @@ async function fetchLiveContent() {
           6: 'Crops & Grains'
         };
 
-        if (ALMASA_DATA && ALMASA_DATA.ar) {
+        if (ALMASA_DATA && ALMASA_DATA.ar && !(Array.isArray(ALMASA_DATA.ar.products) && ALMASA_DATA.ar.products.length)) {
           ALMASA_DATA.ar.products = prodData.data.map(p => {
             const pImages = (Array.isArray(p.images) && p.images.length > 0)
               ? p.images.filter(Boolean).slice(0, 5)
@@ -285,7 +285,7 @@ async function fetchLiveContent() {
           });
         }
 
-        if (ALMASA_DATA && ALMASA_DATA.en) {
+        if (ALMASA_DATA && ALMASA_DATA.en && !(Array.isArray(ALMASA_DATA.en.products) && ALMASA_DATA.en.products.length)) {
           ALMASA_DATA.en.products = prodData.data.map(p => {
             const pImages = (Array.isArray(p.images) && p.images.length > 0)
               ? p.images.filter(Boolean).slice(0, 5)
@@ -312,7 +312,7 @@ async function fetchLiveContent() {
           });
         }
 
-        if (ALMASA_DATA && ALMASA_DATA.fr) {
+        if (ALMASA_DATA && ALMASA_DATA.fr && !(Array.isArray(ALMASA_DATA.fr.products) && ALMASA_DATA.fr.products.length)) {
           const catNameMapFr = {
             1: 'Fruits Frais',
             2: 'Légumes Frais',
@@ -347,7 +347,7 @@ async function fetchLiveContent() {
           });
         }
 
-        if (ALMASA_DATA && ALMASA_DATA.ru) {
+        if (ALMASA_DATA && ALMASA_DATA.ru && !(Array.isArray(ALMASA_DATA.ru.products) && ALMASA_DATA.ru.products.length)) {
           const catNameMapRu = {
             1: 'Свежие фрукты',
             2: 'Свежие овощи',
