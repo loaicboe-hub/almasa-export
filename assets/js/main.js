@@ -234,7 +234,12 @@ async function fetchLiveContent() {
           3: 'fresh-exotic',
           4: 'frozen-fruits',
           5: 'frozen-veg',
-          6: 'grains'
+          6: 'grains',
+          7: 'dates',
+          8: 'spices',
+          9: 'nuts',
+          10: 'frozen-potato',
+          11: 'citrus'
         };
         const catNameMapAr = {
           1: 'فواكه طازجة',
@@ -634,6 +639,11 @@ function renderStaticTexts() {
   setElText('filterFrozenFruits', ui.filterFrozenFruits);
   setElText('filterFrozenVeg', ui.filterFrozenVeg);
   setElText('filterGrains', ui.filterGrains);
+  setElText('filterDates', ui.filterDates);
+  setElText('filterSpices', ui.filterSpices);
+  setElText('filterNuts', ui.filterNuts);
+  setElText('filterFrozenPotato', ui.filterFrozenPotato);
+  setElText('filterCitrus', ui.filterCitrus);
 
   // Farms Section
   setElText('farmsSectionSubtitle', ui.farmsSubtitle);

@@ -3210,16 +3210,40 @@ html[dir="ltr"] .nav-dropdown-item:hover {
 .modal-spec-row {
   display: flex;
   justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
   font-size: 0.88rem;
 }
 
 .modal-spec-row .spec-label {
   color: var(--text-muted);
+  flex: 0 1 auto;
+  max-width: 45%;
+  overflow-wrap: break-word;
 }
 
 .modal-spec-row .spec-val {
   color: var(--gold-light);
   font-weight: 600;
+  flex: 1 1 auto;
+  min-width: 0;
+  text-align: end;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 520px) {
+  .modal-spec-row {
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .modal-spec-row .spec-label {
+    max-width: none;
+  }
+
+  .modal-spec-row .spec-val {
+    text-align: start;
+  }
 }
 
 .modal-actions-box {

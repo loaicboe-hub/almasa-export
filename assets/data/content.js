@@ -52,6 +52,11 @@ var ALMASA_DATA = {
       "filterFrozenFruits": "فواكه مجمدة",
       "filterFrozenVeg": "خضروات مجمدة",
       "filterGrains": "حبوب ومحاصيل",
+      "filterCitrus": "موالح",
+      "filterFrozenPotato": "البطاطس المجمدة",
+      "filterNuts": "المكسرات",
+      "filterSpices": "توابل وأعشاب",
+      "filterDates": "التمر",
       "farmsSubtitle": "ري محوري واستدامة زراعية",
       "farmsTitle": "الاستثمار الزراعي (أكثر من 620 فدان)",
       "farmsDesc": "استثمارات زراعية تعتمد على الإنتاج المستدام وتطوير البنية التحتية عبر مزارع نموذجية مجهزة بأحدث شبكات الري المحوري.",
@@ -201,8 +206,8 @@ var ALMASA_DATA = {
         "id": "valencia-orange",
         "tradeType": "export",
         "name": "برتقال فالنسيا مصري للتصدير",
-        "category": "fresh-fruits",
-        "categoryName": "فواكه طازجة",
+        "category": "citrus",
+        "categoryName": "موالح",
         "image": "assets/images/products/fresh_valencia_orange.jpg",
         "badge": "الأكثر طلباً عالمياً",
         "season": "يناير - مايو",
@@ -234,8 +239,7 @@ var ALMASA_DATA = {
         "temp": "+0.5° إلى +1.5° مئوية (رطوبة 90-95%)",
         "specs": "لون أحمر ياقوتي 90%+، حبات صلبة متماسكة، نسبة بركس 8°+، صفر متبقيات مبيدات، قطاف فجرى وتبريد سريع.",
         "description": "شحن جوي وبحري سريع",
-        "images": [
-          "assets/images/products/fresh_strawberries.jpg"
+        "images": ["assets/images/products/fresh_strawberries.jpg", "assets/images/products/almasa_strawberries_500g.jpg"
         ]
       },
       {
@@ -253,8 +257,7 @@ var ALMASA_DATA = {
         "temp": "+5° إلى +6° مئوية",
         "specs": "بذور ياقوتية داكنة عصيرية، قشرة صلبة لامعة خالية من الخدوش، غني بمضادات الأكسدة والبوليفينول.",
         "description": "لون ياقوتي فاخر",
-        "images": [
-          "assets/images/products/fresh_pomegranates.jpg",
+        "images": ["assets/images/products/fresh_pomegranates.jpg", "assets/images/products/almasa_pomegranates_5kg.jpg",
           "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
@@ -282,8 +285,8 @@ var ALMASA_DATA = {
         "id": "fresh-navel-orange",
         "tradeType": "export",
         "name": "برتقال بسرة مصري فاخر",
-        "category": "fresh-fruits",
-        "categoryName": "فواكه طازجة",
+        "category": "citrus",
+        "categoryName": "موالح",
         "image": "assets/images/products/fresh_navel_orange.jpg",
         "badge": "حلاوة طبيعية وقشرة سهلة التقشير",
         "season": "نوفمبر - مارس",
@@ -293,8 +296,7 @@ var ALMASA_DATA = {
         "temp": "+3° إلى +5° مئوية (تهوية 15-20 CBM)",
         "specs": "نسبة عصير تفوق 42%، قشرة برتقالية زاهية سهلة التقشير، خالي من البذور ومطابق لمواصفات التصدير الأوروبية والخليجية.",
         "description": "حلاوة طبيعية وقشرة سهلة التقشير",
-        "images": [
-          "assets/images/products/fresh_navel_orange.jpg",
+        "images": ["assets/images/products/fresh_navel_orange.jpg", "assets/images/products/almasa_navel_oranges_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -304,8 +306,8 @@ var ALMASA_DATA = {
         "id": "fresh-summer-orange",
         "tradeType": "export",
         "name": "برتقال صيفي مصري",
-        "category": "fresh-fruits",
-        "categoryName": "فواكه طازجة",
+        "category": "citrus",
+        "categoryName": "موالح",
         "image": "assets/images/products/fresh_summer_orange.jpg",
         "badge": "عصارة وفيرة وجودة تصدير",
         "season": "فبراير - مايو",
@@ -326,8 +328,8 @@ var ALMASA_DATA = {
         "id": "fresh-murcott-tangerine",
         "tradeType": "export",
         "name": "يوسفي موركيت مصري فاخر",
-        "category": "fresh-fruits",
-        "categoryName": "فواكه طازجة",
+        "category": "citrus",
+        "categoryName": "موالح",
         "image": "assets/images/products/fresh_murcott_tangerine.jpg",
         "badge": "نكهة عسلية ولون برتقالي محمر",
         "season": "يناير - أبريل",
@@ -337,8 +339,7 @@ var ALMASA_DATA = {
         "temp": "+4° إلى +6° مئوية",
         "specs": "حلاوة سكرية عسلية استثنائية (بركس 12.5°+)، لون قشرة نحاسي محمر لامع، لب عصيري غني وسهل التقشير.",
         "description": "نكهة عسلية ولون برتقالي محمر",
-        "images": [
-          "assets/images/products/fresh_murcott_tangerine.jpg",
+        "images": ["assets/images/products/fresh_murcott_tangerine.jpg", "assets/images/products/almasa_murcott_gift_5kg.jpg", "assets/images/products/almasa_murcott_mandarins_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
@@ -570,8 +571,7 @@ var ALMASA_DATA = {
         "temp": "+4° إلى +8° مئوية",
         "specs": "أصناف سبونتا وهيرمس وروزيتا، قشرة ذهبية ناعمة، معتمدة كلياً للاتحاد الأوروبي وروسيا والخليج.",
         "description": "خالية من العفن البني",
-        "images": [
-          "assets/images/products/fresh_potatoes.jpg",
+        "images": ["assets/images/products/fresh_potatoes.jpg", "assets/images/products/almasa_spunta_potatoes_25kg.jpg",
           "assets/images/potatoes.jpg"
         ]
       },
@@ -628,8 +628,7 @@ var ALMASA_DATA = {
         "temp": "+0.5° إلى +2° مئوية (رطوبة نسبية 95%)",
         "specs": "رؤوس ممتلئة خضراء نضرة، مبردة بتقنية Vacuum Cooling فور الحصاد للحفاظ على قرمشتها لأطول فترة.",
         "description": "حبات مقرمشة مبردة فورياً",
-        "images": [
-          "assets/images/products/fresh_iceberg_lettuce.jpg"
+        "images": ["assets/images/products/fresh_iceberg_lettuce.jpg", "assets/images/products/almasa_iceberg_lettuce_crate.jpg"
         ]
       },
       {
@@ -685,8 +684,7 @@ var ALMASA_DATA = {
         "temp": "0° إلى +2° مئوية",
         "specs": "جزر مغسول ومصقول مائياً ومفرز إلكترونياً، قشرة ناعمة خالية من العيوب والتشققات، نسبة سكر مرتفعة.",
         "description": "لون برتقالي ناصع وقرمشة فائقة",
-        "images": [
-          "assets/images/products/fresh_carrots.jpg"
+        "images": ["assets/images/products/fresh_carrots.jpg", "assets/images/products/almasa_carrots_10kg.jpg"
         ]
       },
       {
@@ -782,6 +780,25 @@ var ALMASA_DATA = {
         "description": "رائحة ونكهة طبيعية",
         "images": [
           "assets/images/products/frozen_guava.jpg"
+        ]
+      },
+      {
+        "id": "frozen-prickly-pear",
+        "tradeType": "export",
+        "name": "تين شوكي مصري مجمد (مقشر ومكعبات IQF)",
+        "category": "frozen-fruits",
+        "categoryName": "فواكه مجمدة",
+        "image": "assets/images/products/almasa_frozen_prickly_pear_400g.jpg",
+        "badge": "مقشر ومكعبات جاهزة للتقديم",
+        "season": "يوليو - أكتوبر (ومتوافر مدار السنة)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "تين شوكي مقشر مكعبات 20 مم أو حبات كاملة",
+        "packaging": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+        "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
+        "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
+        "description": "مقشر ومكعبات جاهزة للتقديم",
+        "images": [
+          "assets/images/products/almasa_frozen_prickly_pear_400g.jpg"
         ]
       },
       {
@@ -956,6 +973,25 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-white-pumpkin-seeds-100g",
+        "tradeType": "export",
+        "name": "لب أبيض مقرمش مملح (100 جم)",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg",
+        "badge": "محمص ومملح خفيف 100% طبيعي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "عبوة 100 جم جاهزة للرف",
+        "packaging": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "محمص ومملح خفيف، غني بالزنك والمغنيسيوم ومصدر جيد للألياف، بدون إضافات صناعية.",
+        "description": "محمص ومملح خفيف 100% طبيعي",
+        "images": [
+          "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg"
+        ]
+      },
+      {
         "id": "super-melon-seeds",
         "tradeType": "export",
         "name": "لب سوبر مصري فاخر (بزر بطيخ إسماعيلية)",
@@ -972,6 +1008,25 @@ var ALMASA_DATA = {
         "description": "سوبر جامبو درجة أولى",
         "images": [
           "assets/images/products/super_melon_seeds.jpg"
+        ]
+      },
+      {
+        "id": "salted-black-watermelon-seeds-100g",
+        "tradeType": "export",
+        "name": "لب أسود مملح (100 جم)",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg",
+        "badge": "محمص ومملح خفيف 100% طبيعي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "عبوة 100 جم جاهزة للرف",
+        "packaging": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "محمص ومملح خفيف، غني بالزنك والمغنيسيوم ومصدر جيد للألياف، بدون إضافات صناعية.",
+        "description": "محمص ومملح خفيف 100% طبيعي",
+        "images": [
+          "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg"
         ]
       },
       {
@@ -1009,7 +1064,8 @@ var ALMASA_DATA = {
         "specs": "رطوبة ≤ 13%، شوائب ≤ 0.5%، خالية تماماً من الكسر والتبقع اللوني، سريعة الطهي وقوام متماسك.",
         "description": "بياض ناصع فرز ليزر 99.5%",
         "images": [
-          "assets/images/products/white_navy_beans.jpg"
+          "assets/images/products/white_navy_beans.jpg",
+          "assets/images/products/almasa_white_beans_400g.jpg",
         ]
       },
       {
@@ -1028,7 +1084,8 @@ var ALMASA_DATA = {
         "specs": "رطوبة ≤ 12%، نقاء 99%، عين سوداء بارزة ومحددة بدون تصبغات، خالية تماماً من خنافس البقول.",
         "description": "حبة ممتلئة فرز إلكتروني",
         "images": [
-          "assets/images/products/black_eyed_peas.jpg"
+          "assets/images/products/black_eyed_peas.jpg",
+          "assets/images/products/almasa_lobia_black_eyed_peas_400g.jpg",
         ]
       },
       {
@@ -1047,7 +1104,8 @@ var ALMASA_DATA = {
         "specs": "رطوبة ≤ 12.5%، نقاء 99%، قشرة رقيقة ولون فاتح ذهبي، خالي من الثقوب وسهل التسوية.",
         "description": "حبة عريضة بلدي فاخرة",
         "images": [
-          "assets/images/products/fava_beans.jpg"
+          "assets/images/products/fava_beans.jpg",
+          "assets/images/products/almasa_fava_beans_400g.jpg",
         ]
       },
       {
@@ -1066,7 +1124,236 @@ var ALMASA_DATA = {
         "specs": "نقاء 99.7% سورتكس، رطوبة ≤ 12%، خالي من الغبار والمواد الدقيقة، حبات مصقولة متجانسة اللون.",
         "description": "مغسول وملمع بالزيت النباتي أو طبيعي",
         "images": [
-          "assets/images/products/red_lentils.jpg"
+          "assets/images/products/red_lentils.jpg",
+          "assets/images/products/almasa_egyptian_lentils_400g.jpg",
+        ]
+      },
+      {
+        "id": "yellow-lentils",
+        "tradeType": "export",
+        "name": "عدس أصفر مصري مجفف (مقشور)",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_yellow_lentils_400g.jpg",
+        "badge": "حبوب ذهبية مقشورة جاهزة للطهي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "عدس أصفر مقشور نمرة 1",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "عدس أصفر مقشور عالي الجودة، منزوع الشوائب بفرز إلكتروني، خالي من الإضافات الصناعية.",
+        "description": "حبوب ذهبية مقشورة جاهزة للطهي",
+        "images": [
+          "assets/images/products/almasa_yellow_lentils_400g.jpg"
+        ]
+      },
+      {
+        "id": "raisins",
+        "tradeType": "export",
+        "name": "زبيب مصري مجفف فاخر",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_raisins_400g.jpg",
+        "badge": "زبيب ذهبي وأسود مجفف طبيعياً",
+        "season": "يوليو - أكتوبر (ومتوافر طوال العام)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "زبيب ذهبي وأسود (منزوع النوى)",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "زبيب مجفف طبيعياً بدون سكر مضاف أو مواد حافظة، غني بالألياف ومصدر طبيعي للطاقة.",
+        "description": "زبيب ذهبي وأسود مجفف طبيعياً",
+        "images": [
+          "assets/images/products/almasa_raisins_400g.jpg"
+        ]
+      },
+      {
+        "id": "tamarind",
+        "tradeType": "export",
+        "name": "تمر هندي فاخر (100 جم)",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_tamarind_100g.jpg",
+        "badge": "تمر هندي طبيعي بدون إضافات",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (أسوان والصعيد)",
+        "sizes": "عبوة 100 جم جاهزة للرف",
+        "packaging": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تمر هندي طبيعي بدون سكر مضاف أو مواد حافظة، غني بالألياف ومصدر طبيعي للمعادن.",
+        "description": "تمر هندي طبيعي بدون إضافات",
+        "images": [
+          "assets/images/products/almasa_tamarind_100g.jpg"
+        ]
+      },
+      {
+        "id": "popcorn-corn",
+        "tradeType": "export",
+        "name": "ذرة فشار",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_popcorn_corn_400g.jpg",
+        "badge": "ذرة فشار 100% طبيعية",
+        "season": "متوافر طوال العام",
+        "origin": "مصر",
+        "sizes": "عبوة 400 جم جاهزة للرف",
+        "packaging": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "حبوب ذرة فشار كاملة نظيفة ومنتقاة، بدون سكر مضاف أو مواد حافظة، غنية بالألياف.",
+        "description": "ذرة فشار 100% طبيعية",
+        "images": [
+          "assets/images/products/almasa_popcorn_corn_400g.jpg"
+        ]
+      },
+      {
+        "id": "freekeh",
+        "tradeType": "export",
+        "name": "فريك",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_freekeh_400g.jpg",
+        "badge": "فريك 100% طبيعي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر",
+        "sizes": "عبوة 400 جم جاهزة للرف",
+        "packaging": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "فريك قمح أخضر مشوي نظيف ومنتقى، بدون سكر مضاف أو مواد حافظة، غني بالألياف والبروتين.",
+        "description": "فريك 100% طبيعي",
+        "images": [
+          "assets/images/products/almasa_freekeh_400g.jpg"
+        ]
+      },
+      {
+        "id": "fenugreek-seeds",
+        "tradeType": "export",
+        "name": "حلبة فاخرة",
+        "category": "spices",
+        "categoryName": "توابل وأعشاب",
+        "image": "assets/images/products/almasa_fenugreek_seeds_400g.jpg",
+        "badge": "حلبة جودة ممتازة 100% طبيعي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (الصعيد)",
+        "sizes": "عبوة 400 جم جاهزة للرف",
+        "packaging": "أكياس 400 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "بذور حلبة كاملة نظيفة ومنتقاة، بدون سكر مضاف أو مواد حافظة، غنية بالألياف والبروتين.",
+        "description": "حلبة جودة ممتازة 100% طبيعي",
+        "images": [
+          "assets/images/products/almasa_fenugreek_seeds_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-apricots",
+        "tradeType": "export",
+        "name": "مشمش مجفف فاخر",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_dried_apricots_400g.jpg",
+        "badge": "مشمش مجفف طبيعياً بدون سكر مضاف",
+        "season": "يونيو - أغسطس (ومتوافر طوال العام)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "مشمش مجفف كامل منزوع النوى",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "مشمش مجفف طبيعياً بدون سكر مضاف أو مواد حافظة، غني بالألياف وفيتامين أ.",
+        "description": "مشمش مجفف طبيعياً بدون سكر مضاف",
+        "images": [
+          "assets/images/products/almasa_dried_apricots_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-figs",
+        "tradeType": "export",
+        "name": "تين مجفف فاخر",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_dried_figs_400g.jpg",
+        "badge": "تين مجفف طبيعياً غني بالألياف",
+        "season": "يوليو - سبتمبر (ومتوافر طوال العام)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "تين مجفف كامل",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تين مجفف طبيعياً بدون سكر مضاف أو مواد حافظة، غني بالألياف والمعادن.",
+        "description": "تين مجفف طبيعياً غني بالألياف",
+        "images": [
+          "assets/images/products/almasa_dried_figs_400g.jpg"
+        ]
+      },
+      {
+        "id": "saidi-dates",
+        "tradeType": "export",
+        "name": "تمر صعيدي فاخر",
+        "category": "dates",
+        "categoryName": "التمر",
+        "image": "assets/images/products/almasa_saidi_dates_400g.jpg",
+        "badge": "تمر طبيعي غني بالطاقة",
+        "season": "أغسطس - نوفمبر (ومتوافر طوال العام)",
+        "origin": "مصر (الوادي الجديد وأسوان)",
+        "sizes": "تمر صعيدي كامل",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تمر طبيعي بدون سكر مضاف أو مواد حافظة، غني بالألياف والمعادن ومصدر طبيعي للطاقة.",
+        "description": "تمر طبيعي غني بالطاقة",
+        "images": [
+          "assets/images/products/almasa_saidi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "siwi-dates",
+        "tradeType": "export",
+        "name": "تمر سيوي فاخر",
+        "category": "dates",
+        "categoryName": "التمر",
+        "image": "assets/images/products/almasa_siwi_dates_400g.jpg",
+        "badge": "تمر سيوي من واحة سيوة",
+        "season": "سبتمبر - نوفمبر (ومتوافر طوال العام)",
+        "origin": "مصر (واحة سيوة)",
+        "sizes": "تمر سيوي كامل",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تمر طبيعي بدون سكر مضاف أو مواد حافظة، غني بالألياف والمعادن ومصدر طبيعي للطاقة.",
+        "description": "تمر سيوي من واحة سيوة",
+        "images": [
+          "assets/images/products/almasa_siwi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "medjool-dates",
+        "tradeType": "export",
+        "name": "تمر مجدول فاخر",
+        "category": "dates",
+        "categoryName": "التمر",
+        "image": "assets/images/products/almasa_medjool_dates_400g.jpg",
+        "badge": "تمر مجدول كبير الحجم فاخر",
+        "season": "أغسطس - نوفمبر (ومتوافر طوال العام)",
+        "origin": "مصر (الوادي الجديد وأسوان)",
+        "sizes": "تمر مجدول كامل كبير الحجم",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تمر مجدول فاخر بدون سكر مضاف أو مواد حافظة، غني بالألياف والمعادن ومصدر طبيعي للطاقة.",
+        "description": "تمر مجدول كبير الحجم فاخر",
+        "images": [
+          "assets/images/products/almasa_medjool_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "barhi-dates",
+        "tradeType": "export",
+        "name": "تمر برحي فاخر",
+        "category": "dates",
+        "categoryName": "التمر",
+        "image": "assets/images/products/almasa_barhi_dates_400g.jpg",
+        "badge": "تمر برحي ذهبي طري",
+        "season": "يوليو - سبتمبر (ومتوافر طوال العام)",
+        "origin": "مصر (الوادي الجديد وأسوان)",
+        "sizes": "تمر برحي كامل",
+        "packaging": "أكياس 400 جم، 1 كجم، كراتين 10 كجم",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "تمر برحي طبيعي بدون سكر مضاف أو مواد حافظة، غني بالألياف والمعادن ومصدر طبيعي للطاقة.",
+        "description": "تمر برحي ذهبي طري",
+        "images": [
+          "assets/images/products/almasa_barhi_dates_400g.jpg"
         ]
       },
       {
@@ -1089,11 +1376,31 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-peanuts-100g",
+        "tradeType": "export",
+        "name": "فول سوداني مملح (100 جم)",
+        "category": "grains",
+        "categoryName": "حبوب ومحاصيل زراعية",
+        "image": "assets/images/products/almasa_salted_peanuts_100g.jpg",
+        "badge": "محمص ومملح خفيف 100% طبيعي",
+        "season": "متوافر طوال العام",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "عبوة 100 جم جاهزة للرف",
+        "packaging": "أكياس 100 جم جاهزة للعرض، كراتين تصدير",
+        "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+        "specs": "محمص ومملح خفيف، غني بالزنك والمغنيسيوم ومصدر جيد للألياف، بدون إضافات صناعية.",
+        "description": "محمص ومملح خفيف 100% طبيعي",
+        "images": [
+          "assets/images/products/almasa_salted_peanuts_100g.jpg",
+          "assets/images/products/almasa_salted_peanuts_in_shell_100g.jpg"
+        ]
+      },
+      {
         "id": "caraway-seeds",
         "tradeType": "export",
         "name": "كراوية مصرية حب كاملة ونقية (أعشاب وتوابل)",
-        "category": "grains",
-        "categoryName": "حبوب ومحاصيل زراعية",
+        "category": "spices",
+        "categoryName": "توابل وأعشاب",
         "image": "assets/images/products/caraway_seeds.jpg",
         "badge": "نقاء 99% زيت طيار عالي",
         "season": "مايو - نوفمبر (ومتوافرة طوال العام)",
@@ -1103,16 +1410,15 @@ var ALMASA_DATA = {
         "temp": "تخزين مظلم وجاف للحفاظ على الزيوت الطيارة",
         "specs": "نسبة نقاء 99%، رطوبة ≤ 10%، نسبة زيت طيار ≥ 2.5%، خالية من الأتربة والسيقان وبذور الحشائش.",
         "description": "نقاء 99% زيت طيار عالي",
-        "images": [
-          "assets/images/products/caraway_seeds.jpg"
+        "images": ["assets/images/products/caraway_seeds.jpg", "assets/images/products/almasa_caraway_seeds_100g.jpg"
         ]
       },
       {
         "id": "anise-seeds",
         "tradeType": "export",
         "name": "يانسون مصري بلدي طبيعي كامل (حبة حلاوة)",
-        "category": "grains",
-        "categoryName": "حبوب ومحاصيل زراعية",
+        "category": "spices",
+        "categoryName": "توابل وأعشاب",
         "image": "assets/images/products/anise_seeds.jpg",
         "badge": "رائحة نفاذة ونقاء 99% تصدير",
         "season": "يونيو - ديسمبر (ومتوافر طوال العام)",
@@ -1122,16 +1428,15 @@ var ALMASA_DATA = {
         "temp": "تخزين جاف في بيئة مظلمة وباردة",
         "specs": "نقاء 99%، رطوبة ≤ 9%، زيت عطري أنيثول مرتفع ≥ 2.0%، خالي من المبيدات والشوائب العضوية.",
         "description": "رائحة نفاذة ونقاء 99% تصدير",
-        "images": [
-          "assets/images/products/anise_seeds.jpg"
+        "images": ["assets/images/products/anise_seeds.jpg", "assets/images/products/almasa_anise_seeds_100g.jpg"
         ]
       },
       {
         "id": "sesame-seeds",
         "tradeType": "export",
         "name": "سمسم مصري أبيض ومحمص وذهبي (فرز ليزر)",
-        "category": "grains",
-        "categoryName": "حبوب ومحاصيل زراعية",
+        "category": "spices",
+        "categoryName": "توابل وأعشاب",
         "image": "assets/images/products/sesame_seeds.jpg",
         "badge": "نقاء 99.9% زيت طبيعي 52%+",
         "season": "أكتوبر - إبريل (ومتوافر مدار السنة)",
@@ -1141,16 +1446,15 @@ var ALMASA_DATA = {
         "temp": "تخزين جاف بارد ومحكم الغلق",
         "specs": "نقاء 99.9% مفرز بالليزر، رطوبة ≤ 6%، نسبة زيت طبيعي ≥ 52%، خالي تماماً من السالمونيلا والشوائب.",
         "description": "نقاء 99.9% زيت طبيعي 52%+",
-        "images": [
-          "assets/images/products/sesame_seeds.jpg"
+        "images": ["assets/images/products/sesame_seeds.jpg", "assets/images/products/almasa_sesame_seeds_100g.jpg"
         ]
       },
       {
         "id": "hibiscus-flowers",
         "tradeType": "export",
         "name": "كركديه أسواني فاخر زهور كاملة (ورد كركديه لوز)",
-        "category": "grains",
-        "categoryName": "حبوب ومحاصيل زراعية",
+        "category": "spices",
+        "categoryName": "توابل وأعشاب",
         "image": "assets/images/products/hibiscus_flowers.jpg",
         "badge": "لون ياقوتي داكن وطعم فريد",
         "season": "نوفمبر - يونيو (متوافر طوال العام)",
@@ -1160,8 +1464,7 @@ var ALMASA_DATA = {
         "temp": "تخزين جاف ومظلم للحفاظ على الصبغة الياقوتية",
         "specs": "زهور كاملة سليمة بنسبة 95%+، رطوبة ≤ 10%، لون أحمر قرمزي عميق، خالي تماماً من الغبار والمواد الغريبة.",
         "description": "لون ياقوتي داكن وطعم فريد",
-        "images": [
-          "assets/images/products/hibiscus_flowers.jpg"
+        "images": ["assets/images/products/hibiscus_flowers.jpg", "assets/images/products/almasa_aswani_hibiscus_400g.jpg"
         ]
       },
       {
@@ -1179,8 +1482,7 @@ var ALMASA_DATA = {
         "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "فرز ليزر وقيعان متجانسة بياض ناصع",
-        "images": [
-          "assets/images/products/frozen_artichoke_bottoms.jpg"
+        "images": ["assets/images/products/frozen_artichoke_bottoms.jpg", "assets/images/products/almasa_frozen_artichoke_hearts_400g.jpg"
         ]
       },
       {
@@ -1199,7 +1501,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "تجميد فردي سريع IQF ألوان طبيعية زاهية",
         "images": [
-          "assets/images/products/frozen_mixed_vegetables.jpg"
+          "assets/images/products/frozen_mixed_vegetables.jpg",
+          "assets/images/products/almasa_frozen_mixed_vegetables_400g.jpg",
         ]
       },
       {
@@ -1219,6 +1522,7 @@ var ALMASA_DATA = {
         "description": "حبات سكرية غضة فرز إلكتروني",
         "images": [
           "assets/images/products/frozen_green_peas.jpg",
+          "assets/images/products/almasa_frozen_green_peas_400g.jpg",
           "assets/images/products/frozen_peas_carrots.jpg",
           "assets/images/products/frozen_peas_pack.jpg",
           "assets/images/products/fresh_green_peas.jpg",
@@ -1260,7 +1564,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "فاين واكسترا فاين مقطوعة الأطراف",
         "images": [
-          "assets/images/products/frozen_green_beans.jpg"
+          "assets/images/products/frozen_green_beans.jpg",
+          "assets/images/products/almasa_frozen_green_beans_400g.jpg",
         ]
       },
       {
@@ -1279,7 +1584,46 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "خضرة فاقعة وعرق وقوام أصيل",
         "images": [
-          "assets/images/products/frozen_molokhia.jpg"
+          "assets/images/products/frozen_molokhia.jpg",
+          "assets/images/products/almasa_frozen_molokhia_400g.jpg",
+        ]
+      },
+      {
+        "id": "frozen-spinach",
+        "tradeType": "export",
+        "name": "سبانخ مصرية مجمدة مفرومة ناعم (IQF)",
+        "category": "frozen-veg",
+        "categoryName": "خضروات مجمدة",
+        "image": "assets/images/products/almasa_frozen_spinach_400g.jpg",
+        "badge": "مفرومة ناعم وجاهزة للطهي",
+        "season": "نوفمبر - مارس (ومتوافرة مدار السنة)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "سبانخ مفرومة ناعم نمرة 1",
+        "packaging": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+        "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
+        "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
+        "description": "مفرومة ناعم وجاهزة للطهي",
+        "images": [
+          "assets/images/products/almasa_frozen_spinach_400g.jpg"
+        ]
+      },
+      {
+        "id": "frozen-cauliflower",
+        "tradeType": "export",
+        "name": "قرنبيط مصري مجمد (وردات ممتازة IQF)",
+        "category": "frozen-veg",
+        "categoryName": "خضروات مجمدة",
+        "image": "assets/images/products/almasa_frozen_cauliflower_400g.jpg",
+        "badge": "وردات كريمية متماسكة سريعة التجميد",
+        "season": "ديسمبر - إبريل (ومتوافرة مدار السنة)",
+        "origin": "مصر (مزارع النوبارية، البحيرة، والدلتا)",
+        "sizes": "وردات قرنبيط ممتازة، أحجام 20 - 40 مم",
+        "packaging": "أكياس 400 جم، 1 كجم، 2.5 كجم، كراتين 10 كجم",
+        "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
+        "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
+        "description": "وردات كريمية متماسكة سريعة التجميد",
+        "images": [
+          "assets/images/products/almasa_frozen_cauliflower_400g.jpg"
         ]
       },
       {
@@ -1298,7 +1642,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "أعلى درجات الفرز الفاخر Zero Grade",
         "images": [
-          "assets/images/products/frozen_okra_zero.jpg"
+          "assets/images/products/frozen_okra_zero.jpg",
+          "assets/images/products/almasa_frozen_zero_okra_small_400g.jpg",
         ]
       },
       {
@@ -1318,6 +1663,7 @@ var ALMASA_DATA = {
         "description": "مقمعة هرمياً نخب أول تصدير",
         "images": [
           "assets/images/products/frozen_okra_extra.jpg",
+          "assets/images/products/almasa_frozen_premium_okra_medium_400g.jpg",
           "assets/images/products/frozen_okra_zero.jpg",
           "assets/images/products/frozen_okra_excellence.jpg",
           "assets/images/products/frozen_okra_pack.jpg",
@@ -1340,7 +1686,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "حبات متوسطة غضة ومقمعة بعناية",
         "images": [
-          "assets/images/products/frozen_okra_excellence.jpg"
+          "assets/images/products/frozen_okra_excellence.jpg",
+          "assets/images/products/almasa_frozen_extra_okra_xl_400g.jpg",
         ]
       },
       {
@@ -1359,7 +1706,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "ورق ناعم غض خالي من العروق الخشنة",
         "images": [
-          "assets/images/products/frozen_grape_leaves.jpg"
+          "assets/images/products/frozen_grape_leaves.jpg",
+          "assets/images/products/almasa_frozen_grape_leaves_400g.jpg",
         ]
       },
       {
@@ -1378,7 +1726,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "زهيرات متماسكة بلون أخضر زمردي",
         "images": [
-          "assets/images/products/frozen_broccoli.jpg"
+          "assets/images/products/frozen_broccoli.jpg",
+          "assets/images/products/almasa_frozen_broccoli_400g.jpg",
         ]
       },
       {
@@ -1397,7 +1746,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "نكهة الشواء الطبيعية على الحطب 100%",
         "images": [
-          "assets/images/products/frozen_roasted_eggplant.jpg"
+          "assets/images/products/frozen_roasted_eggplant.jpg",
+          "assets/images/products/almasa_frozen_grilled_eggplant_400g.jpg",
         ]
       },
       {
@@ -1416,7 +1766,8 @@ var ALMASA_DATA = {
         "specs": "تجميد فردي سريع IQF بأحدث المعايير الأوروبية، خالي تماماً من المواد الحافظة والملونات الصناعية، جودة تصدير نخب أول.",
         "description": "حلاوة طبيعية وقرمشة ذهبية 100%",
         "images": [
-          "assets/images/products/frozen_sweet_corn.jpg"
+          "assets/images/products/frozen_sweet_corn.jpg",
+          "assets/images/products/almasa_frozen_sweet_corn_400g.jpg",
         ]
       },
       {
@@ -1434,8 +1785,7 @@ var ALMASA_DATA = {
         "temp": "شحن بحري مهوى 0° إلى +2° مئوية مع رطوبة نسبية 65-70% وتهوية مستمرة",
         "specs": "صلابة ممتازة، قشور متعددة متماسكة جافة، عنق مقصوص ومغلق بإحكام، خالي من التزريع والعفن والتسلخات.",
         "description": "قشرة حمراء ياقوتية وصلابة تصديرية عالية",
-        "images": [
-          "assets/images/products/fresh_red_onion.jpg"
+        "images": ["assets/images/products/fresh_red_onion.jpg", "assets/images/products/almasa_red_onions_25kg.jpg"
         ]
       },
       {
@@ -1453,11 +1803,452 @@ var ALMASA_DATA = {
         "temp": "شحن بحري مهوى 0° إلى +2° مئوية مع رطوبة نسبية 65-70%",
         "specs": "قشرة جافة ناصعة، لب ناصع البياض دسم ومقرمش، نسبة مادة جافة عالية، مثالي للتجفيف والتصنيع وأسواق المائدة.",
         "description": "قشرة ذهبية ناصعة وتصافي مرتفعة للتصدير والتصنيع",
-        "images": [
-          "assets/images/products/fresh_white_onion.jpg"
+        "images": ["assets/images/products/fresh_white_onion.jpg", "assets/images/products/almasa_golden_onions_25kg.jpg"
         ]
       }
-    ],
+    ,
+    {
+      "id": "black-pepper-100g",
+      "name": "فلفل أسود مطحون (100 جم)",
+      "category": "spices",
+      "categoryName": "توابل وأعشاب",
+      "image": "assets/images/products/almasa_black_pepper_100g.jpg",
+      "badge": "فلفل أسود جودة ممتازة 100% طبيعي",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "فلفل أسود طبيعي بدون إضافات أو مواد حافظة، غني بالنكهة والرائحة القوية.",
+      "images": [
+        "assets/images/products/almasa_black_pepper_100g.jpg"
+      ]
+    },
+    {
+      "id": "cumin-seeds-100g",
+      "name": "كمون (100 جم)",
+      "category": "spices",
+      "categoryName": "توابل وأعشاب",
+      "image": "assets/images/products/almasa_cumin_seeds_100g.jpg",
+      "badge": "كمون جودة ممتازة 100% طبيعي",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "بذور كمون كاملة نظيفة ومنتقاة، بدون إضافات، برائحة قوية ونكهة أصيلة.",
+      "images": [
+        "assets/images/products/almasa_cumin_seeds_100g.jpg"
+      ]
+    },
+    {
+      "id": "black-seed-100g",
+      "name": "حبة البركة (100 جم)",
+      "category": "spices",
+      "categoryName": "توابل وأعشاب",
+      "image": "assets/images/products/almasa_black_seed_100g.jpg",
+      "badge": "حبة البركة جودة ممتازة 100% طبيعي",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "بذور حبة البركة (الحبة السوداء) نظيفة ومنتقاة، بدون إضافات، غنية بالزيوت الطبيعية.",
+      "images": [
+        "assets/images/products/almasa_black_seed_100g.jpg"
+      ]
+    },
+    {
+      "id": "carob-100g",
+      "name": "خروب (100 جم)",
+      "category": "grains",
+      "categoryName": "حبوب ومحاصيل زراعية",
+      "image": "assets/images/products/almasa_carob_100g.jpg",
+      "badge": "خروب جودة ممتازة 100% طبيعي",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "خروب طبيعي بدون سكر مضاف أو مواد حافظة، غني بالألياف ومصدر طبيعي للطاقة.",
+      "images": [
+        "assets/images/products/almasa_carob_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-pistachios-100g",
+      "name": "فستق مملح (100 جم)",
+      "category": "nuts",
+      "categoryName": "المكسرات",
+      "image": "assets/images/products/almasa_salted_pistachios_100g.jpg",
+      "badge": "مملح قليلاً ومحمص فاخر",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "فستق محمص مملح قليلاً، بدون مواد حافظة، غني بالزنك والماغنسيوم ومصدر جيد للألياف.",
+      "images": [
+        "assets/images/products/almasa_salted_pistachios_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-almonds-100g",
+      "name": "لوز مملح (100 جم)",
+      "category": "nuts",
+      "categoryName": "المكسرات",
+      "image": "assets/images/products/almasa_salted_almonds_100g.jpg",
+      "badge": "مملح قليلاً ومحمص فاخر",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "لوز محمص مملح قليلاً، بدون مواد حافظة، غني بالزنك والماغنسيوم ومصدر جيد للألياف.",
+      "images": [
+        "assets/images/products/almasa_salted_almonds_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-walnuts-100g",
+      "name": "عين جمل مملح (100 جم)",
+      "category": "nuts",
+      "categoryName": "المكسرات",
+      "image": "assets/images/products/almasa_salted_walnuts_100g.jpg",
+      "badge": "مملح قليلاً ومحمص فاخر",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "عين جمل محمص مملح قليلاً، بدون مواد حافظة، غني بالزنك والماغنسيوم ومصدر جيد للألياف.",
+      "images": [
+        "assets/images/products/almasa_salted_walnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-hazelnuts-100g",
+      "name": "بندق مملح (100 جم)",
+      "category": "nuts",
+      "categoryName": "المكسرات",
+      "image": "assets/images/products/almasa_salted_hazelnuts_100g.jpg",
+      "badge": "مملح قليلاً ومحمص فاخر",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 100g جاهزة للرف",
+      "packaging": "أكياس 100g جاهزة للعرض، كراتين تصدير",
+      "temp": "يُحفظ في مكان جاف بعيداً عن الرطوبة",
+      "specs": "بندق محمص مملح قليلاً، بدون مواد حافظة، غني بالزنك والماغنسيوم ومصدر جيد للألياف.",
+      "images": [
+        "assets/images/products/almasa_salted_hazelnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-straight-2-5kg",
+      "name": "أصابع بطاطس سادة نص مقلية مجمدة (2.5 كجم)",
+      "category": "frozen-potato",
+      "categoryName": "البطاطس المجمدة",
+      "image": "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg",
+      "badge": "أصابع سادة نصف مقلية - مجمدة طازجة",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 2.5 كجم جاهزة للرف",
+      "packaging": "أكياس 2.5 كجم جاهزة للعرض، كراتين تصدير",
+      "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
+      "specs": "أصابع بطاطس سادة نصف مقلية ومجمدة بطريقة التجميد الطازج، بدون مواد حافظة، جاهزة للقلي أو الفرن.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-crinkle-2-5kg",
+      "name": "أصابع بطاطس مضلع نص مقلية مجمدة (2.5 كجم)",
+      "category": "frozen-potato",
+      "categoryName": "البطاطس المجمدة",
+      "image": "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg",
+      "badge": "أصابع مضلعة نصف مقلية - مجمدة طازجة",
+      "season": "متوافر طوال العام",
+      "origin": "مصر",
+      "sizes": "عبوة 2.5 كجم جاهزة للرف",
+      "packaging": "أكياس 2.5 كجم جاهزة للعرض، كراتين تصدير",
+      "temp": "-18° مئوية أو أقل في عنابر تجميد عميق",
+      "specs": "أصابع بطاطس مضلعة نصف مقلية ومجمدة بطريقة التجميد الطازج، بدون مواد حافظة، جاهزة للقلي أو الفرن.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "oranges-5kg",
+      "name": "برتقال مصري فاخر (5 كجم)",
+      "category": "citrus",
+      "categoryName": "موالح",
+      "image": "assets/images/products/almasa_oranges_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "نوفمبر - مارس",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 4 و 8 درجات مئوية",
+      "specs": "برتقال مصري طازج معبأ في كرتونة 5 كجم، بدون إضافات أو مواد حافظة، غني بفيتامين C.",
+      "images": [
+        "assets/images/products/almasa_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "sukkari-oranges-5kg",
+      "name": "برتقال سكري (5 كجم)",
+      "category": "citrus",
+      "categoryName": "موالح",
+      "image": "assets/images/products/almasa_sukkari_oranges_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "نوفمبر - مارس",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 4 و 8 درجات مئوية",
+      "specs": "برتقال سكري مصري طازج عالي الحلاوة في كرتونة 5 كجم، بدون إضافات أو مواد حافظة.",
+      "images": [
+        "assets/images/products/almasa_sukkari_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "zebda-mangoes-5kg",
+      "name": "مانجو زبدية (5 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_mangoes_yellow_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "يونيو - أكتوبر",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 8 و 12 درجة مئوية",
+      "specs": "مانجو زبدية مصرية طازجة في كرتونة 5 كجم، بدون إضافات أو مواد حافظة، غنية بفيتامين C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_yellow_5kg.jpg"
+      ]
+    },
+    {
+      "id": "keitt-mangoes-5kg",
+      "name": "مانجو كيت (5 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_mangoes_green_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "يونيو - أكتوبر",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 8 و 12 درجة مئوية",
+      "specs": "مانجو كيت مصرية طازجة في كرتونة 5 كجم، بدون إضافات أو مواد حافظة، غنية بفيتامين C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_green_5kg.jpg"
+      ]
+    },
+    {
+      "id": "naoumi-mangoes-5kg",
+      "name": "مانجو ناعومي (5 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_mangoes_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "يونيو - أكتوبر",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 8 و 12 درجة مئوية",
+      "specs": "مانجو ناعومي مصرية طازجة في كرتونة 5 كجم، بدون إضافات أو مواد حافظة، غنية بفيتامين C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "baladi-mandarins-5kg",
+      "name": "يوسفي بلدي مصري (5 كجم)",
+      "category": "citrus",
+      "categoryName": "موالح",
+      "image": "assets/images/products/almasa_baladi_mandarins_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "نوفمبر - فبراير",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 8 و 12 درجة مئوية",
+      "specs": "يوسفي بلدي مصري طازج في كرتونة 5 كجم، بدون إضافات أو مواد حافظة، غني بفيتامين C.",
+      "images": [
+        "assets/images/products/almasa_baladi_mandarins_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-avocado-chunks-400g",
+      "name": "أفوكادو مقطع مجمد (400 جم)",
+      "category": "frozen-fruits",
+      "categoryName": "فواكه مجمدة",
+      "image": "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg",
+      "badge": "جودة ممتازة - تجميد طازج",
+      "season": "طوال العام",
+      "origin": "مصر",
+      "sizes": "كيس 400 جم",
+      "packaging": "أكياس 400 جم للبيع بالتجزئة",
+      "temp": "يُحفظ مجمداً على -18 درجة مئوية",
+      "specs": "أفوكادو مقطع مجمد بالتجميد السريع (IQF) في كيس 400 جم، طبيعي 100% بدون إضافات أو مواد حافظة.",
+      "images": [
+        "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-taro-cubes-400g",
+      "name": "قلقاس مكعبات مجمد (400 جم)",
+      "category": "frozen-veg",
+      "categoryName": "خضروات مجمدة",
+      "image": "assets/images/products/almasa_frozen_taro_cubes_400g.jpg",
+      "badge": "جودة ممتازة - تجميد طازج",
+      "season": "طوال العام",
+      "origin": "مصر",
+      "sizes": "كيس 400 جم",
+      "packaging": "أكياس 400 جم للبيع بالتجزئة",
+      "temp": "يُحفظ مجمداً على -18 درجة مئوية",
+      "specs": "قلقاس مكعبات مجمد بالتجميد السريع (IQF) في كيس 400 جم، طبيعي 100% بدون إضافات أو مواد حافظة.",
+      "images": [
+        "assets/images/products/almasa_frozen_taro_cubes_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-falafel-rounds-400g",
+      "name": "فلافل مجمدة (400 جم)",
+      "category": "frozen-veg",
+      "categoryName": "خضروات مجمدة",
+      "image": "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg",
+      "badge": "جودة ممتازة - تجميد طازج",
+      "season": "طوال العام",
+      "origin": "مصر",
+      "sizes": "كيس 400 جم",
+      "packaging": "أكياس 400 جم للبيع بالتجزئة",
+      "temp": "يُحفظ مجمداً على -18 درجة مئوية",
+      "specs": "أقراص فلافل مجمدة بالوصفة التقليدية في كيس 400 جم، غنية بالبروتين، تُقلى أو تُخبز مباشرة دون إذابة.",
+      "images": [
+        "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg"
+      ]
+    },
+    {
+      "id": "fresh-sweet-potatoes-5kg",
+      "name": "بطاطا حلوة طازجة (5 كجم)",
+      "category": "fresh-veg",
+      "categoryName": "خضروات طازجة",
+      "image": "assets/images/products/almasa_sweet_potatoes_5kg.jpg",
+      "badge": "جودة ممتازة - جودة تصدير",
+      "season": "سبتمبر - فبراير",
+      "origin": "مصر",
+      "sizes": "كرتونة 5 كجم",
+      "packaging": "كراتين 5 كجم للتصدير",
+      "temp": "يُحفظ في مكان جاف وجيد التهوية",
+      "specs": "بطاطا حلوة مصرية طازجة في كرتونة 5 كجم، منتقاة يدوياً، بدون إضافات أو مواد حافظة.",
+      "images": [
+        "assets/images/products/almasa_sweet_potatoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-prime-grapes-1kg",
+      "name": "عنب برايم طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_prime_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "مايو - سبتمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب برايم مصري طازج في كيس 1 كجم بنافذة شفافة، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_prime_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-crimson-grapes-1kg",
+      "name": "عنب كريمسمون طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_crimson_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "مايو - سبتمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب كريمسمون مصري طازج في كيس 1 كجم بنافذة شفافة، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_crimson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-flame-grapes-1kg",
+      "name": "عنب فليم طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_flame_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "مايو - سبتمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب فليم مصري طازج في كيس 1 كجم بنافذة شفافة، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_flame_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-thompson-grapes-1kg",
+      "name": "عنب طومسون طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_thompson_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "مايو - سبتمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب طومسون مصري طازج في كيس 1 كجم بنافذة شفافة، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_thompson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-superior-grapes-1kg",
+      "name": "عنب سوبيريور طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_superior_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "مايو - سبتمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب سوبيريور مصري طازج في كيس 1 كجم بنافذة شفافة، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_superior_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-autumn-royal-grapes-1kg",
+      "name": "عنب أوتم رويال طازج (1 كجم)",
+      "category": "fresh-fruits",
+      "categoryName": "فواكه طازجة",
+      "image": "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg",
+      "badge": "جودة تصدير ممتازة",
+      "season": "أغسطس - نوفمبر",
+      "origin": "مصر",
+      "sizes": "كيس 1 كجم",
+      "packaging": "أكياس 1 كجم للتصدير",
+      "temp": "يُحفظ مبرداً بين 2 و 4 درجات مئوية",
+      "specs": "عنب أوتم رويال مصري طازج في كيس 1 كجم بنافذة شفافة، أسود اللون، بدون بذور، مقرمش وحلو، منتقى يدوياً، منتج مصري.",
+      "images": [
+        "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg"
+      ]
+    }],
     "farms": [
       {
         "name": "مزرعة بني سلامة - وادي النطرون",
@@ -1733,6 +2524,11 @@ var ALMASA_DATA = {
       "filterFrozenFruits": "Frozen Fruits",
       "filterFrozenVeg": "Frozen Vegetables",
       "filterGrains": "Grains & Pulses",
+      "filterCitrus": "Citrus",
+      "filterFrozenPotato": "Frozen Potato",
+      "filterNuts": "Nuts",
+      "filterSpices": "Spices & Herbs",
+      "filterDates": "Dates",
       "farmsSubtitle": "Center-Pivot Irrigation & Sustainability",
       "farmsTitle": "Agricultural Investment (620+ Feddans)",
       "farmsDesc": "Modern sustainable agricultural investments across 3 large-scale farms equipped with state-of-the-art irrigation technology.",
@@ -1882,8 +2678,8 @@ var ALMASA_DATA = {
         "id": "valencia-orange",
         "tradeType": "export",
         "name": "Fresh Egyptian Valencia Oranges",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Citrus",
         "image": "assets/images/products/fresh_valencia_orange.jpg",
         "badge": "Most Demanded Globally",
         "season": "January - May",
@@ -1915,8 +2711,7 @@ var ALMASA_DATA = {
         "temp": "+0.5°C to +1.5°C (Humidity 90-95%)",
         "specs": "Glossy ruby red > 90%, firm flesh, Brix 8°+, zero pesticide residues, pre-dawn harvested and hydro-cooled.",
         "description": "Fast Air & Sea Freight",
-        "images": [
-          "assets/images/products/fresh_strawberries.jpg"
+        "images": ["assets/images/products/fresh_strawberries.jpg", "assets/images/products/almasa_strawberries_500g.jpg"
         ]
       },
       {
@@ -1934,8 +2729,7 @@ var ALMASA_DATA = {
         "temp": "+5°C to +6°C",
         "specs": "Deep ruby red arils, blemish-free glossy rind, high natural polyphenols and antioxidant potency.",
         "description": "Premium Ruby Red",
-        "images": [
-          "assets/images/products/fresh_pomegranates.jpg",
+        "images": ["assets/images/products/fresh_pomegranates.jpg", "assets/images/products/almasa_pomegranates_5kg.jpg",
           "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
@@ -1963,8 +2757,8 @@ var ALMASA_DATA = {
         "id": "fresh-navel-orange",
         "tradeType": "export",
         "name": "Fresh Egyptian Navel Oranges",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Citrus",
         "image": "assets/images/products/fresh_navel_orange.jpg",
         "badge": "Naturally Sweet & Seedless",
         "season": "November - March",
@@ -1974,8 +2768,7 @@ var ALMASA_DATA = {
         "temp": "+3°C to +5°C (Ventilation 15-20 CBM)",
         "specs": "Juice content > 42%, bright orange easy-to-peel skin, seedless pulp, fully compliant with EU and GCC standards.",
         "description": "Naturally Sweet & Seedless",
-        "images": [
-          "assets/images/products/fresh_navel_orange.jpg",
+        "images": ["assets/images/products/fresh_navel_orange.jpg", "assets/images/products/almasa_navel_oranges_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -1985,8 +2778,8 @@ var ALMASA_DATA = {
         "id": "fresh-summer-orange",
         "tradeType": "export",
         "name": "Fresh Egyptian Summer Oranges",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Citrus",
         "image": "assets/images/products/fresh_summer_orange.jpg",
         "badge": "High Juice Summer Crop",
         "season": "February - May",
@@ -2007,8 +2800,8 @@ var ALMASA_DATA = {
         "id": "fresh-murcott-tangerine",
         "tradeType": "export",
         "name": "Fresh Murcott Tangerines / Mandarins",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Citrus",
         "image": "assets/images/products/fresh_murcott_tangerine.jpg",
         "badge": "Honey Sweet Murcott",
         "season": "January - April",
@@ -2018,8 +2811,7 @@ var ALMASA_DATA = {
         "temp": "+4°C to +6°C",
         "specs": "Outstanding honey-like sweetness (Brix 12.5°+), glossy reddish-orange rind, succulent easy-peeling segments.",
         "description": "Honey Sweet Murcott",
-        "images": [
-          "assets/images/products/fresh_murcott_tangerine.jpg",
+        "images": ["assets/images/products/fresh_murcott_tangerine.jpg", "assets/images/products/almasa_murcott_gift_5kg.jpg", "assets/images/products/almasa_murcott_mandarins_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
@@ -2251,8 +3043,7 @@ var ALMASA_DATA = {
         "temp": "+4°C to +8°C",
         "specs": "Spunta, Hermes and Rosetta varieties. Smooth golden skin, washed or dry-brushed, fully certified for EU, UK, and GCC.",
         "description": "Brown Rot Free Certified",
-        "images": [
-          "assets/images/products/fresh_potatoes.jpg",
+        "images": ["assets/images/products/fresh_potatoes.jpg", "assets/images/products/almasa_spunta_potatoes_25kg.jpg",
           "assets/images/potatoes.jpg"
         ]
       },
@@ -2309,8 +3100,7 @@ var ALMASA_DATA = {
         "temp": "+0.5°C to +2°C (Relative Humidity 95%)",
         "specs": "Dense green heads, vacuum-cooled immediately after pre-dawn harvesting to guarantee field freshness.",
         "description": "Vacuum-Cooled Crispy",
-        "images": [
-          "assets/images/products/fresh_iceberg_lettuce.jpg"
+        "images": ["assets/images/products/fresh_iceberg_lettuce.jpg", "assets/images/products/almasa_iceberg_lettuce_crate.jpg"
         ]
       },
       {
@@ -2366,8 +3156,7 @@ var ALMASA_DATA = {
         "temp": "0°C to +2°C",
         "specs": "Hydro-cooled and polished, smooth defect-free skin, high natural brix and crisp core.",
         "description": "Hydro-Cooled Grade A",
-        "images": [
-          "assets/images/products/fresh_carrots.jpg"
+        "images": ["assets/images/products/fresh_carrots.jpg", "assets/images/products/almasa_carrots_10kg.jpg"
         ]
       },
       {
@@ -2463,6 +3252,25 @@ var ALMASA_DATA = {
         "description": "Aromatic Pulp & Slices",
         "images": [
           "assets/images/products/frozen_guava.jpg"
+        ]
+      },
+      {
+        "id": "frozen-prickly-pear",
+        "tradeType": "export",
+        "name": "IQF Frozen Egyptian Prickly Pear (Cactus Fig)",
+        "category": "frozen-fruits",
+        "categoryName": "Frozen Fruits",
+        "image": "assets/images/products/almasa_frozen_prickly_pear_400g.jpg",
+        "badge": "Peeled, Diced & Ready to Serve",
+        "season": "July - October (Year-Round Availability IQF)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Peeled Diced 20mm or Whole Fruits",
+        "packaging": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+        "temp": "-18°C or below deep-freeze reefer storage",
+        "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
+        "description": "Peeled, Diced & Ready to Serve",
+        "images": [
+          "assets/images/products/almasa_frozen_prickly_pear_400g.jpg"
         ]
       },
       {
@@ -2637,6 +3445,25 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-white-pumpkin-seeds-100g",
+        "tradeType": "export",
+        "name": "Salted Roasted White Pumpkin Seeds 100g",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg",
+        "badge": "Lightly Salted & Premium Roasted",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "100g Retail Pack",
+        "packaging": "100g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Lightly salted and roasted, high in zinc and magnesium, a good source of fiber, no artificial additives.",
+        "description": "Lightly Salted & Premium Roasted",
+        "images": [
+          "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg"
+        ]
+      },
+      {
         "id": "super-melon-seeds",
         "tradeType": "export",
         "name": "Egyptian Super Watermelon Seeds (Lob Super)",
@@ -2653,6 +3480,25 @@ var ALMASA_DATA = {
         "description": "Super Jumbo Grade 1",
         "images": [
           "assets/images/products/super_melon_seeds.jpg"
+        ]
+      },
+      {
+        "id": "salted-black-watermelon-seeds-100g",
+        "tradeType": "export",
+        "name": "Salted Black Watermelon Seeds 100g",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg",
+        "badge": "Lightly Salted & Premium Roasted",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "100g Retail Pack",
+        "packaging": "100g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Lightly salted and roasted, high in zinc and magnesium, a good source of fiber, no artificial additives.",
+        "description": "Lightly Salted & Premium Roasted",
+        "images": [
+          "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg"
         ]
       },
       {
@@ -2690,7 +3536,8 @@ var ALMASA_DATA = {
         "specs": "Moisture ≤ 13%, Admixture ≤ 0.5%, Zero insect damage, bright white appearance, fast soaking & cooking.",
         "description": "Sortex Cleaned 99.5% Purity",
         "images": [
-          "assets/images/products/white_navy_beans.jpg"
+          "assets/images/products/white_navy_beans.jpg",
+          "assets/images/products/almasa_white_beans_400g.jpg",
         ]
       },
       {
@@ -2709,7 +3556,8 @@ var ALMASA_DATA = {
         "specs": "Moisture ≤ 12%, Purity 99%, distinct bold black eye, machine cleaned & polished, zero weevil damage.",
         "description": "Premium Sortex Cleaned",
         "images": [
-          "assets/images/products/black_eyed_peas.jpg"
+          "assets/images/products/black_eyed_peas.jpg",
+          "assets/images/products/almasa_lobia_black_eyed_peas_400g.jpg",
         ]
       },
       {
@@ -2728,7 +3576,8 @@ var ALMASA_DATA = {
         "specs": "Moisture ≤ 12.5%, Purity ≥ 99%, Thin skin, bright golden-beige color, free from bruchid holes.",
         "description": "Premium Broad Grade 1",
         "images": [
-          "assets/images/products/fava_beans.jpg"
+          "assets/images/products/fava_beans.jpg",
+          "assets/images/products/almasa_fava_beans_400g.jpg",
         ]
       },
       {
@@ -2747,7 +3596,236 @@ var ALMASA_DATA = {
         "specs": "Purity 99.7%, Moisture max 12%, Oil-polished or natural, uniform bright color, zero foreign seeds.",
         "description": "Sortex Cleaned 99.7% Purity",
         "images": [
-          "assets/images/products/red_lentils.jpg"
+          "assets/images/products/red_lentils.jpg",
+          "assets/images/products/almasa_egyptian_lentils_400g.jpg",
+        ]
+      },
+      {
+        "id": "yellow-lentils",
+        "tradeType": "export",
+        "name": "Egyptian Yellow Lentils",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_yellow_lentils_400g.jpg",
+        "badge": "Golden Split Lentils, Ready to Cook",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Split Yellow Lentils, Grade 1",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "High-quality split yellow lentils, electronically sorted and free from artificial additives.",
+        "description": "Golden Split Lentils, Ready to Cook",
+        "images": [
+          "assets/images/products/almasa_yellow_lentils_400g.jpg"
+        ]
+      },
+      {
+        "id": "raisins",
+        "tradeType": "export",
+        "name": "Premium Egyptian Raisins",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_raisins_400g.jpg",
+        "badge": "Golden & Black Raisins, Naturally Dried",
+        "season": "July - October (Year-Round Availability)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Golden & Black Seedless Raisins",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Naturally dried raisins with no added sugar or preservatives, rich in fiber and a natural source of energy.",
+        "description": "Golden & Black Raisins, Naturally Dried",
+        "images": [
+          "assets/images/products/almasa_raisins_400g.jpg"
+        ]
+      },
+      {
+        "id": "tamarind",
+        "tradeType": "export",
+        "name": "Premium Tamarind 100g",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_tamarind_100g.jpg",
+        "badge": "Natural Tamarind, No Additives",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Aswan & Upper Egypt)",
+        "sizes": "100g Retail Pack",
+        "packaging": "100g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Natural tamarind with no added sugar or preservatives, rich in fiber and a natural source of minerals.",
+        "description": "Natural Tamarind, No Additives",
+        "images": [
+          "assets/images/products/almasa_tamarind_100g.jpg"
+        ]
+      },
+      {
+        "id": "popcorn-corn",
+        "tradeType": "export",
+        "name": "Popcorn Corn",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_popcorn_corn_400g.jpg",
+        "badge": "100% Natural Popcorn Corn",
+        "season": "Available Year-Round",
+        "origin": "Egypt",
+        "sizes": "400g Retail Pack",
+        "packaging": "400g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Whole popcorn kernels, cleaned and sorted, with no added sugar or preservatives, a good source of fiber.",
+        "description": "100% Natural Popcorn Corn",
+        "images": [
+          "assets/images/products/almasa_popcorn_corn_400g.jpg"
+        ]
+      },
+      {
+        "id": "freekeh",
+        "tradeType": "export",
+        "name": "Freekeh",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_freekeh_400g.jpg",
+        "badge": "100% Natural Freekeh",
+        "season": "Available Year-Round",
+        "origin": "Egypt",
+        "sizes": "400g Retail Pack",
+        "packaging": "400g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Roasted green wheat freekeh, cleaned and sorted, with no added sugar or preservatives, rich in fiber and protein.",
+        "description": "100% Natural Freekeh",
+        "images": [
+          "assets/images/products/almasa_freekeh_400g.jpg"
+        ]
+      },
+      {
+        "id": "fenugreek-seeds",
+        "tradeType": "export",
+        "name": "Fenugreek Seeds",
+        "category": "spices",
+        "categoryName": "Spices & Herbs",
+        "image": "assets/images/products/almasa_fenugreek_seeds_400g.jpg",
+        "badge": "Premium Quality, 100% Natural",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Upper Egypt)",
+        "sizes": "400g Retail Pack",
+        "packaging": "400g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Whole fenugreek seeds, cleaned and sorted, with no added sugar or preservatives, rich in fiber and protein.",
+        "description": "Premium Quality, 100% Natural",
+        "images": [
+          "assets/images/products/almasa_fenugreek_seeds_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-apricots",
+        "tradeType": "export",
+        "name": "Premium Dried Apricots",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_dried_apricots_400g.jpg",
+        "badge": "Naturally Dried, No Added Sugar",
+        "season": "June - August (Year-Round Availability)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Whole Dried Apricots, Pitted",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Naturally dried apricots with no added sugar or preservatives, rich in fiber and vitamin A.",
+        "description": "Naturally Dried, No Added Sugar",
+        "images": [
+          "assets/images/products/almasa_dried_apricots_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-figs",
+        "tradeType": "export",
+        "name": "Premium Dried Figs",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_dried_figs_400g.jpg",
+        "badge": "Naturally Dried, Rich in Fiber",
+        "season": "July - September (Year-Round Availability)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Whole Dried Figs",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Naturally dried figs with no added sugar or preservatives, rich in fiber and minerals.",
+        "description": "Naturally Dried, Rich in Fiber",
+        "images": [
+          "assets/images/products/almasa_dried_figs_400g.jpg"
+        ]
+      },
+      {
+        "id": "saidi-dates",
+        "tradeType": "export",
+        "name": "Premium Saidi Dates",
+        "category": "dates",
+        "categoryName": "Dates",
+        "image": "assets/images/products/almasa_saidi_dates_400g.jpg",
+        "badge": "Naturally Sweet, Energy Rich",
+        "season": "August - November (Year-Round Availability)",
+        "origin": "Egypt (New Valley & Aswan)",
+        "sizes": "Whole Saidi Dates",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Natural dates with no added sugar or preservatives, rich in fiber and minerals, a natural source of energy.",
+        "description": "Naturally Sweet, Energy Rich",
+        "images": [
+          "assets/images/products/almasa_saidi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "siwi-dates",
+        "tradeType": "export",
+        "name": "Premium Siwi Dates",
+        "category": "dates",
+        "categoryName": "Dates",
+        "image": "assets/images/products/almasa_siwi_dates_400g.jpg",
+        "badge": "Siwa Oasis Grown Dates",
+        "season": "September - November (Year-Round Availability)",
+        "origin": "Egypt (Siwa Oasis)",
+        "sizes": "Whole Siwi Dates",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Natural dates with no added sugar or preservatives, rich in fiber and minerals, a natural source of energy.",
+        "description": "Siwa Oasis Grown Dates",
+        "images": [
+          "assets/images/products/almasa_siwi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "medjool-dates",
+        "tradeType": "export",
+        "name": "Premium Medjool Dates",
+        "category": "dates",
+        "categoryName": "Dates",
+        "image": "assets/images/products/almasa_medjool_dates_400g.jpg",
+        "badge": "Jumbo Premium Medjool Dates",
+        "season": "August - November (Year-Round Availability)",
+        "origin": "Egypt (New Valley & Aswan)",
+        "sizes": "Whole Jumbo Medjool Dates",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Premium Medjool dates with no added sugar or preservatives, rich in fiber and minerals, a natural source of energy.",
+        "description": "Jumbo Premium Medjool Dates",
+        "images": [
+          "assets/images/products/almasa_medjool_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "barhi-dates",
+        "tradeType": "export",
+        "name": "Premium Barhi Dates",
+        "category": "dates",
+        "categoryName": "Dates",
+        "image": "assets/images/products/almasa_barhi_dates_400g.jpg",
+        "badge": "Golden Soft Barhi Dates",
+        "season": "July - September (Year-Round Availability)",
+        "origin": "Egypt (New Valley & Aswan)",
+        "sizes": "Whole Barhi Dates",
+        "packaging": "400g, 1kg Bags / 10kg Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Natural Barhi dates with no added sugar or preservatives, rich in fiber and minerals, a natural source of energy.",
+        "description": "Golden Soft Barhi Dates",
+        "images": [
+          "assets/images/products/almasa_barhi_dates_400g.jpg"
         ]
       },
       {
@@ -2770,11 +3848,31 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-peanuts-100g",
+        "tradeType": "export",
+        "name": "Salted Roasted Peanuts 100g",
+        "category": "grains",
+        "categoryName": "Crops, Grains & Seeds",
+        "image": "assets/images/products/almasa_salted_peanuts_100g.jpg",
+        "badge": "Lightly Salted & Premium Roasted",
+        "season": "Available Year-Round",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "100g Retail Pack",
+        "packaging": "100g Retail Bags / Export Cartons",
+        "temp": "Store in a cool, dry place",
+        "specs": "Lightly salted and roasted, high in zinc and magnesium, a good source of fiber, no artificial additives.",
+        "description": "Lightly Salted & Premium Roasted",
+        "images": [
+          "assets/images/products/almasa_salted_peanuts_100g.jpg",
+          "assets/images/products/almasa_salted_peanuts_in_shell_100g.jpg"
+        ]
+      },
+      {
         "id": "caraway-seeds",
         "tradeType": "export",
         "name": "Egyptian Whole Caraway Seeds",
-        "category": "grains",
-        "categoryName": "Crops, Grains & Seeds",
+        "category": "spices",
+        "categoryName": "Spices & Herbs",
         "image": "assets/images/products/caraway_seeds.jpg",
         "badge": "99% Machine Cleaned / High Essential Oil",
         "season": "May - November (Available Year-Round)",
@@ -2784,16 +3882,15 @@ var ALMASA_DATA = {
         "temp": "Dark, cool and dry herbal warehouse",
         "specs": "Purity 99%, Moisture ≤ 10%, Essential oil ≥ 2.5%, Microbiologically sound, free of stalks & weed seeds.",
         "description": "99% Machine Cleaned / High Essential Oil",
-        "images": [
-          "assets/images/products/caraway_seeds.jpg"
+        "images": ["assets/images/products/caraway_seeds.jpg", "assets/images/products/almasa_caraway_seeds_100g.jpg"
         ]
       },
       {
         "id": "anise-seeds",
         "tradeType": "export",
         "name": "Egyptian Natural Whole Aniseed (Anise Seeds)",
-        "category": "grains",
-        "categoryName": "Crops, Grains & Seeds",
+        "category": "spices",
+        "categoryName": "Spices & Herbs",
         "image": "assets/images/products/anise_seeds.jpg",
         "badge": "Purity 99% / Extra Green Sortex Cleaned",
         "season": "June - December (Year-Round Stock)",
@@ -2803,16 +3900,15 @@ var ALMASA_DATA = {
         "temp": "Dark, temperature-controlled dry storage",
         "specs": "Purity 99%, Moisture ≤ 9%, Volatile Oil ≥ 2.0% (rich in anethole), free from stems and foreign flora.",
         "description": "Purity 99% / Extra Green Sortex Cleaned",
-        "images": [
-          "assets/images/products/anise_seeds.jpg"
+        "images": ["assets/images/products/anise_seeds.jpg", "assets/images/products/almasa_anise_seeds_100g.jpg"
         ]
       },
       {
         "id": "sesame-seeds",
         "tradeType": "export",
         "name": "Egyptian Natural White & Golden Sesame Seeds",
-        "category": "grains",
-        "categoryName": "Crops, Grains & Seeds",
+        "category": "spices",
+        "categoryName": "Spices & Herbs",
         "image": "assets/images/products/sesame_seeds.jpg",
         "badge": "Laser Sorted 99.9% / High Oil Content (52%+)",
         "season": "October - April (Year-Round Availability)",
@@ -2822,16 +3918,15 @@ var ALMASA_DATA = {
         "temp": "Dry and hermetically sealed storage",
         "specs": "Purity 99.9% Sortex, Moisture ≤ 6%, Oil content ≥ 52%, Free Fatty Acids < 1.5%, Salmonella negative.",
         "description": "Laser Sorted 99.9% / High Oil Content (52%+)",
-        "images": [
-          "assets/images/products/sesame_seeds.jpg"
+        "images": ["assets/images/products/sesame_seeds.jpg", "assets/images/products/almasa_sesame_seeds_100g.jpg"
         ]
       },
       {
         "id": "hibiscus-flowers",
         "tradeType": "export",
         "name": "Aswan Whole Hibiscus Flowers (Karkadeh)",
-        "category": "grains",
-        "categoryName": "Crops, Grains & Seeds",
+        "category": "spices",
+        "categoryName": "Spices & Herbs",
         "image": "assets/images/products/hibiscus_flowers.jpg",
         "badge": "Deep Crimson Ruby / 100% Whole Calyces",
         "season": "November - June (Year-Round Availability)",
@@ -2841,8 +3936,7 @@ var ALMASA_DATA = {
         "temp": "Dry, dark room storage to protect deep ruby pigment",
         "specs": "Whole flower content ≥ 95%, Moisture ≤ 10%, Total Ash < 8%, intense ruby red infusion, 100% natural.",
         "description": "Deep Crimson Ruby / 100% Whole Calyces",
-        "images": [
-          "assets/images/products/hibiscus_flowers.jpg"
+        "images": ["assets/images/products/hibiscus_flowers.jpg", "assets/images/products/almasa_aswani_hibiscus_400g.jpg"
         ]
       },
       {
@@ -2860,8 +3954,7 @@ var ALMASA_DATA = {
         "temp": "-18°C or below deep-freeze reefer storage",
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Premium Calibrated Ivory Bottoms",
-        "images": [
-          "assets/images/products/frozen_artichoke_bottoms.jpg"
+        "images": ["assets/images/products/frozen_artichoke_bottoms.jpg", "assets/images/products/almasa_frozen_artichoke_hearts_400g.jpg"
         ]
       },
       {
@@ -2880,7 +3973,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Vibrant Color Balance & IQF Frozen",
         "images": [
-          "assets/images/products/frozen_mixed_vegetables.jpg"
+          "assets/images/products/frozen_mixed_vegetables.jpg",
+          "assets/images/products/almasa_frozen_mixed_vegetables_400g.jpg",
         ]
       },
       {
@@ -2900,6 +3994,7 @@ var ALMASA_DATA = {
         "description": "Extra Tender & Sweet Garden Peas",
         "images": [
           "assets/images/products/frozen_green_peas.jpg",
+          "assets/images/products/almasa_frozen_green_peas_400g.jpg",
           "assets/images/products/frozen_peas_carrots.jpg",
           "assets/images/products/frozen_peas_pack.jpg",
           "assets/images/products/fresh_green_peas.jpg",
@@ -2941,7 +4036,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Stringless Extra Fine & Cut Beans",
         "images": [
-          "assets/images/products/frozen_green_beans.jpg"
+          "assets/images/products/frozen_green_beans.jpg",
+          "assets/images/products/almasa_frozen_green_beans_400g.jpg",
         ]
       },
       {
@@ -2960,7 +4056,46 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Traditional Texture & Deep Emerald Color",
         "images": [
-          "assets/images/products/frozen_molokhia.jpg"
+          "assets/images/products/frozen_molokhia.jpg",
+          "assets/images/products/almasa_frozen_molokhia_400g.jpg",
+        ]
+      },
+      {
+        "id": "frozen-spinach",
+        "tradeType": "export",
+        "name": "IQF Frozen Chopped Egyptian Spinach",
+        "category": "frozen-veg",
+        "categoryName": "Frozen Vegetables",
+        "image": "assets/images/products/almasa_frozen_spinach_400g.jpg",
+        "badge": "Finely Chopped & Ready to Cook",
+        "season": "November - March (Year-Round Availability IQF)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Finely Chopped Grade 1",
+        "packaging": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+        "temp": "-18°C or below deep-freeze reefer storage",
+        "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
+        "description": "Finely Chopped & Ready to Cook",
+        "images": [
+          "assets/images/products/almasa_frozen_spinach_400g.jpg"
+        ]
+      },
+      {
+        "id": "frozen-cauliflower",
+        "tradeType": "export",
+        "name": "IQF Frozen Cauliflower Florets",
+        "category": "frozen-veg",
+        "categoryName": "Frozen Vegetables",
+        "image": "assets/images/products/almasa_frozen_cauliflower_400g.jpg",
+        "badge": "Creamy Firm Florets, Free-Flowing",
+        "season": "December - April (Year-Round Availability IQF)",
+        "origin": "Egypt (Nubaria, Beheira & Nile Delta)",
+        "sizes": "Premium Florets, 20-40mm",
+        "packaging": "400g, 1kg, 2.5kg Bags / 10kg Master Export Box",
+        "temp": "-18°C or below deep-freeze reefer storage",
+        "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
+        "description": "Creamy Firm Florets, Free-Flowing",
+        "images": [
+          "assets/images/products/almasa_frozen_cauliflower_400g.jpg"
         ]
       },
       {
@@ -2979,7 +4114,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Ultra-Premium Zero Caliber (< 3cm)",
         "images": [
-          "assets/images/products/frozen_okra_zero.jpg"
+          "assets/images/products/frozen_okra_zero.jpg",
+          "assets/images/products/almasa_frozen_zero_okra_small_400g.jpg",
         ]
       },
       {
@@ -2999,6 +4135,7 @@ var ALMASA_DATA = {
         "description": "Export Grade Extra (3 - 5cm)",
         "images": [
           "assets/images/products/frozen_okra_extra.jpg",
+          "assets/images/products/almasa_frozen_premium_okra_medium_400g.jpg",
           "assets/images/products/frozen_okra_zero.jpg",
           "assets/images/products/frozen_okra_excellence.jpg",
           "assets/images/products/frozen_okra_pack.jpg",
@@ -3021,7 +4158,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Tender Medium Caliber (5 - 7cm)",
         "images": [
-          "assets/images/products/frozen_okra_excellence.jpg"
+          "assets/images/products/frozen_okra_excellence.jpg",
+          "assets/images/products/almasa_frozen_extra_okra_xl_400g.jpg",
         ]
       },
       {
@@ -3040,7 +4178,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Tender Banati Variety / Stacked & Folded",
         "images": [
-          "assets/images/products/frozen_grape_leaves.jpg"
+          "assets/images/products/frozen_grape_leaves.jpg",
+          "assets/images/products/almasa_frozen_grape_leaves_400g.jpg",
         ]
       },
       {
@@ -3059,7 +4198,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Compact Vivid Green Florets",
         "images": [
-          "assets/images/products/frozen_broccoli.jpg"
+          "assets/images/products/frozen_broccoli.jpg",
+          "assets/images/products/almasa_frozen_broccoli_400g.jpg",
         ]
       },
       {
@@ -3078,7 +4218,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "100% Natural Flame-Roasted Smoky Flavor",
         "images": [
-          "assets/images/products/frozen_roasted_eggplant.jpg"
+          "assets/images/products/frozen_roasted_eggplant.jpg",
+          "assets/images/products/almasa_frozen_grilled_eggplant_400g.jpg",
         ]
       },
       {
@@ -3097,7 +4238,8 @@ var ALMASA_DATA = {
         "specs": "Individually Quick Frozen (IQF), 100% natural without additives, laser sorted and compliant with EU and US-FDA standards.",
         "description": "Super Sweet / Plump Golden Kernels",
         "images": [
-          "assets/images/products/frozen_sweet_corn.jpg"
+          "assets/images/products/frozen_sweet_corn.jpg",
+          "assets/images/products/almasa_frozen_sweet_corn_400g.jpg",
         ]
       },
       {
@@ -3115,8 +4257,7 @@ var ALMASA_DATA = {
         "temp": "Reefer container at 0°C to +2°C with 65-70% RH & air ventilation",
         "specs": "Extra firm bulbs, multiple tight dry outer tunics, fully cured, neck trimmed and closed, zero sprouting or mold.",
         "description": "Deep Ruby Skin / Superior Storage Life",
-        "images": [
-          "assets/images/products/fresh_red_onion.jpg"
+        "images": ["assets/images/products/fresh_red_onion.jpg", "assets/images/products/almasa_red_onions_25kg.jpg"
         ]
       },
       {
@@ -3134,11 +4275,452 @@ var ALMASA_DATA = {
         "temp": "Reefer container at 0°C to +2°C with 65-70% RH",
         "specs": "Golden straw dry papery skin, crisp white interior, high solid dry matter content, perfectly cured.",
         "description": "Bright Golden / White Skin / High Dry Matter",
-        "images": [
-          "assets/images/products/fresh_white_onion.jpg"
+        "images": ["assets/images/products/fresh_white_onion.jpg", "assets/images/products/almasa_golden_onions_25kg.jpg"
         ]
       }
-    ],
+    ,
+    {
+      "id": "black-pepper-100g",
+      "name": "Black Pepper 100g",
+      "category": "spices",
+      "categoryName": "Spices & Herbs",
+      "image": "assets/images/products/almasa_black_pepper_100g.jpg",
+      "badge": "Premium Quality, 100% Natural",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Natural black pepper with no additives or preservatives, full flavour and aroma.",
+      "images": [
+        "assets/images/products/almasa_black_pepper_100g.jpg"
+      ]
+    },
+    {
+      "id": "cumin-seeds-100g",
+      "name": "Cumin Seeds 100g",
+      "category": "spices",
+      "categoryName": "Spices & Herbs",
+      "image": "assets/images/products/almasa_cumin_seeds_100g.jpg",
+      "badge": "Premium Quality, 100% Natural",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Whole cumin seeds, cleaned and sorted, no additives, strong aroma and authentic flavour.",
+      "images": [
+        "assets/images/products/almasa_cumin_seeds_100g.jpg"
+      ]
+    },
+    {
+      "id": "black-seed-100g",
+      "name": "Black Seed 100g",
+      "category": "spices",
+      "categoryName": "Spices & Herbs",
+      "image": "assets/images/products/almasa_black_seed_100g.jpg",
+      "badge": "Premium Quality, 100% Natural",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Cleaned and sorted black seed (nigella), no additives, rich in natural oils.",
+      "images": [
+        "assets/images/products/almasa_black_seed_100g.jpg"
+      ]
+    },
+    {
+      "id": "carob-100g",
+      "name": "Carob 100g",
+      "category": "grains",
+      "categoryName": "Crops, Grains & Seeds",
+      "image": "assets/images/products/almasa_carob_100g.jpg",
+      "badge": "Premium Quality, 100% Natural",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Natural carob with no added sugar or preservatives, rich in fiber and a natural source of energy.",
+      "images": [
+        "assets/images/products/almasa_carob_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-pistachios-100g",
+      "name": "Salted Pistachios 100g",
+      "category": "nuts",
+      "categoryName": "Nuts",
+      "image": "assets/images/products/almasa_salted_pistachios_100g.jpg",
+      "badge": "Lightly Salted, Premium Roasted",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Roasted pistachios, lightly salted, no preservatives, high in zinc and magnesium, a good source of fiber.",
+      "images": [
+        "assets/images/products/almasa_salted_pistachios_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-almonds-100g",
+      "name": "Salted Almonds 100g",
+      "category": "nuts",
+      "categoryName": "Nuts",
+      "image": "assets/images/products/almasa_salted_almonds_100g.jpg",
+      "badge": "Lightly Salted, Premium Roasted",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Roasted almonds, lightly salted, no preservatives, high in zinc and magnesium, a good source of fiber.",
+      "images": [
+        "assets/images/products/almasa_salted_almonds_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-walnuts-100g",
+      "name": "Salted Walnuts 100g",
+      "category": "nuts",
+      "categoryName": "Nuts",
+      "image": "assets/images/products/almasa_salted_walnuts_100g.jpg",
+      "badge": "Lightly Salted, Premium Roasted",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Roasted walnuts, lightly salted, no preservatives, high in zinc and magnesium, a good source of fiber.",
+      "images": [
+        "assets/images/products/almasa_salted_walnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-hazelnuts-100g",
+      "name": "Salted Hazelnuts 100g",
+      "category": "nuts",
+      "categoryName": "Nuts",
+      "image": "assets/images/products/almasa_salted_hazelnuts_100g.jpg",
+      "badge": "Lightly Salted, Premium Roasted",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "100g Retail Pack",
+      "packaging": "100g Retail Bags / Export Cartons",
+      "temp": "Store in a cool, dry place",
+      "specs": "Roasted hazelnuts, lightly salted, no preservatives, high in zinc and magnesium, a good source of fiber.",
+      "images": [
+        "assets/images/products/almasa_salted_hazelnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-straight-2-5kg",
+      "name": "Frozen Potato Fingers Straight Cut - Half Fried 2.5kg",
+      "category": "frozen-potato",
+      "categoryName": "Frozen Potato",
+      "image": "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg",
+      "badge": "Straight Cut, Freshly Frozen",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "2.5kg Retail Pack",
+      "packaging": "2.5kg Retail Bags / Export Cartons",
+      "temp": "Store at -18°C or below",
+      "specs": "Straight-cut half-fried frozen potato fingers, freshly frozen, no preservatives, ready to fry or bake.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-crinkle-2-5kg",
+      "name": "Frozen Potato Fingers Crinkle Cut - Half Fried 2.5kg",
+      "category": "frozen-potato",
+      "categoryName": "Frozen Potato",
+      "image": "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg",
+      "badge": "Crinkle Cut, Freshly Frozen",
+      "season": "Available Year-Round",
+      "origin": "Egypt",
+      "sizes": "2.5kg Retail Pack",
+      "packaging": "2.5kg Retail Bags / Export Cartons",
+      "temp": "Store at -18°C or below",
+      "specs": "Crinkle-cut half-fried frozen potato fingers, freshly frozen, no preservatives, ready to fry or bake.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "oranges-5kg",
+      "name": "Premium Egyptian Oranges 5kg",
+      "category": "citrus",
+      "categoryName": "Citrus",
+      "image": "assets/images/products/almasa_oranges_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "November - March",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 4-8°C",
+      "specs": "Fresh Egyptian oranges in a 5kg carton, no additives or preservatives, rich in vitamin C.",
+      "images": [
+        "assets/images/products/almasa_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "sukkari-oranges-5kg",
+      "name": "Sukkari Oranges 5kg",
+      "category": "citrus",
+      "categoryName": "Citrus",
+      "image": "assets/images/products/almasa_sukkari_oranges_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "November - March",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 4-8°C",
+      "specs": "Fresh Egyptian Sukkari oranges, extra sweet, in a 5kg carton, no additives or preservatives.",
+      "images": [
+        "assets/images/products/almasa_sukkari_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "zebda-mangoes-5kg",
+      "name": "Zebda Mangoes 5kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_mangoes_yellow_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "June - October",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 8-12°C",
+      "specs": "Fresh Egyptian Zebda mangoes in a 5kg carton, no additives or preservatives, rich in vitamin C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_yellow_5kg.jpg"
+      ]
+    },
+    {
+      "id": "keitt-mangoes-5kg",
+      "name": "Keitt Mangoes 5kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_mangoes_green_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "June - October",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 8-12°C",
+      "specs": "Fresh Egyptian Keitt mangoes in a 5kg carton, no additives or preservatives, rich in vitamin C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_green_5kg.jpg"
+      ]
+    },
+    {
+      "id": "naoumi-mangoes-5kg",
+      "name": "Naoumi Mangoes 5kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_mangoes_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "June - October",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 8-12°C",
+      "specs": "Fresh Egyptian Naoumi mangoes in a 5kg carton, no additives or preservatives, rich in vitamin C.",
+      "images": [
+        "assets/images/products/almasa_mangoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "baladi-mandarins-5kg",
+      "name": "Egyptian Baladi Mandarins 5kg",
+      "category": "citrus",
+      "categoryName": "Citrus",
+      "image": "assets/images/products/almasa_baladi_mandarins_5kg.jpg",
+      "badge": "Premium Quality - Export Quality",
+      "season": "November - February",
+      "origin": "Egypt",
+      "sizes": "5kg Carton",
+      "packaging": "5kg Export Cartons",
+      "temp": "Store chilled at 8-12°C",
+      "specs": "Fresh Egyptian Baladi mandarins in a 5kg carton, no additives or preservatives, rich in vitamin C.",
+      "images": [
+        "assets/images/products/almasa_baladi_mandarins_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-avocado-chunks-400g",
+      "name": "Frozen Avocado Chunks 400g",
+      "category": "frozen-fruits",
+      "categoryName": "Frozen Fruits",
+      "image": "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg",
+      "badge": "Premium Quality - Freshly Frozen",
+      "season": "All year",
+      "origin": "Egypt",
+      "sizes": "400g Pouch",
+      "packaging": "400g Retail Pouches",
+      "temp": "Store frozen at -18°C",
+      "specs": "IQF frozen avocado chunks in a 400g pouch, 100% natural, no additives or preservatives.",
+      "images": [
+        "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-taro-cubes-400g",
+      "name": "Frozen Taro Cubes 400g",
+      "category": "frozen-veg",
+      "categoryName": "Frozen Vegetables",
+      "image": "assets/images/products/almasa_frozen_taro_cubes_400g.jpg",
+      "badge": "Premium Quality - Freshly Frozen",
+      "season": "All year",
+      "origin": "Egypt",
+      "sizes": "400g Pouch",
+      "packaging": "400g Retail Pouches",
+      "temp": "Store frozen at -18°C",
+      "specs": "IQF frozen taro cubes in a 400g pouch, 100% natural, no additives or preservatives.",
+      "images": [
+        "assets/images/products/almasa_frozen_taro_cubes_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-falafel-rounds-400g",
+      "name": "Frozen Falafel Rounds 400g",
+      "category": "frozen-veg",
+      "categoryName": "Frozen Vegetables",
+      "image": "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg",
+      "badge": "Premium Quality - Freshly Frozen",
+      "season": "All year",
+      "origin": "Egypt",
+      "sizes": "400g Pouch",
+      "packaging": "400g Retail Pouches",
+      "temp": "Store frozen at -18°C",
+      "specs": "Traditional-recipe frozen falafel rounds in a 400g pouch, rich in protein, fry or bake straight from frozen.",
+      "images": [
+        "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg"
+      ]
+    },
+    {
+      "id": "fresh-sweet-potatoes-5kg",
+      "name": "Fresh Sweet Potatoes 5kg",
+      "category": "fresh-veg",
+      "categoryName": "Fresh Vegetables",
+      "image": "assets/images/products/almasa_sweet_potatoes_5kg.jpg",
+      "badge": "Premium Quality - Export Grade",
+      "season": "September - February",
+      "origin": "Egypt",
+      "sizes": "5kg Box",
+      "packaging": "5kg Export Boxes",
+      "temp": "Store dry and well ventilated",
+      "specs": "Fresh Egyptian sweet potatoes in a 5kg box, hand-selected, freshly harvested, no additives or preservatives.",
+      "images": [
+        "assets/images/products/almasa_sweet_potatoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-prime-grapes-1kg",
+      "name": "Fresh Prime Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_prime_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "May - September",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Prime grapes in a 1kg stand-up pouch with clear window, seedless, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_prime_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-crimson-grapes-1kg",
+      "name": "Fresh Crimson Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_crimson_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "May - September",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Crimson grapes in a 1kg stand-up pouch with clear window, seedless, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_crimson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-flame-grapes-1kg",
+      "name": "Fresh Flame Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_flame_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "May - September",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Flame grapes in a 1kg stand-up pouch with clear window, seedless, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_flame_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-thompson-grapes-1kg",
+      "name": "Fresh Thompson Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_thompson_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "May - September",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Thompson grapes in a 1kg stand-up pouch with clear window, seedless, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_thompson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-superior-grapes-1kg",
+      "name": "Fresh Superior Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_superior_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "May - September",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Superior grapes in a 1kg stand-up pouch with clear window, seedless, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_superior_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-autumn-royal-grapes-1kg",
+      "name": "Fresh Autumn Royal Grapes 1kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg",
+      "badge": "Premium Export Quality",
+      "season": "August - November",
+      "origin": "Egypt",
+      "sizes": "1kg Pouch",
+      "packaging": "1kg Export Pouches",
+      "temp": "Keep refrigerated at 2-4°C",
+      "specs": "Fresh Egyptian Autumn Royal grapes in a 1kg stand-up pouch with clear window, black seedless berries, crisp and sweet, hand picked.",
+      "images": [
+        "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg"
+      ]
+    }],
     "farms": [
       {
         "name": "Bani Salama Farm - Wadi El Natrun",
@@ -3414,6 +4996,11 @@ var ALMASA_DATA = {
       "filterFrozenFruits": "Fruits Surgelés",
       "filterFrozenVeg": "Légumes Surgelés",
       "filterGrains": "Graines & Céréales",
+      "filterCitrus": "Agrumes",
+      "filterFrozenPotato": "Pommes de terre surgelées",
+      "filterNuts": "Fruits à coque",
+      "filterSpices": "Épices & Herbes",
+      "filterDates": "Dattes",
       "farmsSubtitle": "Irrigation Pivotale & Agriculture Durable",
       "farmsTitle": "Investissement Agricole (Plus de 620 Feddans)",
       "farmsDesc": "Des investissements agricoles axés sur la durabilité et l'infrastructure moderne à travers des fermes modèles équipées de réseaux d'irrigation à pivot central.",
@@ -3575,8 +5162,8 @@ var ALMASA_DATA = {
       {
         "id": "valencia-orange",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Agrumes",
         "name": "Oranges Valencia Égyptiennes d'Excellence",
         "scientificName": "Citrus sinensis (Valencia Late)",
         "brief": "Oranges Valencia renommées pour leur forte teneur en jus, leur arôme intense et leur équilibre parfait sucre/acidité, produit phare d'exportation.",
@@ -3613,8 +5200,7 @@ var ALMASA_DATA = {
         "packaging": "250g & 500g Punnets in 2kg / 2.5kg Master Cartons",
         "specs": "Brix 8°+, coloration rouge vif 90%+, fermeté élevée, zéro résidu de pesticides.",
         "badge": "Fast Air & Sea Freight",
-        "images": [
-          "assets/images/products/fresh_strawberries.jpg"
+        "images": ["assets/images/products/fresh_strawberries.jpg", "assets/images/products/almasa_strawberries_500g.jpg"
         ]
       },
       {
@@ -3634,8 +5220,7 @@ var ALMASA_DATA = {
         "packaging": "4.5kg & 5kg Open Top Cartons",
         "specs": "Coloration rubis profonde, arilles sucrés et fermes, Brix 15°+, peau sans défauts.",
         "badge": "Premium Ruby Red",
-        "images": [
-          "assets/images/products/fresh_pomegranates.jpg",
+        "images": ["assets/images/products/fresh_pomegranates.jpg", "assets/images/products/almasa_pomegranates_5kg.jpg",
           "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
@@ -3664,8 +5249,8 @@ var ALMASA_DATA = {
       {
         "id": "fresh-navel-orange",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Agrumes",
         "name": "Oranges Navel Fraîches d'Égypte",
         "scientificName": "Citrus sinensis (Navel Orange)",
         "brief": "Oranges Navel sans pépins récoltées dans les vergers modernes de Nubaria, peau dorée facile à peler et saveur sucrée naturellement riche en vitamine C.",
@@ -3678,8 +5263,7 @@ var ALMASA_DATA = {
         "packaging": "15kg Telescopic Cartons, 8kg Open Top Cartons",
         "specs": "Teneur en jus > 42%, coloration vive sans pépins, 100% conforme aux normes européennes et du Golfe.",
         "badge": "Naturally Sweet & Seedless",
-        "images": [
-          "assets/images/products/fresh_navel_orange.jpg",
+        "images": ["assets/images/products/fresh_navel_orange.jpg", "assets/images/products/almasa_navel_oranges_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -3688,8 +5272,8 @@ var ALMASA_DATA = {
       {
         "id": "fresh-summer-orange",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Agrumes",
         "name": "Oranges d'Été Égyptiennes",
         "scientificName": "Citrus sinensis (Summer Orange)",
         "brief": "Oranges de saison estivale à forte teneur en jus et acidité équilibrée, particulièrement appréciées pour la table et l'industrie du jus.",
@@ -3712,8 +5296,8 @@ var ALMASA_DATA = {
       {
         "id": "fresh-murcott-tangerine",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fruits Frais",
+        "category": "citrus",
+        "categoryName": "Agrumes",
         "name": "Mandarines Murcott Égyptiennes",
         "scientificName": "Citrus reticulata (Murcott Honey Tangerine)",
         "brief": "Mandarines Murcott réputées pour leur saveur mielleuse unique, leur couleur orange cuivrée brillante et leurs quartiers très juteux.",
@@ -3726,8 +5310,7 @@ var ALMASA_DATA = {
         "packaging": "8kg, 10kg, 14kg Telescopic & Open Top Cartons",
         "specs": "Brix 12.5°+, peau fine brillante facile à peler, quartiers très juteux et sucrés.",
         "badge": "Honey Sweet Murcott",
-        "images": [
-          "assets/images/products/fresh_murcott_tangerine.jpg",
+        "images": ["assets/images/products/fresh_murcott_tangerine.jpg", "assets/images/products/almasa_murcott_gift_5kg.jpg", "assets/images/products/almasa_murcott_mandarins_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
@@ -3983,8 +5566,7 @@ var ALMASA_DATA = {
         "packaging": "10kg & 25kg Mesh Bags, 1000kg/1250kg Jumbo Bags",
         "specs": "Variétés Spunta, Hermes, Rosetta. Matière sèche 21%+, faible teneur en sucres réducteurs, peau lavée ou brossée.",
         "badge": "Brown Rot Free Certified",
-        "images": [
-          "assets/images/products/fresh_potatoes.jpg",
+        "images": ["assets/images/products/fresh_potatoes.jpg", "assets/images/products/almasa_spunta_potatoes_25kg.jpg",
           "assets/images/potatoes.jpg"
         ]
       },
@@ -4047,8 +5629,7 @@ var ALMASA_DATA = {
         "packaging": "5-7kg Cartons (10-12 wrapped heads in film)",
         "specs": "Feuilles vertes brillantes, cœur compact et croquant, chaîne du froid immédiate.",
         "badge": "Vacuum-Cooled Crispy",
-        "images": [
-          "assets/images/products/fresh_iceberg_lettuce.jpg"
+        "images": ["assets/images/products/fresh_iceberg_lettuce.jpg", "assets/images/products/almasa_iceberg_lettuce_crate.jpg"
         ]
       },
       {
@@ -4110,8 +5691,7 @@ var ALMASA_DATA = {
         "packaging": "5kg & 10kg Polybags / 10kg Master Export Cartons",
         "specs": "Peau lisse lavée et polie, riche en bêta-carotène, cœur fondant et sucré.",
         "badge": "Hydro-Cooled Grade A",
-        "images": [
-          "assets/images/products/fresh_carrots.jpg"
+        "images": ["assets/images/products/fresh_carrots.jpg", "assets/images/products/almasa_carrots_10kg.jpg"
         ]
       },
       {
@@ -4217,6 +5797,27 @@ var ALMASA_DATA = {
         "badge": "Aromatic Pulp & Slices",
         "images": [
           "assets/images/products/frozen_guava.jpg"
+        ]
+      },
+      {
+        "id": "frozen-prickly-pear",
+        "tradeType": "export",
+        "category": "frozen-fruits",
+        "categoryName": "Fruits Surgelés",
+        "name": "Figue de Barbarie d'Égypte Surgelée (IQF)",
+        "scientificName": "Opuntia ficus-indica",
+        "brief": "Figues de barbarie égyptiennes surgelées, pelées et prêtes à servir.",
+        "description": "Pelées, en cubes, prêtes à servir",
+        "image": "assets/images/products/almasa_frozen_prickly_pear_400g.jpg",
+        "origin": "Égypte",
+        "season": "Juillet - Octobre (Disponible toute l’année)",
+        "reeferTemp": "-18°C",
+        "sizes": "Cubes 20 mm ou fruits entiers pelés",
+        "packaging": "Sachets 400 g, 1 kg, 2,5 kg / Cartons export 10 kg",
+        "specs": "Surgélation individuelle rapide (IQF), 100 % naturel sans additifs, conforme aux normes UE et US-FDA.",
+        "badge": "Pelées, en cubes, prêtes à servir",
+        "images": [
+          "assets/images/products/almasa_frozen_prickly_pear_400g.jpg"
         ]
       },
       {
@@ -4409,6 +6010,25 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-white-pumpkin-seeds-100g",
+        "tradeType": "export",
+        "name": "Graines de Courge Blanches Grillées Salées 100 g",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg",
+        "badge": "Légèrement salées et grillées",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Sachet de 100 g prêt à la vente",
+        "packaging": "Sachets 100 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Grillées et légèrement salées, riches en zinc et magnésium, source de fibres.",
+        "description": "Légèrement salées et grillées",
+        "images": [
+          "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg"
+        ]
+      },
+      {
         "id": "super-melon-seeds",
         "tradeType": "export",
         "category": "grains",
@@ -4427,6 +6047,25 @@ var ALMASA_DATA = {
         "badge": "Super Jumbo Grade 1",
         "images": [
           "assets/images/products/super_melon_seeds.jpg"
+        ]
+      },
+      {
+        "id": "salted-black-watermelon-seeds-100g",
+        "tradeType": "export",
+        "name": "Graines de Pastèque Noires Salées 100 g",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg",
+        "badge": "Légèrement salées et grillées",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Sachet de 100 g prêt à la vente",
+        "packaging": "Sachets 100 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Grillées et légèrement salées, riches en zinc et magnésium, source de fibres.",
+        "description": "Légèrement salées et grillées",
+        "images": [
+          "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg"
         ]
       },
       {
@@ -4468,7 +6107,8 @@ var ALMASA_DATA = {
         "specs": "Humidité ≤ 13%, impuretés ≤ 0.5%, blanc éclatant, cuisson homogène sans éclatement.",
         "badge": "Sortex Cleaned 99.5% Purity",
         "images": [
-          "assets/images/products/white_navy_beans.jpg"
+          "assets/images/products/white_navy_beans.jpg",
+          "assets/images/products/almasa_white_beans_400g.jpg",
         ]
       },
       {
@@ -4489,7 +6129,8 @@ var ALMASA_DATA = {
         "specs": "Humidité ≤ 12%, pureté 99%, œil noir net sans décoloration, zéro dommage d'insectes.",
         "badge": "Premium Sortex Cleaned",
         "images": [
-          "assets/images/products/black_eyed_peas.jpg"
+          "assets/images/products/black_eyed_peas.jpg",
+          "assets/images/products/almasa_lobia_black_eyed_peas_400g.jpg",
         ]
       },
       {
@@ -4510,7 +6151,8 @@ var ALMASA_DATA = {
         "specs": "Humidité ≤ 12.5%, pureté ≥ 99%, peau fine, grains sains sans perforation.",
         "badge": "Premium Broad Grade 1",
         "images": [
-          "assets/images/products/fava_beans.jpg"
+          "assets/images/products/fava_beans.jpg",
+          "assets/images/products/almasa_fava_beans_400g.jpg",
         ]
       },
       {
@@ -4531,7 +6173,236 @@ var ALMASA_DATA = {
         "specs": "Pureté 99.7%, humidité max 12%, couleur éclatante sans brisures ni poussière.",
         "badge": "Sortex Cleaned 99.7% Purity",
         "images": [
-          "assets/images/products/red_lentils.jpg"
+          "assets/images/products/red_lentils.jpg",
+          "assets/images/products/almasa_egyptian_lentils_400g.jpg",
+        ]
+      },
+      {
+        "id": "yellow-lentils",
+        "tradeType": "export",
+        "name": "Lentilles Jaunes d'Égypte",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_yellow_lentils_400g.jpg",
+        "badge": "Lentilles jaunes dorées prêtes à cuisiner",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Lentilles jaunes cassées - Calibre 1",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Lentilles jaunes de qualité supérieure, triées électroniquement, sans additifs.",
+        "description": "Lentilles jaunes dorées prêtes à cuisiner",
+        "images": [
+          "assets/images/products/almasa_yellow_lentils_400g.jpg"
+        ]
+      },
+      {
+        "id": "raisins",
+        "tradeType": "export",
+        "name": "Raisins Secs d'Égypte",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_raisins_400g.jpg",
+        "badge": "Raisins blonds et noirs séchés naturellement",
+        "season": "Juillet - Octobre (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Raisins secs blonds et noirs sans pépins",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Raisins secs séchés naturellement, sans sucre ajouté ni conservateurs, riches en fibres.",
+        "description": "Raisins blonds et noirs séchés naturellement",
+        "images": [
+          "assets/images/products/almasa_raisins_400g.jpg"
+        ]
+      },
+      {
+        "id": "tamarind",
+        "tradeType": "export",
+        "name": "Tamarin d'Égypte 100 g",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_tamarind_100g.jpg",
+        "badge": "Tamarin naturel, sans additifs",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte (Assouan)",
+        "sizes": "Sachet de 100 g prêt à la vente",
+        "packaging": "Sachets 100 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Tamarin naturel sans sucre ajouté ni conservateurs, riche en fibres et en minéraux.",
+        "description": "Tamarin naturel, sans additifs",
+        "images": [
+          "assets/images/products/almasa_tamarind_100g.jpg"
+        ]
+      },
+      {
+        "id": "popcorn-corn",
+        "tradeType": "export",
+        "name": "Maïs à Popcorn",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_popcorn_corn_400g.jpg",
+        "badge": "Maïs à popcorn 100 % naturel",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Sachet de 400 g prêt à la vente",
+        "packaging": "Sachets 400 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Grains de maïs à popcorn entiers, nettoyés et triés, sans sucre ajouté ni conservateurs, riches en fibres.",
+        "description": "Maïs à popcorn 100 % naturel",
+        "images": [
+          "assets/images/products/almasa_popcorn_corn_400g.jpg"
+        ]
+      },
+      {
+        "id": "freekeh",
+        "tradeType": "export",
+        "name": "Freekeh",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_freekeh_400g.jpg",
+        "badge": "Freekeh 100 % naturel",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Sachet de 400 g prêt à la vente",
+        "packaging": "Sachets 400 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Freekeh de blé vert grillé, nettoyé et trié, sans sucre ajouté ni conservateurs, riche en fibres et en protéines.",
+        "description": "Freekeh 100 % naturel",
+        "images": [
+          "assets/images/products/almasa_freekeh_400g.jpg"
+        ]
+      },
+      {
+        "id": "fenugreek-seeds",
+        "tradeType": "export",
+        "name": "Graines de Fenugrec",
+        "category": "spices",
+        "categoryName": "Épices & Herbes",
+        "image": "assets/images/products/almasa_fenugreek_seeds_400g.jpg",
+        "badge": "Qualité premium, 100 % naturel",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte (Haute-Égypte)",
+        "sizes": "Sachet de 400 g prêt à la vente",
+        "packaging": "Sachets 400 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Graines de fenugrec entières, nettoyées et triées, sans sucre ajouté ni conservateurs, riches en fibres et en protéines.",
+        "description": "Qualité premium, 100 % naturel",
+        "images": [
+          "assets/images/products/almasa_fenugreek_seeds_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-apricots",
+        "tradeType": "export",
+        "name": "Abricots Secs d'Égypte",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_dried_apricots_400g.jpg",
+        "badge": "Séchés naturellement, sans sucre ajouté",
+        "season": "Juin - Août (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Abricots secs entiers dénoyautés",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Abricots séchés naturellement, sans sucre ajouté ni conservateurs, riches en fibres et en vitamine A.",
+        "description": "Séchés naturellement, sans sucre ajouté",
+        "images": [
+          "assets/images/products/almasa_dried_apricots_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-figs",
+        "tradeType": "export",
+        "name": "Figues Séchées d'Égypte",
+        "category": "grains",
+        "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_dried_figs_400g.jpg",
+        "badge": "Séchées naturellement, riches en fibres",
+        "season": "Juillet - Septembre (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Figues séchées entières",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Figues séchées naturellement, sans sucre ajouté ni conservateurs, riches en fibres et en minéraux.",
+        "description": "Séchées naturellement, riches en fibres",
+        "images": [
+          "assets/images/products/almasa_dried_figs_400g.jpg"
+        ]
+      },
+      {
+        "id": "saidi-dates",
+        "tradeType": "export",
+        "name": "Dattes Saidi d'Égypte",
+        "category": "dates",
+        "categoryName": "Dattes",
+        "image": "assets/images/products/almasa_saidi_dates_400g.jpg",
+        "badge": "Naturellement sucrées, riches en énergie",
+        "season": "Août - Novembre (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Dattes Saidi entières",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Dattes naturelles sans sucre ajouté ni conservateurs, riches en fibres et en minéraux.",
+        "description": "Naturellement sucrées, riches en énergie",
+        "images": [
+          "assets/images/products/almasa_saidi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "siwi-dates",
+        "tradeType": "export",
+        "name": "Dattes Siwi d'Égypte",
+        "category": "dates",
+        "categoryName": "Dattes",
+        "image": "assets/images/products/almasa_siwi_dates_400g.jpg",
+        "badge": "Dattes de l’oasis de Siwa",
+        "season": "Septembre - Novembre (Disponible toute l’année)",
+        "origin": "Égypte (Oasis de Siwa)",
+        "sizes": "Dattes Siwi entières",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Dattes naturelles sans sucre ajouté ni conservateurs, riches en fibres et en minéraux.",
+        "description": "Dattes de l’oasis de Siwa",
+        "images": [
+          "assets/images/products/almasa_siwi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "medjool-dates",
+        "tradeType": "export",
+        "name": "Dattes Medjool d'Égypte",
+        "category": "dates",
+        "categoryName": "Dattes",
+        "image": "assets/images/products/almasa_medjool_dates_400g.jpg",
+        "badge": "Dattes Medjool jumbo premium",
+        "season": "Août - Novembre (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Dattes Medjool entières jumbo",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Dattes Medjool premium sans sucre ajouté ni conservateurs, riches en fibres et en minéraux.",
+        "description": "Dattes Medjool jumbo premium",
+        "images": [
+          "assets/images/products/almasa_medjool_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "barhi-dates",
+        "tradeType": "export",
+        "name": "Dattes Barhi d'Égypte",
+        "category": "dates",
+        "categoryName": "Dattes",
+        "image": "assets/images/products/almasa_barhi_dates_400g.jpg",
+        "badge": "Dattes Barhi dorées et fondantes",
+        "season": "Juillet - Septembre (Disponible toute l’année)",
+        "origin": "Égypte",
+        "sizes": "Dattes Barhi entières",
+        "packaging": "Sachets 400 g, 1 kg / Cartons 10 kg",
+        "temp": "À conserver au sec",
+        "specs": "Dattes Barhi naturelles sans sucre ajouté ni conservateurs, riches en fibres et en minéraux.",
+        "description": "Dattes Barhi dorées et fondantes",
+        "images": [
+          "assets/images/products/almasa_barhi_dates_400g.jpg"
         ]
       },
       {
@@ -4556,10 +6427,30 @@ var ALMASA_DATA = {
         ]
       },
       {
-        "id": "caraway-seeds",
+        "id": "salted-peanuts-100g",
         "tradeType": "export",
+        "name": "Cacahuètes Grillées Salées 100 g",
         "category": "grains",
         "categoryName": "Graines & Céréales",
+        "image": "assets/images/products/almasa_salted_peanuts_100g.jpg",
+        "badge": "Légèrement salées et grillées",
+        "season": "Disponible toute l’année",
+        "origin": "Égypte",
+        "sizes": "Sachet de 100 g prêt à la vente",
+        "packaging": "Sachets 100 g / Cartons export",
+        "temp": "À conserver au sec",
+        "specs": "Grillées et légèrement salées, riches en zinc et magnésium, source de fibres.",
+        "description": "Légèrement salées et grillées",
+        "images": [
+          "assets/images/products/almasa_salted_peanuts_100g.jpg",
+          "assets/images/products/almasa_salted_peanuts_in_shell_100g.jpg"
+        ]
+      },
+      {
+        "id": "caraway-seeds",
+        "tradeType": "export",
+        "category": "spices",
+        "categoryName": "Épices & Herbes",
         "name": "Graines de Carvi Entières d'Égypte",
         "scientificName": "Carum carvi",
         "brief": "Graines de carvi d'Égypte à l'arôme chaud et intense, sélectionnées pour la boulangerie et l'extraction d'huiles essentielles.",
@@ -4572,15 +6463,14 @@ var ALMASA_DATA = {
         "packaging": "25kg Multi-Ply Paper Bags or Woven PP Bags",
         "specs": "Pureté 99%, humidité ≤ 10%, teneur en huile essentielle ≥ 2.5%, sans tiges.",
         "badge": "99% Machine Cleaned / High Essential Oil",
-        "images": [
-          "assets/images/products/caraway_seeds.jpg"
+        "images": ["assets/images/products/caraway_seeds.jpg", "assets/images/products/almasa_caraway_seeds_100g.jpg"
         ]
       },
       {
         "id": "anise-seeds",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Graines & Céréales",
+        "category": "spices",
+        "categoryName": "Épices & Herbes",
         "name": "Graines d'Anis Vert Égyptiennes",
         "scientificName": "Pimpinella anisum",
         "brief": "Anis vert d'Égypte de qualité supérieure, séché à l'ombre pour préserver sa belle teinte verdâtre et son arôme doux.",
@@ -4593,15 +6483,14 @@ var ALMASA_DATA = {
         "packaging": "20kg / 25kg Paper Kraft Bags or Polypropylene Bags",
         "specs": "Pureté 99%, humidité ≤ 9%, huiles volatiles ≥ 2.0%, riche en anéthol.",
         "badge": "Purity 99% / Extra Green Sortex Cleaned",
-        "images": [
-          "assets/images/products/anise_seeds.jpg"
+        "images": ["assets/images/products/anise_seeds.jpg", "assets/images/products/almasa_anise_seeds_100g.jpg"
         ]
       },
       {
         "id": "sesame-seeds",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Graines & Céréales",
+        "category": "spices",
+        "categoryName": "Épices & Herbes",
         "name": "Graines de Sésame Blanc & Doré d'Égypte",
         "scientificName": "Sesamum indicum",
         "brief": "Graines de sésame égyptiennes de premier choix, idéales pour le tahini, le halva et la boulangerie fine.",
@@ -4614,15 +6503,14 @@ var ALMASA_DATA = {
         "packaging": "25kg / 50kg Multi-Ply Paper or PP Woven Bags",
         "specs": "Pureté 99.9%, humidité ≤ 6%, huile ≥ 52%, sans salmonelle.",
         "badge": "Laser Sorted 99.9% / High Oil Content (52%+)",
-        "images": [
-          "assets/images/products/sesame_seeds.jpg"
+        "images": ["assets/images/products/sesame_seeds.jpg", "assets/images/products/almasa_sesame_seeds_100g.jpg"
         ]
       },
       {
         "id": "hibiscus-flowers",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Graines & Céréales",
+        "category": "spices",
+        "categoryName": "Épices & Herbes",
         "name": "Fleurs d'Hibiscus d'Assouan (Karkadé)",
         "scientificName": "Hibiscus sabdariffa",
         "brief": "Fleurs d'hibiscus égyptiennes d'Assouan offrant une infusion pourpre spectaculaire au goût acidulé et désaltérant.",
@@ -4635,8 +6523,7 @@ var ALMASA_DATA = {
         "packaging": "10kg / 12kg Export Cartons with PE Liner or 20kg PP Bags",
         "specs": "Fleurs entières ≥ 95%, humidité ≤ 10%, infusion rubis profond, 100% naturel.",
         "badge": "Deep Crimson Ruby / 100% Whole Calyces",
-        "images": [
-          "assets/images/products/hibiscus_flowers.jpg"
+        "images": ["assets/images/products/hibiscus_flowers.jpg", "assets/images/products/almasa_aswani_hibiscus_400g.jpg"
         ]
       },
       {
@@ -4656,8 +6543,7 @@ var ALMASA_DATA = {
         "packaging": "10kg Master Cartons (4x2.5kg), Retail 1kg / 400g Bags",
         "specs": "Surgélation rapide IQF -18°C, blanchiment contrôlé, texture fondante sans fibres.",
         "badge": "Premium Calibrated Ivory Bottoms",
-        "images": [
-          "assets/images/products/frozen_artichoke_bottoms.jpg"
+        "images": ["assets/images/products/frozen_artichoke_bottoms.jpg", "assets/images/products/almasa_frozen_artichoke_hearts_400g.jpg"
         ]
       },
       {
@@ -4678,7 +6564,8 @@ var ALMASA_DATA = {
         "specs": "Découpe régulière, surgélation instantanée IQF à -18°C, sans additifs.",
         "badge": "Vibrant Color Balance & IQF Frozen",
         "images": [
-          "assets/images/products/frozen_mixed_vegetables.jpg"
+          "assets/images/products/frozen_mixed_vegetables.jpg",
+          "assets/images/products/almasa_frozen_mixed_vegetables_400g.jpg",
         ]
       },
       {
@@ -4700,6 +6587,7 @@ var ALMASA_DATA = {
         "badge": "Extra Tender & Sweet Garden Peas",
         "images": [
           "assets/images/products/frozen_green_peas.jpg",
+          "assets/images/products/almasa_frozen_green_peas_400g.jpg",
           "assets/images/products/frozen_peas_carrots.jpg",
           "assets/images/products/frozen_peas_pack.jpg",
           "assets/images/products/fresh_green_peas.jpg",
@@ -4745,7 +6633,8 @@ var ALMASA_DATA = {
         "specs": "Éboutés mécaniquement, sans fils, vert éclatant et texture croquante.",
         "badge": "Stringless Extra Fine & Cut Beans",
         "images": [
-          "assets/images/products/frozen_green_beans.jpg"
+          "assets/images/products/frozen_green_beans.jpg",
+          "assets/images/products/almasa_frozen_green_beans_400g.jpg",
         ]
       },
       {
@@ -4766,7 +6655,50 @@ var ALMASA_DATA = {
         "specs": "Sans tiges, couleur émeraude préservée, viscosité naturelle authentique.",
         "badge": "Traditional Texture & Deep Emerald Color",
         "images": [
-          "assets/images/products/frozen_molokhia.jpg"
+          "assets/images/products/frozen_molokhia.jpg",
+          "assets/images/products/almasa_frozen_molokhia_400g.jpg",
+        ]
+      },
+      {
+        "id": "frozen-spinach",
+        "tradeType": "export",
+        "category": "frozen-veg",
+        "categoryName": "Légumes Surgelés",
+        "name": "Épinards d'Égypte Surgelés Hachés (IQF)",
+        "scientificName": "Spinacia oleracea",
+        "brief": "Épinards égyptiens surgelés, hachés finement et prêts à cuisiner.",
+        "description": "Hachés finement et prêts à cuisiner",
+        "image": "assets/images/products/almasa_frozen_spinach_400g.jpg",
+        "origin": "Égypte",
+        "season": "Novembre - Mars (Disponible toute l’année)",
+        "reeferTemp": "-18°C",
+        "sizes": "Haché finement - Calibre 1",
+        "packaging": "Sachets 400 g, 1 kg, 2,5 kg / Cartons export 10 kg",
+        "specs": "Surgélation individuelle rapide (IQF), 100 % naturel sans additifs, conforme aux normes UE et US-FDA.",
+        "badge": "Hachés finement et prêts à cuisiner",
+        "images": [
+          "assets/images/products/almasa_frozen_spinach_400g.jpg"
+        ]
+      },
+      {
+        "id": "frozen-cauliflower",
+        "tradeType": "export",
+        "category": "frozen-veg",
+        "categoryName": "Légumes Surgelés",
+        "name": "Chou-fleur d'Égypte Surgelé (Fleurettes IQF)",
+        "scientificName": "Brassica oleracea var. botrytis",
+        "brief": "Fleurettes de chou-fleur égyptien surgelées, fermes et prêtes à cuisiner.",
+        "description": "Fleurettes fermes, prêtes à cuisiner",
+        "image": "assets/images/products/almasa_frozen_cauliflower_400g.jpg",
+        "origin": "Égypte",
+        "season": "Décembre - Avril (Disponible toute l’année)",
+        "reeferTemp": "-18°C",
+        "sizes": "Fleurettes premium 20-40 mm",
+        "packaging": "Sachets 400 g, 1 kg, 2,5 kg / Cartons export 10 kg",
+        "specs": "Surgélation individuelle rapide (IQF), 100 % naturel sans additifs, conforme aux normes UE et US-FDA.",
+        "badge": "Fleurettes fermes, prêtes à cuisiner",
+        "images": [
+          "assets/images/products/almasa_frozen_cauliflower_400g.jpg"
         ]
       },
       {
@@ -4787,7 +6719,8 @@ var ALMASA_DATA = {
         "specs": "Équeutage conique manuel soigné, gousses miniatures sans fibres, vert éclatant.",
         "badge": "Ultra-Premium Zero Caliber (< 3cm)",
         "images": [
-          "assets/images/products/frozen_okra_zero.jpg"
+          "assets/images/products/frozen_okra_zero.jpg",
+          "assets/images/products/almasa_frozen_zero_okra_small_400g.jpg",
         ]
       },
       {
@@ -4809,6 +6742,7 @@ var ALMASA_DATA = {
         "badge": "Export Grade Extra (3 - 5cm)",
         "images": [
           "assets/images/products/frozen_okra_extra.jpg",
+          "assets/images/products/almasa_frozen_premium_okra_medium_400g.jpg",
           "assets/images/products/frozen_okra_zero.jpg",
           "assets/images/products/frozen_okra_excellence.jpg",
           "assets/images/products/frozen_okra_pack.jpg",
@@ -4833,7 +6767,8 @@ var ALMASA_DATA = {
         "specs": "Gousses tendres équeutées, calibre 5-7 cm homogène, sans fibres dures.",
         "badge": "Tender Medium Caliber (5 - 7cm)",
         "images": [
-          "assets/images/products/frozen_okra_excellence.jpg"
+          "assets/images/products/frozen_okra_excellence.jpg",
+          "assets/images/products/almasa_frozen_extra_okra_xl_400g.jpg",
         ]
       },
       {
@@ -4854,7 +6789,8 @@ var ALMASA_DATA = {
         "specs": "Feuilles souples sans nervures dures, empilées avec soin pour faciliter le roulage.",
         "badge": "Tender Banati Variety / Stacked & Folded",
         "images": [
-          "assets/images/products/frozen_grape_leaves.jpg"
+          "assets/images/products/frozen_grape_leaves.jpg",
+          "assets/images/products/almasa_frozen_grape_leaves_400g.jpg",
         ]
       },
       {
@@ -4875,7 +6811,8 @@ var ALMASA_DATA = {
         "specs": "Têtes serrées bien formées, tiges courtes (< 1.5 cm), sans jaunissement.",
         "badge": "Compact Vivid Green Florets",
         "images": [
-          "assets/images/products/frozen_broccoli.jpg"
+          "assets/images/products/frozen_broccoli.jpg",
+          "assets/images/products/almasa_frozen_broccoli_400g.jpg",
         ]
       },
       {
@@ -4896,7 +6833,8 @@ var ALMASA_DATA = {
         "specs": "100% naturel sans arôme artificiel, chair onctueuse sans peau brûlée.",
         "badge": "100% Natural Flame-Roasted Smoky Flavor",
         "images": [
-          "assets/images/products/frozen_roasted_eggplant.jpg"
+          "assets/images/products/frozen_roasted_eggplant.jpg",
+          "assets/images/products/almasa_frozen_grilled_eggplant_400g.jpg",
         ]
       },
       {
@@ -4917,7 +6855,8 @@ var ALMASA_DATA = {
         "specs": "Grains dorés bien rebondis, surgélation fluide individuelle, haute teneur en sucre.",
         "badge": "Super Sweet / Plump Golden Kernels",
         "images": [
-          "assets/images/products/frozen_sweet_corn.jpg"
+          "assets/images/products/frozen_sweet_corn.jpg",
+          "assets/images/products/almasa_frozen_sweet_corn_400g.jpg",
         ]
       },
       {
@@ -4937,8 +6876,7 @@ var ALMASA_DATA = {
         "packaging": "10kg, 25kg Red Poly-Mesh Bags / 1 MT Jumbo Bags on Pallets",
         "specs": "Bulbes très fermes, multiples pelures sèches bien serrées, collet bien fermé sans germination.",
         "badge": "Deep Ruby Skin / Superior Storage Life",
-        "images": [
-          "assets/images/products/fresh_red_onion.jpg"
+        "images": ["assets/images/products/fresh_red_onion.jpg", "assets/images/products/almasa_red_onions_25kg.jpg"
         ]
       },
       {
@@ -4958,11 +6896,452 @@ var ALMASA_DATA = {
         "packaging": "10kg, 25kg Yellow/White Mesh Bags / 1 MT Jumbo Bags on Pallets",
         "specs": "Peau dorée bien sèche, chair blanche et croquante, haute teneur en extrait sec.",
         "badge": "Bright Golden / White Skin / High Dry Matter",
-        "images": [
-          "assets/images/products/fresh_white_onion.jpg"
+        "images": ["assets/images/products/fresh_white_onion.jpg", "assets/images/products/almasa_golden_onions_25kg.jpg"
         ]
       }
-    ],
+    ,
+    {
+      "id": "black-pepper-100g",
+      "name": "Poivre Noir 100 g",
+      "category": "spices",
+      "categoryName": "Épices & Herbes",
+      "image": "assets/images/products/almasa_black_pepper_100g.jpg",
+      "badge": "Qualité premium, 100 % naturel",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Poivre noir naturel sans additifs ni conservateurs, saveur et arôme intenses.",
+      "images": [
+        "assets/images/products/almasa_black_pepper_100g.jpg"
+      ]
+    },
+    {
+      "id": "cumin-seeds-100g",
+      "name": "Graines de Cumin 100 g",
+      "category": "spices",
+      "categoryName": "Épices & Herbes",
+      "image": "assets/images/products/almasa_cumin_seeds_100g.jpg",
+      "badge": "Qualité premium, 100 % naturel",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Graines de cumin entières, nettoyées et triées, sans additifs, arôme puissant.",
+      "images": [
+        "assets/images/products/almasa_cumin_seeds_100g.jpg"
+      ]
+    },
+    {
+      "id": "black-seed-100g",
+      "name": "Nigelle (Cumin noir) 100 g",
+      "category": "spices",
+      "categoryName": "Épices & Herbes",
+      "image": "assets/images/products/almasa_black_seed_100g.jpg",
+      "badge": "Qualité premium, 100 % naturel",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Graines de nigelle nettoyées et triées, sans additifs, riches en huiles naturelles.",
+      "images": [
+        "assets/images/products/almasa_black_seed_100g.jpg"
+      ]
+    },
+    {
+      "id": "carob-100g",
+      "name": "Caroube 100 g",
+      "category": "grains",
+      "categoryName": "Graines & Céréales",
+      "image": "assets/images/products/almasa_carob_100g.jpg",
+      "badge": "Qualité premium, 100 % naturel",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Caroube naturelle sans sucre ajouté ni conservateurs, riche en fibres.",
+      "images": [
+        "assets/images/products/almasa_carob_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-pistachios-100g",
+      "name": "Pistaches Salées 100 g",
+      "category": "nuts",
+      "categoryName": "Fruits à coque",
+      "image": "assets/images/products/almasa_salted_pistachios_100g.jpg",
+      "badge": "Légèrement salées, grillées",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Pistaches grillées légèrement salées, sans conservateurs, riches en zinc et magnésium.",
+      "images": [
+        "assets/images/products/almasa_salted_pistachios_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-almonds-100g",
+      "name": "Amandes Salées 100 g",
+      "category": "nuts",
+      "categoryName": "Fruits à coque",
+      "image": "assets/images/products/almasa_salted_almonds_100g.jpg",
+      "badge": "Légèrement salées, grillées",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Amandes grillées légèrement salées, sans conservateurs, riches en zinc et magnésium.",
+      "images": [
+        "assets/images/products/almasa_salted_almonds_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-walnuts-100g",
+      "name": "Noix Salées 100 g",
+      "category": "nuts",
+      "categoryName": "Fruits à coque",
+      "image": "assets/images/products/almasa_salted_walnuts_100g.jpg",
+      "badge": "Légèrement salées, grillées",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Noix grillées légèrement salées, sans conservateurs, riches en zinc et magnésium.",
+      "images": [
+        "assets/images/products/almasa_salted_walnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-hazelnuts-100g",
+      "name": "Noisettes Salées 100 g",
+      "category": "nuts",
+      "categoryName": "Fruits à coque",
+      "image": "assets/images/products/almasa_salted_hazelnuts_100g.jpg",
+      "badge": "Légèrement salées, grillées",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 100g prêt à la vente",
+      "packaging": "Sachets 100g / Cartons export",
+      "temp": "À conserver au sec",
+      "specs": "Noisettes grillées légèrement salées, sans conservateurs, riches en zinc et magnésium.",
+      "images": [
+        "assets/images/products/almasa_salted_hazelnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-straight-2-5kg",
+      "name": "Frites Surgelées Droites - Précuites 2,5 kg",
+      "category": "frozen-potato",
+      "categoryName": "Pommes de terre surgelées",
+      "image": "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg",
+      "badge": "Coupe droite, surgelées fraîches",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 2,5 kg prêt à la vente",
+      "packaging": "Sachets 2,5 kg / Cartons export",
+      "temp": "À conserver à -18 °C ou moins",
+      "specs": "Frites droites précuites et surgelées, sans conservateurs, prêtes à frire ou à cuire au four.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-crinkle-2-5kg",
+      "name": "Frites Surgelées Ondulées - Précuites 2,5 kg",
+      "category": "frozen-potato",
+      "categoryName": "Pommes de terre surgelées",
+      "image": "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg",
+      "badge": "Coupe ondulée, surgelées fraîches",
+      "season": "Disponible toute l’année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 2,5 kg prêt à la vente",
+      "packaging": "Sachets 2,5 kg / Cartons export",
+      "temp": "À conserver à -18 °C ou moins",
+      "specs": "Frites ondulées précuites et surgelées, sans conservateurs, prêtes à frire ou à cuire au four.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "oranges-5kg",
+      "name": "Oranges Égyptiennes Premium 5 kg",
+      "category": "citrus",
+      "categoryName": "Agrumes",
+      "image": "assets/images/products/almasa_oranges_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Novembre - Mars",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 4 et 8 °C",
+      "specs": "Oranges égyptiennes fraîches en carton de 5 kg, sans additifs ni conservateurs, riches en vitamine C.",
+      "images": [
+        "assets/images/products/almasa_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "sukkari-oranges-5kg",
+      "name": "Oranges Sukkari 5 kg",
+      "category": "citrus",
+      "categoryName": "Agrumes",
+      "image": "assets/images/products/almasa_sukkari_oranges_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Novembre - Mars",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 4 et 8 °C",
+      "specs": "Oranges Sukkari égyptiennes fraîches, très sucrées, en carton de 5 kg, sans additifs.",
+      "images": [
+        "assets/images/products/almasa_sukkari_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "zebda-mangoes-5kg",
+      "name": "Mangues Zebda 5 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fruits frais",
+      "image": "assets/images/products/almasa_mangoes_yellow_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Juin - Octobre",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 8 et 12 °C",
+      "specs": "Mangues Zebda égyptiennes fraîches en carton de 5 kg, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_mangoes_yellow_5kg.jpg"
+      ]
+    },
+    {
+      "id": "keitt-mangoes-5kg",
+      "name": "Mangues Keitt 5 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fruits frais",
+      "image": "assets/images/products/almasa_mangoes_green_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Juin - Octobre",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 8 et 12 °C",
+      "specs": "Mangues Keitt égyptiennes fraîches en carton de 5 kg, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_mangoes_green_5kg.jpg"
+      ]
+    },
+    {
+      "id": "naoumi-mangoes-5kg",
+      "name": "Mangues Naoumi 5 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fruits frais",
+      "image": "assets/images/products/almasa_mangoes_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Juin - Octobre",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 8 et 12 °C",
+      "specs": "Mangues Naoumi égyptiennes fraîches en carton de 5 kg, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_mangoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "baladi-mandarins-5kg",
+      "name": "Mandarines Baladi égyptiennes 5 kg",
+      "category": "citrus",
+      "categoryName": "Agrumes",
+      "image": "assets/images/products/almasa_baladi_mandarins_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Novembre - Février",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver entre 8 et 12 °C",
+      "specs": "Mandarines Baladi égyptiennes fraîches en carton de 5 kg, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_baladi_mandarins_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-avocado-chunks-400g",
+      "name": "Avocat en morceaux surgelé 400 g",
+      "category": "frozen-fruits",
+      "categoryName": "Frozen Fruits",
+      "image": "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg",
+      "badge": "Qualité premium - Surgelé frais",
+      "season": "Toute l'année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 400 g",
+      "packaging": "Sachets 400 g",
+      "temp": "À conserver surgelé à -18 °C",
+      "specs": "Morceaux d'avocat surgelés IQF en sachet de 400 g, 100 % naturel, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-taro-cubes-400g",
+      "name": "Dés de taro surgelés 400 g",
+      "category": "frozen-veg",
+      "categoryName": "Légumes Surgelés",
+      "image": "assets/images/products/almasa_frozen_taro_cubes_400g.jpg",
+      "badge": "Qualité premium - Surgelé frais",
+      "season": "Toute l'année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 400 g",
+      "packaging": "Sachets 400 g",
+      "temp": "À conserver surgelé à -18 °C",
+      "specs": "Dés de taro surgelés IQF en sachet de 400 g, 100 % naturel, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_frozen_taro_cubes_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-falafel-rounds-400g",
+      "name": "Falafels surgelés 400 g",
+      "category": "frozen-veg",
+      "categoryName": "Légumes Surgelés",
+      "image": "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg",
+      "badge": "Qualité premium - Surgelé frais",
+      "season": "Toute l'année",
+      "origin": "Égypte",
+      "sizes": "Sachet de 400 g",
+      "packaging": "Sachets 400 g",
+      "temp": "À conserver surgelé à -18 °C",
+      "specs": "Falafels surgelés à la recette traditionnelle en sachet de 400 g, riches en protéines, à frire ou cuire au four sans décongélation.",
+      "images": [
+        "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg"
+      ]
+    },
+    {
+      "id": "fresh-sweet-potatoes-5kg",
+      "name": "Patates douces fraîches 5 kg",
+      "category": "fresh-veg",
+      "categoryName": "Fresh Vegetables",
+      "image": "assets/images/products/almasa_sweet_potatoes_5kg.jpg",
+      "badge": "Qualité premium - Qualité export",
+      "season": "Septembre - Février",
+      "origin": "Égypte",
+      "sizes": "Carton de 5 kg",
+      "packaging": "Cartons export 5 kg",
+      "temp": "À conserver au sec et bien ventilé",
+      "specs": "Patates douces égyptiennes fraîches en carton de 5 kg, sélectionnées à la main, sans additifs ni conservateurs.",
+      "images": [
+        "assets/images/products/almasa_sweet_potatoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-prime-grapes-1kg",
+      "name": "Raisin Prime frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_prime_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Mai - Septembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Prime égyptien frais en sachet de 1 kg avec fenêtre transparente, sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_prime_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-crimson-grapes-1kg",
+      "name": "Raisin Crimson frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_crimson_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Mai - Septembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Crimson égyptien frais en sachet de 1 kg avec fenêtre transparente, sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_crimson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-flame-grapes-1kg",
+      "name": "Raisin Flame frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_flame_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Mai - Septembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Flame égyptien frais en sachet de 1 kg avec fenêtre transparente, sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_flame_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-thompson-grapes-1kg",
+      "name": "Raisin Thompson frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_thompson_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Mai - Septembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Thompson égyptien frais en sachet de 1 kg avec fenêtre transparente, sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_thompson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-superior-grapes-1kg",
+      "name": "Raisin Superior frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_superior_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Mai - Septembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Superior égyptien frais en sachet de 1 kg avec fenêtre transparente, sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_superior_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-autumn-royal-grapes-1kg",
+      "name": "Raisin Autumn Royal frais 1 kg",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg",
+      "badge": "Qualité export premium",
+      "season": "Août - Novembre",
+      "origin": "Égypte",
+      "sizes": "Sachet de 1 kg",
+      "packaging": "Sachets export 1 kg",
+      "temp": "À conserver au frais entre 2 et 4 °C",
+      "specs": "Raisin Autumn Royal égyptien frais en sachet de 1 kg avec fenêtre transparente, baies noires sans pépins, croquant et sucré, cueilli à la main.",
+      "images": [
+        "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg"
+      ]
+    }],
     "farms": [
       {
         "name": "Domaine Bani Salama — Wadi El-Natrun",
@@ -5238,6 +7617,11 @@ var ALMASA_DATA = {
       "filterFrozenFruits": "Замороженные фрукты",
       "filterFrozenVeg": "Замороженные овощи",
       "filterGrains": "Зерновые и бобовые",
+      "filterCitrus": "Цитрусовые",
+      "filterFrozenPotato": "Замороженный картофель",
+      "filterNuts": "Орехи",
+      "filterSpices": "Специи и травы",
+      "filterDates": "Финики",
       "farmsSubtitle": "Круговое орошение и устойчивое земледелие",
       "farmsTitle": "Агроинвестиции (более 620 федданов)",
       "farmsDesc": "Сельскохозяйственные инвестиции на основе устойчивого производства и передовой инфраструктуры на образцовых фермах с новейшими системами кругового орошения.",
@@ -5379,8 +7763,8 @@ var ALMASA_DATA = {
         "id": "valencia-orange",
         "name": "Свежие египетские апельсины Валенсия",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Цитрусовые",
         "image": "assets/images/products/fresh_valencia_orange.jpg",
         "badge": "Most Demanded Globally",
         "season": "January - May",
@@ -5412,8 +7796,7 @@ var ALMASA_DATA = {
         "temp": "+0°C до +2°C (Влажность 90-95%)",
         "specs": "Ярко-рубиновый цвет, высокий сахар (Brix 8.5%+), свежие зеленые чашелистики, охлаждение прекулером сразу после сбора.",
         "description": "Fast Air & Sea Freight",
-        "images": [
-          "assets/images/products/fresh_strawberries.jpg"
+        "images": ["assets/images/products/fresh_strawberries.jpg", "assets/images/products/almasa_strawberries_500g.jpg"
         ]
       },
       {
@@ -5431,8 +7814,7 @@ var ALMASA_DATA = {
         "temp": "+5°C до +7°C",
         "specs": "Сорт Wonderful: насыщенно-красные сочные зерна, тонкая кожура, высокий уровень антиоксидантов.",
         "description": "Premium Ruby Red",
-        "images": [
-          "assets/images/products/fresh_pomegranates.jpg",
+        "images": ["assets/images/products/fresh_pomegranates.jpg", "assets/images/products/almasa_pomegranates_5kg.jpg",
           "assets/images/products/frozen_pomegranate.jpg"
         ]
       },
@@ -5460,8 +7842,8 @@ var ALMASA_DATA = {
         "id": "fresh-navel-orange",
         "name": "Свежие египетские апельсины Навель",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Цитрусовые",
         "image": "assets/images/products/fresh_navel_orange.jpg",
         "badge": "Naturally Sweet & Seedless",
         "season": "November - March",
@@ -5471,8 +7853,7 @@ var ALMASA_DATA = {
         "temp": "+3°C до +6°C",
         "specs": "Сладкий бессемянный сорт Навель, плотная оранжевая кожура, сочность 42%+, идеален для свежего потребления.",
         "description": "Naturally Sweet & Seedless",
-        "images": [
-          "assets/images/products/fresh_navel_orange.jpg",
+        "images": ["assets/images/products/fresh_navel_orange.jpg", "assets/images/products/almasa_navel_oranges_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
           "assets/images/products/fresh_murcott_tangerine.jpg"
@@ -5482,8 +7863,8 @@ var ALMASA_DATA = {
         "id": "fresh-summer-orange",
         "name": "Свежие египетские летние апельсины",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Fresh Fruits",
+        "category": "citrus",
+        "categoryName": "Цитрусовые",
         "image": "assets/images/products/fresh_summer_orange.jpg",
         "badge": "High Juice Summer Crop",
         "season": "February - May",
@@ -5504,8 +7885,8 @@ var ALMASA_DATA = {
         "id": "fresh-murcott-tangerine",
         "name": "Свежие мандарины / танжерины Меркот",
         "tradeType": "export",
-        "category": "fresh-fruits",
-        "categoryName": "Свежие фрукты",
+        "category": "citrus",
+        "categoryName": "Цитрусовые",
         "image": "assets/images/products/fresh_murcott_tangerine.jpg",
         "badge": "Honey Sweet Murcott",
         "season": "January - April",
@@ -5515,8 +7896,7 @@ var ALMASA_DATA = {
         "temp": "+4°C до +6°C",
         "specs": "Сорт Меркот с легко очищаемой ярко-оранжевой кожурой, высоким уровнем Brix (12%+) и насыщенным десертным вкусом.",
         "description": "Honey Sweet Murcott",
-        "images": [
-          "assets/images/products/fresh_murcott_tangerine.jpg",
+        "images": ["assets/images/products/fresh_murcott_tangerine.jpg", "assets/images/products/almasa_murcott_gift_5kg.jpg", "assets/images/products/almasa_murcott_mandarins_5kg.jpg",
           "assets/images/products/fresh_valencia_orange.jpg",
           "assets/images/products/fresh_navel_orange.jpg",
           "assets/images/products/fresh_summer_orange.jpg",
@@ -5748,8 +8128,7 @@ var ALMASA_DATA = {
         "temp": "+6°C до +8°C",
         "specs": "Песчаная чистая кожура, сорт Спунта для кулинарии, Гермес для чипсов (высокое сухое вещество).",
         "description": "Brown Rot Free Certified",
-        "images": [
-          "assets/images/products/fresh_potatoes.jpg",
+        "images": ["assets/images/products/fresh_potatoes.jpg", "assets/images/products/almasa_spunta_potatoes_25kg.jpg",
           "assets/images/potatoes.jpg"
         ]
       },
@@ -5806,8 +8185,7 @@ var ALMASA_DATA = {
         "temp": "+1°C до +2°C",
         "specs": "Плотный хрустящий кочан, чистый срез, вакуумное прекулинг-охлаждение сразу после срезки.",
         "description": "Vacuum-Cooled Crispy",
-        "images": [
-          "assets/images/products/fresh_iceberg_lettuce.jpg"
+        "images": ["assets/images/products/fresh_iceberg_lettuce.jpg", "assets/images/products/almasa_iceberg_lettuce_crate.jpg"
         ]
       },
       {
@@ -5863,8 +8241,7 @@ var ALMASA_DATA = {
         "temp": "+0°C до +2°C",
         "specs": "Идеально вымытая, калиброванная, цилиндрической формы, яркого оранжевого цвета без позеленения.",
         "description": "Hydro-Cooled Grade A",
-        "images": [
-          "assets/images/products/fresh_carrots.jpg"
+        "images": ["assets/images/products/fresh_carrots.jpg", "assets/images/products/almasa_carrots_10kg.jpg"
         ]
       },
       {
@@ -5960,6 +8337,25 @@ var ALMASA_DATA = {
         "description": "Aromatic Pulp & Slices",
         "images": [
           "assets/images/products/frozen_guava.jpg"
+        ]
+      },
+      {
+        "id": "frozen-prickly-pear",
+        "tradeType": "export",
+        "name": "Замороженная египетская опунция (инжир кактусовый)",
+        "category": "frozen-fruits",
+        "categoryName": "Замороженные фрукты",
+        "image": "assets/images/products/almasa_frozen_prickly_pear_400g.jpg",
+        "badge": "Очищенная, кубиками, готова к подаче",
+        "season": "Июль - Октябрь (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Очищенная, кубики 20 мм или целые плоды",
+        "packaging": "Пакеты 400 г, 1 кг, 2,5 кг / Коробки 10 кг",
+        "temp": "-18°C или ниже",
+        "specs": "Быстрая индивидуальная заморозка (IQF), 100% натуральный без добавок, соответствует стандартам ЕС и US-FDA.",
+        "description": "Очищенная, кубиками, готова к подаче",
+        "images": [
+          "assets/images/products/almasa_frozen_prickly_pear_400g.jpg"
         ]
       },
       {
@@ -6134,6 +8530,25 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-white-pumpkin-seeds-100g",
+        "tradeType": "export",
+        "name": "Белые тыквенные семечки жареные соленые 100 г",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg",
+        "badge": "Слегка соленые, обжаренные",
+        "season": "В наличии круглый год",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Пакет 100 г для розницы",
+        "packaging": "Пакеты 100 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Обжаренные и слегка подсоленные, богаты цинком и магнием, источник клетчатки.",
+        "description": "Слегка соленые, обжаренные",
+        "images": [
+          "assets/images/products/almasa_salted_white_pumpkin_seeds_100g.jpg"
+        ]
+      },
+      {
         "id": "super-melon-seeds",
         "name": "Египетские арбузные семечки Супер (Лоб Супер)",
         "tradeType": "export",
@@ -6150,6 +8565,25 @@ var ALMASA_DATA = {
         "description": "Super Jumbo Grade 1",
         "images": [
           "assets/images/products/super_melon_seeds.jpg"
+        ]
+      },
+      {
+        "id": "salted-black-watermelon-seeds-100g",
+        "tradeType": "export",
+        "name": "Черные семечки арбуза соленые 100 г",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg",
+        "badge": "Слегка соленые, обжаренные",
+        "season": "В наличии круглый год",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Пакет 100 г для розницы",
+        "packaging": "Пакеты 100 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Обжаренные и слегка подсоленные, богаты цинком и магнием, источник клетчатки.",
+        "description": "Слегка соленые, обжаренные",
+        "images": [
+          "assets/images/products/almasa_salted_black_watermelon_seeds_100g.jpg"
         ]
       },
       {
@@ -6187,7 +8621,8 @@ var ALMASA_DATA = {
         "specs": "Ослепительно белый цвет, быстрая развариваемость, тонкая кожица, влажность до 12%.",
         "description": "Sortex Cleaned 99.5% Purity",
         "images": [
-          "assets/images/products/white_navy_beans.jpg"
+          "assets/images/products/white_navy_beans.jpg",
+          "assets/images/products/almasa_white_beans_400g.jpg",
         ]
       },
       {
@@ -6206,7 +8641,8 @@ var ALMASA_DATA = {
         "specs": "Бежево-белые бобы с четким черным глазком, чистота 99%, без ГМО.",
         "description": "Premium Sortex Cleaned",
         "images": [
-          "assets/images/products/black_eyed_peas.jpg"
+          "assets/images/products/black_eyed_peas.jpg",
+          "assets/images/products/almasa_lobia_black_eyed_peas_400g.jpg",
         ]
       },
       {
@@ -6225,7 +8661,8 @@ var ALMASA_DATA = {
         "specs": "Светлые, цельные, превосходно развариваются для традиционных блюд хумуса и фула.",
         "description": "Premium Broad Grade 1",
         "images": [
-          "assets/images/products/fava_beans.jpg"
+          "assets/images/products/fava_beans.jpg",
+          "assets/images/products/almasa_fava_beans_400g.jpg",
         ]
       },
       {
@@ -6244,7 +8681,236 @@ var ALMASA_DATA = {
         "specs": "Ярко-оранжевый цвет, полировка маслом или водой, чистота 99.8%.",
         "description": "Sortex Cleaned 99.7% Purity",
         "images": [
-          "assets/images/products/red_lentils.jpg"
+          "assets/images/products/red_lentils.jpg",
+          "assets/images/products/almasa_egyptian_lentils_400g.jpg",
+        ]
+      },
+      {
+        "id": "yellow-lentils",
+        "tradeType": "export",
+        "name": "Египетская желтая чечевица",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_yellow_lentils_400g.jpg",
+        "badge": "Золотистая чечевица, готова к приготовлению",
+        "season": "В наличии круглый год",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Колотая желтая чечевица, сорт 1",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Желтая чечевица высокого качества, электронная сортировка, без добавок.",
+        "description": "Золотистая чечевица, готова к приготовлению",
+        "images": [
+          "assets/images/products/almasa_yellow_lentils_400g.jpg"
+        ]
+      },
+      {
+        "id": "raisins",
+        "tradeType": "export",
+        "name": "Египетский изюм",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_raisins_400g.jpg",
+        "badge": "Золотистый и черный изюм естественной сушки",
+        "season": "Июль - Октябрь (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Золотистый и черный изюм без косточек",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Изюм естественной сушки без добавленного сахара и консервантов, богат клетчаткой.",
+        "description": "Золотистый и черный изюм естественной сушки",
+        "images": [
+          "assets/images/products/almasa_raisins_400g.jpg"
+        ]
+      },
+      {
+        "id": "tamarind",
+        "tradeType": "export",
+        "name": "Египетский тамаринд 100 г",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_tamarind_100g.jpg",
+        "badge": "Натуральный тамаринд без добавок",
+        "season": "В наличии круглый год",
+        "origin": "Египет (Асуан)",
+        "sizes": "Пакет 100 г для розницы",
+        "packaging": "Пакеты 100 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Натуральный тамаринд без добавленного сахара и консервантов, богат клетчаткой и минералами.",
+        "description": "Натуральный тамаринд без добавок",
+        "images": [
+          "assets/images/products/almasa_tamarind_100g.jpg"
+        ]
+      },
+      {
+        "id": "popcorn-corn",
+        "tradeType": "export",
+        "name": "Кукуруза для попкорна",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_popcorn_corn_400g.jpg",
+        "badge": "100% натуральная кукуруза для попкорна",
+        "season": "В наличии круглый год",
+        "origin": "Египет",
+        "sizes": "Пакет 400 г для розницы",
+        "packaging": "Пакеты 400 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Целые зёрна кукурузы для попкорна, очищенные и откалиброванные, без добавленного сахара и консервантов, богаты клетчаткой.",
+        "description": "100% натуральная кукуруза для попкорна",
+        "images": [
+          "assets/images/products/almasa_popcorn_corn_400g.jpg"
+        ]
+      },
+      {
+        "id": "freekeh",
+        "tradeType": "export",
+        "name": "Фрике",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_freekeh_400g.jpg",
+        "badge": "100% натуральный фрике",
+        "season": "В наличии круглый год",
+        "origin": "Египет",
+        "sizes": "Пакет 400 г для розницы",
+        "packaging": "Пакеты 400 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Фрике из обжаренной зелёной пшеницы, очищенный и откалиброванный, без добавленного сахара и консервантов, богат клетчаткой и белком.",
+        "description": "100% натуральный фрике",
+        "images": [
+          "assets/images/products/almasa_freekeh_400g.jpg"
+        ]
+      },
+      {
+        "id": "fenugreek-seeds",
+        "tradeType": "export",
+        "name": "Семена пажитника (фенугрек)",
+        "category": "spices",
+        "categoryName": "Специи и травы",
+        "image": "assets/images/products/almasa_fenugreek_seeds_400g.jpg",
+        "badge": "Превосходное качество, 100% натуральный",
+        "season": "В наличии круглый год",
+        "origin": "Египет (Верхний Египет)",
+        "sizes": "Пакет 400 г для розницы",
+        "packaging": "Пакеты 400 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Целые семена пажитника, очищенные и откалиброванные, без добавленного сахара и консервантов, богаты клетчаткой и белком.",
+        "description": "Превосходное качество, 100% натуральный",
+        "images": [
+          "assets/images/products/almasa_fenugreek_seeds_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-apricots",
+        "tradeType": "export",
+        "name": "Египетские сушеные абрикосы",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_dried_apricots_400g.jpg",
+        "badge": "Естественная сушка, без добавленного сахара",
+        "season": "Июнь - Август (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Целые сушеные абрикосы без косточек",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Абрикосы естественной сушки без добавленного сахара и консервантов, богаты клетчаткой и витамином А.",
+        "description": "Естественная сушка, без добавленного сахара",
+        "images": [
+          "assets/images/products/almasa_dried_apricots_400g.jpg"
+        ]
+      },
+      {
+        "id": "dried-figs",
+        "tradeType": "export",
+        "name": "Египетский сушеный инжир",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_dried_figs_400g.jpg",
+        "badge": "Естественная сушка, богат клетчаткой",
+        "season": "Июль - Сентябрь (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Целый сушеный инжир",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Инжир естественной сушки без добавленного сахара и консервантов, богат клетчаткой и минералами.",
+        "description": "Естественная сушка, богат клетчаткой",
+        "images": [
+          "assets/images/products/almasa_dried_figs_400g.jpg"
+        ]
+      },
+      {
+        "id": "saidi-dates",
+        "tradeType": "export",
+        "name": "Египетские финики Саиди",
+        "category": "dates",
+        "categoryName": "Финики",
+        "image": "assets/images/products/almasa_saidi_dates_400g.jpg",
+        "badge": "Натуральная сладость, источник энергии",
+        "season": "Август - Ноябрь (в наличии круглый год)",
+        "origin": "Египет",
+        "sizes": "Целые финики Саиди",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Натуральные финики без добавленного сахара и консервантов, богаты клетчаткой и минералами.",
+        "description": "Натуральная сладость, источник энергии",
+        "images": [
+          "assets/images/products/almasa_saidi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "siwi-dates",
+        "tradeType": "export",
+        "name": "Египетские финики Сиви",
+        "category": "dates",
+        "categoryName": "Финики",
+        "image": "assets/images/products/almasa_siwi_dates_400g.jpg",
+        "badge": "Финики из оазиса Сива",
+        "season": "Сентябрь - Ноябрь (в наличии круглый год)",
+        "origin": "Египет (оазис Сива)",
+        "sizes": "Целые финики Сиви",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Натуральные финики без добавленного сахара и консервантов, богаты клетчаткой и минералами.",
+        "description": "Финики из оазиса Сива",
+        "images": [
+          "assets/images/products/almasa_siwi_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "medjool-dates",
+        "tradeType": "export",
+        "name": "Египетские финики Меджул",
+        "category": "dates",
+        "categoryName": "Финики",
+        "image": "assets/images/products/almasa_medjool_dates_400g.jpg",
+        "badge": "Крупные финики Меджул премиум",
+        "season": "Август - Ноябрь (в наличии круглый год)",
+        "origin": "Египет",
+        "sizes": "Целые финики Меджул, крупный калибр",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Финики Меджул премиум без добавленного сахара и консервантов, богаты клетчаткой и минералами.",
+        "description": "Крупные финики Меджул премиум",
+        "images": [
+          "assets/images/products/almasa_medjool_dates_400g.jpg"
+        ]
+      },
+      {
+        "id": "barhi-dates",
+        "tradeType": "export",
+        "name": "Египетские финики Бархи",
+        "category": "dates",
+        "categoryName": "Финики",
+        "image": "assets/images/products/almasa_barhi_dates_400g.jpg",
+        "badge": "Золотистые мягкие финики Бархи",
+        "season": "Июль - Сентябрь (в наличии круглый год)",
+        "origin": "Египет",
+        "sizes": "Целые финики Бархи",
+        "packaging": "Пакеты 400 г, 1 кг / Коробки 10 кг",
+        "temp": "Хранить в сухом месте",
+        "specs": "Натуральные финики Бархи без добавленного сахара и консервантов, богаты клетчаткой и минералами.",
+        "description": "Золотистые мягкие финики Бархи",
+        "images": [
+          "assets/images/products/almasa_barhi_dates_400g.jpg"
         ]
       },
       {
@@ -6267,11 +8933,31 @@ var ALMASA_DATA = {
         ]
       },
       {
+        "id": "salted-peanuts-100g",
+        "tradeType": "export",
+        "name": "Арахис жареный соленый 100 г",
+        "category": "grains",
+        "categoryName": "Зерновые и бобовые",
+        "image": "assets/images/products/almasa_salted_peanuts_100g.jpg",
+        "badge": "Слегка соленый, обжаренный",
+        "season": "В наличии круглый год",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Пакет 100 г для розницы",
+        "packaging": "Пакеты 100 г / Экспортные коробки",
+        "temp": "Хранить в сухом месте",
+        "specs": "Обжаренный и слегка подсоленный, богат цинком и магнием, источник клетчатки.",
+        "description": "Слегка соленый, обжаренный",
+        "images": [
+          "assets/images/products/almasa_salted_peanuts_100g.jpg",
+          "assets/images/products/almasa_salted_peanuts_in_shell_100g.jpg"
+        ]
+      },
+      {
         "id": "caraway-seeds",
         "name": "Египетские цельные семена тмина (Кмин)",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Зерновые и бобовые",
+        "category": "spices",
+        "categoryName": "Специи и травы",
         "image": "assets/images/products/caraway_seeds.jpg",
         "badge": "99% Machine Cleaned / High Essential Oil",
         "season": "May - November (Available Year-Round)",
@@ -6281,16 +8967,15 @@ var ALMASA_DATA = {
         "temp": "Сухое место",
         "specs": "Высокое содержание эфирных масел (3%+), насыщенный пряный аромат.",
         "description": "99% Machine Cleaned / High Essential Oil",
-        "images": [
-          "assets/images/products/caraway_seeds.jpg"
+        "images": ["assets/images/products/caraway_seeds.jpg", "assets/images/products/almasa_caraway_seeds_100g.jpg"
         ]
       },
       {
         "id": "anise-seeds",
         "name": "Египетский натуральный анис (Семена аниса)",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Зерновые и бобовые",
+        "category": "spices",
+        "categoryName": "Специи и травы",
         "image": "assets/images/products/anise_seeds.jpg",
         "badge": "Purity 99% / Extra Green Sortex Cleaned",
         "season": "June - December (Year-Round Stock)",
@@ -6300,16 +8985,15 @@ var ALMASA_DATA = {
         "temp": "Сухое хранение",
         "specs": "Зеленовато-серые семена с высоким уровнем анетола и сладким ароматом.",
         "description": "Purity 99% / Extra Green Sortex Cleaned",
-        "images": [
-          "assets/images/products/anise_seeds.jpg"
+        "images": ["assets/images/products/anise_seeds.jpg", "assets/images/products/almasa_anise_seeds_100g.jpg"
         ]
       },
       {
         "id": "sesame-seeds",
         "name": "Египетский белый и золотистый кунжут",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Зерновые и бобовые",
+        "category": "spices",
+        "categoryName": "Специи и травы",
         "image": "assets/images/products/sesame_seeds.jpg",
         "badge": "Laser Sorted 99.9% / High Oil Content (52%+)",
         "season": "October - April (Year-Round Availability)",
@@ -6319,16 +9003,15 @@ var ALMASA_DATA = {
         "temp": "Сухое прохладное место",
         "specs": "Высокая масличность (52%+), непревзойденный ореховый вкус, основа для тахини и халвы.",
         "description": "Laser Sorted 99.9% / High Oil Content (52%+)",
-        "images": [
-          "assets/images/products/sesame_seeds.jpg"
+        "images": ["assets/images/products/sesame_seeds.jpg", "assets/images/products/almasa_sesame_seeds_100g.jpg"
         ]
       },
       {
         "id": "hibiscus-flowers",
         "name": "Асуанский каркаде (Цельные цветы гибискуса)",
         "tradeType": "export",
-        "category": "grains",
-        "categoryName": "Зерновые и бобовые",
+        "category": "spices",
+        "categoryName": "Специи и травы",
         "image": "assets/images/products/hibiscus_flowers.jpg",
         "badge": "Deep Crimson Ruby / 100% Whole Calyces",
         "season": "November - June (Year-Round Availability)",
@@ -6338,8 +9021,7 @@ var ALMASA_DATA = {
         "temp": "Сухое место",
         "specs": "Глубокий рубиново-бордовый настой, освежающая фруктовая кислинка, 100% органический сбор.",
         "description": "Deep Crimson Ruby / 100% Whole Calyces",
-        "images": [
-          "assets/images/products/hibiscus_flowers.jpg"
+        "images": ["assets/images/products/hibiscus_flowers.jpg", "assets/images/products/almasa_aswani_hibiscus_400g.jpg"
         ]
       },
       {
@@ -6357,8 +9039,7 @@ var ALMASA_DATA = {
         "temp": "-18°C или ниже",
         "specs": "Тщательно очищенные донышки без ворсинок, натуральный цвет без потемнения, нежная текстура.",
         "description": "Premium Calibrated Ivory Bottoms",
-        "images": [
-          "assets/images/products/frozen_artichoke_bottoms.jpg"
+        "images": ["assets/images/products/frozen_artichoke_bottoms.jpg", "assets/images/products/almasa_frozen_artichoke_hearts_400g.jpg"
         ]
       },
       {
@@ -6377,7 +9058,8 @@ var ALMASA_DATA = {
         "specs": "Идеально бланшированные компоненты одинаковой калибровки, яркие естественные цвета.",
         "description": "Vibrant Color Balance & IQF Frozen",
         "images": [
-          "assets/images/products/frozen_mixed_vegetables.jpg"
+          "assets/images/products/frozen_mixed_vegetables.jpg",
+          "assets/images/products/almasa_frozen_mixed_vegetables_400g.jpg",
         ]
       },
       {
@@ -6397,6 +9079,7 @@ var ALMASA_DATA = {
         "description": "Extra Tender & Sweet Garden Peas",
         "images": [
           "assets/images/products/frozen_green_peas.jpg",
+          "assets/images/products/almasa_frozen_green_peas_400g.jpg",
           "assets/images/products/frozen_peas_carrots.jpg",
           "assets/images/products/frozen_peas_pack.jpg",
           "assets/images/products/fresh_green_peas.jpg",
@@ -6438,7 +9121,8 @@ var ALMASA_DATA = {
         "specs": "Нежные зеленые стручки без пергаментного слоя, бланшированные перед заморозкой.",
         "description": "Stringless Extra Fine & Cut Beans",
         "images": [
-          "assets/images/products/frozen_green_beans.jpg"
+          "assets/images/products/frozen_green_beans.jpg",
+          "assets/images/products/almasa_frozen_green_beans_400g.jpg",
         ]
       },
       {
@@ -6457,7 +9141,46 @@ var ALMASA_DATA = {
         "specs": "Свежие промытые листья джута (молохии), насыщенный зеленый цвет, традиционная консистенция.",
         "description": "Traditional Texture & Deep Emerald Color",
         "images": [
-          "assets/images/products/frozen_molokhia.jpg"
+          "assets/images/products/frozen_molokhia.jpg",
+          "assets/images/products/almasa_frozen_molokhia_400g.jpg",
+        ]
+      },
+      {
+        "id": "frozen-spinach",
+        "tradeType": "export",
+        "name": "Замороженный измельченный египетский шпинат (IQF)",
+        "category": "frozen-veg",
+        "categoryName": "Замороженные овощи",
+        "image": "assets/images/products/almasa_frozen_spinach_400g.jpg",
+        "badge": "Мелко нарезанный, готов к приготовлению",
+        "season": "Ноябрь - Март (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Мелко нарезанный, сорт 1",
+        "packaging": "Пакеты 400 г, 1 кг, 2,5 кг / Коробки 10 кг",
+        "temp": "-18°C или ниже",
+        "specs": "Быстрая индивидуальная заморозка (IQF), 100% натуральный без добавок, соответствует стандартам ЕС и US-FDA.",
+        "description": "Мелко нарезанный, готов к приготовлению",
+        "images": [
+          "assets/images/products/almasa_frozen_spinach_400g.jpg"
+        ]
+      },
+      {
+        "id": "frozen-cauliflower",
+        "tradeType": "export",
+        "name": "Замороженная цветная капуста (соцветия IQF)",
+        "category": "frozen-veg",
+        "categoryName": "Замороженные овощи",
+        "image": "assets/images/products/almasa_frozen_cauliflower_400g.jpg",
+        "badge": "Плотные кремовые соцветия",
+        "season": "Декабрь - Апрель (в наличии круглый год)",
+        "origin": "Египет (фермы «Аль-Маса»)",
+        "sizes": "Соцветия премиум 20-40 мм",
+        "packaging": "Пакеты 400 г, 1 кг, 2,5 кг / Коробки 10 кг",
+        "temp": "-18°C или ниже",
+        "specs": "Быстрая индивидуальная заморозка (IQF), 100% натуральный без добавок, соответствует стандартам ЕС и US-FDA.",
+        "description": "Плотные кремовые соцветия",
+        "images": [
+          "assets/images/products/almasa_frozen_cauliflower_400g.jpg"
         ]
       },
       {
@@ -6476,7 +9199,8 @@ var ALMASA_DATA = {
         "specs": "Самый мелкий и нежный калибр бамии, молодые конусовидные стручки без жесткости.",
         "description": "Ultra-Premium Zero Caliber (< 3cm)",
         "images": [
-          "assets/images/products/frozen_okra_zero.jpg"
+          "assets/images/products/frozen_okra_zero.jpg",
+          "assets/images/products/almasa_frozen_zero_okra_small_400g.jpg",
         ]
       },
       {
@@ -6496,6 +9220,7 @@ var ALMASA_DATA = {
         "description": "Export Grade Extra (3 - 5cm)",
         "images": [
           "assets/images/products/frozen_okra_extra.jpg",
+          "assets/images/products/almasa_frozen_premium_okra_medium_400g.jpg",
           "assets/images/products/frozen_okra_zero.jpg",
           "assets/images/products/frozen_okra_excellence.jpg",
           "assets/images/products/frozen_okra_pack.jpg",
@@ -6518,7 +9243,8 @@ var ALMASA_DATA = {
         "specs": "Мягкие цельные стручки бамии, калиброванные для сытных традиционных рагу.",
         "description": "Tender Medium Caliber (5 - 7cm)",
         "images": [
-          "assets/images/products/frozen_okra_excellence.jpg"
+          "assets/images/products/frozen_okra_excellence.jpg",
+          "assets/images/products/almasa_frozen_extra_okra_xl_400g.jpg",
         ]
       },
       {
@@ -6537,7 +9263,8 @@ var ALMASA_DATA = {
         "specs": "Сорт Банати: тончайшие нежные весенние листья идеального размера для долмы.",
         "description": "Tender Banati Variety / Stacked & Folded",
         "images": [
-          "assets/images/products/frozen_grape_leaves.jpg"
+          "assets/images/products/frozen_grape_leaves.jpg",
+          "assets/images/products/almasa_frozen_grape_leaves_400g.jpg",
         ]
       },
       {
@@ -6556,7 +9283,8 @@ var ALMASA_DATA = {
         "specs": "Плотные изумрудные соцветия с минимальной ножкой, бланшированные IQF.",
         "description": "Compact Vivid Green Florets",
         "images": [
-          "assets/images/products/frozen_broccoli.jpg"
+          "assets/images/products/frozen_broccoli.jpg",
+          "assets/images/products/almasa_frozen_broccoli_400g.jpg",
         ]
       },
       {
@@ -6575,7 +9303,8 @@ var ALMASA_DATA = {
         "specs": "Настоящее запекание на открытом огне, восхитительный аромат дыма, основа для Баба Гануш.",
         "description": "100% Natural Flame-Roasted Smoky Flavor",
         "images": [
-          "assets/images/products/frozen_roasted_eggplant.jpg"
+          "assets/images/products/frozen_roasted_eggplant.jpg",
+          "assets/images/products/almasa_frozen_grilled_eggplant_400g.jpg",
         ]
       },
       {
@@ -6594,7 +9323,8 @@ var ALMASA_DATA = {
         "specs": "Сочные хрустящие зерна золотистого цвета с высоким естественным сахаром.",
         "description": "Super Sweet / Plump Golden Kernels",
         "images": [
-          "assets/images/products/frozen_sweet_corn.jpg"
+          "assets/images/products/frozen_sweet_corn.jpg",
+          "assets/images/products/almasa_frozen_sweet_corn_400g.jpg",
         ]
       },
       {
@@ -6612,8 +9342,7 @@ var ALMASA_DATA = {
         "temp": "+0°C до +2°C (Влажность 65-70%)",
         "specs": "Плотная темно-фиолетовая чешуя, остро-сладкий вкус, сухая шейка, отличная транспортировка.",
         "description": "Deep Ruby Skin / Superior Storage Life",
-        "images": [
-          "assets/images/products/fresh_red_onion.jpg"
+        "images": ["assets/images/products/fresh_red_onion.jpg", "assets/images/products/almasa_red_onions_25kg.jpg"
         ]
       },
       {
@@ -6631,11 +9360,452 @@ var ALMASA_DATA = {
         "temp": "+0°C до +2°C",
         "specs": "Крепкая шелуха золотистого или чисто-белого цвета, сочная хрустящая мякоть, сухая шейка.",
         "description": "Bright Golden / White Skin / High Dry Matter",
-        "images": [
-          "assets/images/products/fresh_white_onion.jpg"
+        "images": ["assets/images/products/fresh_white_onion.jpg", "assets/images/products/almasa_golden_onions_25kg.jpg"
         ]
       }
-    ],
+    ,
+    {
+      "id": "black-pepper-100g",
+      "name": "Чёрный перец 100 г",
+      "category": "spices",
+      "categoryName": "Специи и травы",
+      "image": "assets/images/products/almasa_black_pepper_100g.jpg",
+      "badge": "Превосходное качество, 100% натуральный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Натуральный чёрный перец без добавок и консервантов, насыщенный вкус и аромат.",
+      "images": [
+        "assets/images/products/almasa_black_pepper_100g.jpg"
+      ]
+    },
+    {
+      "id": "cumin-seeds-100g",
+      "name": "Семена зиры (кумина) 100 г",
+      "category": "spices",
+      "categoryName": "Специи и травы",
+      "image": "assets/images/products/almasa_cumin_seeds_100g.jpg",
+      "badge": "Превосходное качество, 100% натуральный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Целые семена зиры, очищенные и откалиброванные, без добавок, сильный аромат.",
+      "images": [
+        "assets/images/products/almasa_cumin_seeds_100g.jpg"
+      ]
+    },
+    {
+      "id": "black-seed-100g",
+      "name": "Чёрный тмин (калинджи) 100 г",
+      "category": "spices",
+      "categoryName": "Специи и травы",
+      "image": "assets/images/products/almasa_black_seed_100g.jpg",
+      "badge": "Превосходное качество, 100% натуральный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Очищенные семена чёрного тмина без добавок, богаты натуральными маслами.",
+      "images": [
+        "assets/images/products/almasa_black_seed_100g.jpg"
+      ]
+    },
+    {
+      "id": "carob-100g",
+      "name": "Рожковое дерево (кэроб) 100 г",
+      "category": "grains",
+      "categoryName": "Зерновые и бобовые",
+      "image": "assets/images/products/almasa_carob_100g.jpg",
+      "badge": "Превосходное качество, 100% натуральный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Натуральный кэроб без добавленного сахара и консервантов, богат клетчаткой.",
+      "images": [
+        "assets/images/products/almasa_carob_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-pistachios-100g",
+      "name": "Солёные фисташки 100 г",
+      "category": "nuts",
+      "categoryName": "Орехи",
+      "image": "assets/images/products/almasa_salted_pistachios_100g.jpg",
+      "badge": "Слегка солёные, обжаренные",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Обжаренные фисташки, слегка солёные, без консервантов, богаты цинком и магнием.",
+      "images": [
+        "assets/images/products/almasa_salted_pistachios_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-almonds-100g",
+      "name": "Солёный миндаль 100 г",
+      "category": "nuts",
+      "categoryName": "Орехи",
+      "image": "assets/images/products/almasa_salted_almonds_100g.jpg",
+      "badge": "Слегка солёный, обжаренный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Обжаренный миндаль, слегка солёный, без консервантов, богат цинком и магнием.",
+      "images": [
+        "assets/images/products/almasa_salted_almonds_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-walnuts-100g",
+      "name": "Солёные грецкие орехи 100 г",
+      "category": "nuts",
+      "categoryName": "Орехи",
+      "image": "assets/images/products/almasa_salted_walnuts_100g.jpg",
+      "badge": "Слегка солёные, обжаренные",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Обжаренные грецкие орехи, слегка солёные, без консервантов, богаты цинком и магнием.",
+      "images": [
+        "assets/images/products/almasa_salted_walnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "salted-hazelnuts-100g",
+      "name": "Солёный фундук 100 г",
+      "category": "nuts",
+      "categoryName": "Орехи",
+      "image": "assets/images/products/almasa_salted_hazelnuts_100g.jpg",
+      "badge": "Слегка солёный, обжаренный",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 100g для розницы",
+      "packaging": "Пакеты 100g / Экспортные коробки",
+      "temp": "Хранить в сухом месте",
+      "specs": "Обжаренный фундук, слегка солёный, без консервантов, богат цинком и магнием.",
+      "images": [
+        "assets/images/products/almasa_salted_hazelnuts_100g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-straight-2-5kg",
+      "name": "Картофельные палочки прямого реза, полужареные, 2,5 кг",
+      "category": "frozen-potato",
+      "categoryName": "Замороженный картофель",
+      "image": "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg",
+      "badge": "Прямой рез, свежая заморозка",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 2,5 кг для розницы",
+      "packaging": "Пакеты 2,5 кг / Экспортные коробки",
+      "temp": "Хранить при -18°C и ниже",
+      "specs": "Картофельные палочки прямого реза, полужареные, без консервантов, готовы к жарке или запеканию.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_straight_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-potato-fingers-crinkle-2-5kg",
+      "name": "Картофельные палочки рифлёные, полужареные, 2,5 кг",
+      "category": "frozen-potato",
+      "categoryName": "Замороженный картофель",
+      "image": "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg",
+      "badge": "Рифлёный рез, свежая заморозка",
+      "season": "В наличии круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 2,5 кг для розницы",
+      "packaging": "Пакеты 2,5 кг / Экспортные коробки",
+      "temp": "Хранить при -18°C и ниже",
+      "specs": "Рифлёные картофельные палочки, полужареные, без консервантов, готовы к жарке или запеканию.",
+      "images": [
+        "assets/images/products/almasa_potato_fingers_crinkle_2_5kg.jpg"
+      ]
+    },
+    {
+      "id": "oranges-5kg",
+      "name": "Египетские апельсины премиум 5 кг",
+      "category": "citrus",
+      "categoryName": "Цитрусовые",
+      "image": "assets/images/products/almasa_oranges_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Ноябрь - Март",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 4-8°C",
+      "specs": "Свежие египетские апельсины в коробке 5 кг, без добавок и консервантов, богаты витамином C.",
+      "images": [
+        "assets/images/products/almasa_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "sukkari-oranges-5kg",
+      "name": "Апельсины Суккари 5 кг",
+      "category": "citrus",
+      "categoryName": "Цитрусовые",
+      "image": "assets/images/products/almasa_sukkari_oranges_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Ноябрь - Март",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 4-8°C",
+      "specs": "Свежие египетские апельсины Суккари, очень сладкие, в коробке 5 кг, без добавок.",
+      "images": [
+        "assets/images/products/almasa_sukkari_oranges_5kg.jpg"
+      ]
+    },
+    {
+      "id": "zebda-mangoes-5kg",
+      "name": "Манго Зебда 5 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Свежие фрукты",
+      "image": "assets/images/products/almasa_mangoes_yellow_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Июнь - Октябрь",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 8-12°C",
+      "specs": "Свежие египетские манго Зебда в коробке 5 кг, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_mangoes_yellow_5kg.jpg"
+      ]
+    },
+    {
+      "id": "keitt-mangoes-5kg",
+      "name": "Манго Кейтт 5 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Свежие фрукты",
+      "image": "assets/images/products/almasa_mangoes_green_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Июнь - Октябрь",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 8-12°C",
+      "specs": "Свежие египетские манго Кейтт в коробке 5 кг, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_mangoes_green_5kg.jpg"
+      ]
+    },
+    {
+      "id": "naoumi-mangoes-5kg",
+      "name": "Манго Науми 5 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Свежие фрукты",
+      "image": "assets/images/products/almasa_mangoes_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Июнь - Октябрь",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 8-12°C",
+      "specs": "Свежие египетские манго Науми в коробке 5 кг, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_mangoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "baladi-mandarins-5kg",
+      "name": "Египетские мандарины Балади 5 кг",
+      "category": "citrus",
+      "categoryName": "Цитрусовые",
+      "image": "assets/images/products/almasa_baladi_mandarins_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Ноябрь - Февраль",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить при 8-12°C",
+      "specs": "Свежие египетские мандарины Балади в коробке 5 кг, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_baladi_mandarins_5kg.jpg"
+      ]
+    },
+    {
+      "id": "frozen-avocado-chunks-400g",
+      "name": "Замороженные кусочки авокадо 400 г",
+      "category": "frozen-fruits",
+      "categoryName": "Frozen Fruits",
+      "image": "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg",
+      "badge": "Превосходное качество - шоковая заморозка",
+      "season": "Круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 400 г",
+      "packaging": "Пакеты 400 г",
+      "temp": "Хранить при -18°C",
+      "specs": "Кусочки авокадо шоковой заморозки (IQF) в пакете 400 г, 100% натуральные, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_frozen_avocado_chunks_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-taro-cubes-400g",
+      "name": "Замороженные кубики таро 400 г",
+      "category": "frozen-veg",
+      "categoryName": "Замороженные овощи",
+      "image": "assets/images/products/almasa_frozen_taro_cubes_400g.jpg",
+      "badge": "Превосходное качество - шоковая заморозка",
+      "season": "Круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 400 г",
+      "packaging": "Пакеты 400 г",
+      "temp": "Хранить при -18°C",
+      "specs": "Кубики таро шоковой заморозки (IQF) в пакете 400 г, 100% натуральные, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_frozen_taro_cubes_400g.jpg"
+      ]
+    },
+    {
+      "id": "frozen-falafel-rounds-400g",
+      "name": "Замороженные фалафель 400 г",
+      "category": "frozen-veg",
+      "categoryName": "Замороженные овощи",
+      "image": "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg",
+      "badge": "Превосходное качество - шоковая заморозка",
+      "season": "Круглый год",
+      "origin": "Египет",
+      "sizes": "Пакет 400 г",
+      "packaging": "Пакеты 400 г",
+      "temp": "Хранить при -18°C",
+      "specs": "Фалафель по традиционному рецепту в пакете 400 г, богат белком, обжаривать или запекать без размораживания.",
+      "images": [
+        "assets/images/products/almasa_frozen_falafel_rounds_400g.jpg"
+      ]
+    },
+    {
+      "id": "fresh-sweet-potatoes-5kg",
+      "name": "Свежий батат 5 кг",
+      "category": "fresh-veg",
+      "categoryName": "Fresh Vegetables",
+      "image": "assets/images/products/almasa_sweet_potatoes_5kg.jpg",
+      "badge": "Превосходное качество - экспортное",
+      "season": "Сентябрь - Февраль",
+      "origin": "Египет",
+      "sizes": "Коробка 5 кг",
+      "packaging": "Экспортные коробки 5 кг",
+      "temp": "Хранить в сухом проветриваемом месте",
+      "specs": "Свежий египетский батат в коробке 5 кг, отобран вручную, без добавок и консервантов.",
+      "images": [
+        "assets/images/products/almasa_sweet_potatoes_5kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-prime-grapes-1kg",
+      "name": "Свежий виноград Прайм 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_prime_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Май - Сентябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Прайм в пакете 1 кг с прозрачным окном, без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_prime_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-crimson-grapes-1kg",
+      "name": "Свежий виноград Кримсон 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_crimson_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Май - Сентябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Кримсон в пакете 1 кг с прозрачным окном, без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_crimson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-flame-grapes-1kg",
+      "name": "Свежий виноград Флейм 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_flame_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Май - Сентябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Флейм в пакете 1 кг с прозрачным окном, без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_flame_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-thompson-grapes-1kg",
+      "name": "Свежий виноград Томпсон 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_thompson_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Май - Сентябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Томпсон в пакете 1 кг с прозрачным окном, без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_thompson_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-superior-grapes-1kg",
+      "name": "Свежий виноград Супериор 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_superior_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Май - Сентябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Супериор в пакете 1 кг с прозрачным окном, без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_superior_grapes_1kg.jpg"
+      ]
+    },
+    {
+      "id": "fresh-autumn-royal-grapes-1kg",
+      "name": "Свежий виноград Отэм Роял 1 кг",
+      "category": "fresh-fruits",
+      "categoryName": "Fresh Fruits",
+      "image": "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg",
+      "badge": "Премиальное экспортное качество",
+      "season": "Август - Ноябрь",
+      "origin": "Египет",
+      "sizes": "Пакет 1 кг",
+      "packaging": "Экспортные пакеты 1 кг",
+      "temp": "Хранить при 2-4°C",
+      "specs": "Свежий египетский виноград Отэм Роял в пакете 1 кг с прозрачным окном, чёрные ягоды без косточек, хрустящий и сладкий, собран вручную.",
+      "images": [
+        "assets/images/products/almasa_autumn_royal_grapes_1kg.jpg"
+      ]
+    }],
     "farms": [
       {
         "name": "Ферма Бени-Салама — Вади-эль-Натрун",
