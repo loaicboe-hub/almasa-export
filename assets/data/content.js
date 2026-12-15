@@ -15976,7 +15976,7 @@ var ALMASA_DATA = {
         "phone": "+20 111 987 6543",
         "phoneClean": "+201119876543"
       },
-      "whatsappNumber": "+201002345678"
+      "whatsappNumber": "+201068868780"
     },
     "certifications": [
       {

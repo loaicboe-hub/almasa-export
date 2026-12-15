@@ -155,3 +155,30 @@ the admin panel, which writes MySQL.
 file, including the generated `assets/data/content.js`, which is exactly how the
 product page was wiped once. It is retired. Use `scripts/deploy-safe.sh`, which
 skips generated files, backs up what it overwrites, and supports `--dry-run`.
+
+### Contacts are not in the database
+
+The `contacts` block in `content.js` (branch titles, addresses, phones, emails,
+websites, `whatsappNumber`) is hand-authored in that file. `contentSync.js` does
+not read or write it: a regeneration loads the current file and only rewrites
+products, categories, board and certifications from MySQL, so the contacts block
+is preserved exactly as it is in the file on the server. Editing it there is
+therefore safe and survives panel saves, but it must be edited on the server and
+committed in git so the two stay equal (the deploy script never uploads it).
+
+The Russian contacts block is the one to watch. It was produced by
+`scratch/build_russian_content.js`, which hardcoded placeholder values: different
+branch addresses, phone numbers +20 100 234 5678 / +20 111 987 6543, no emails or
+websites, and `whatsappNumber` +201002345678. On 15 Dec 2026 the `whatsappNumber`
+was corrected to +201068868780 so the Russian floating button and RFQ handoff
+reach the real company WhatsApp. The Russian branch phones and addresses are
+still placeholders and need the real values from the Arabic block, translated.
+
+### company_whatsapp is still a placeholder
+
+`site_settings.company_whatsapp`, and therefore `GET /api/settings`, still holds
+"+20 100 000 0000". Nothing on the front end reads it today: the floating
+WhatsApp button and the RFQ form handoff both use
+`contacts.whatsappNumber` from `content.js`. Replace it with the real company
+number before any code starts relying on it, and do not copy it into anything
+else in the meantime.
