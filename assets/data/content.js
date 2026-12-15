@@ -231,7 +231,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-strawberries",
@@ -260,7 +262,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-pomegranates",
@@ -289,7 +293,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-grapes",
@@ -318,7 +324,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-navel-orange",
@@ -349,7 +357,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-summer-orange",
@@ -379,7 +389,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-murcott-tangerine",
@@ -411,7 +423,9 @@ var ALMASA_DATA = {
           2,
           3,
           4
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-mango",
@@ -440,7 +454,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-blueberries",
@@ -468,7 +484,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-blackberries",
@@ -496,7 +514,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-raspberries",
@@ -524,7 +544,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-grapefruit",
@@ -553,7 +575,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-peaches",
@@ -580,7 +604,9 @@ var ALMASA_DATA = {
           5,
           6,
           7
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-guava",
@@ -607,7 +633,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-lime",
@@ -649,7 +677,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-eureka-lemon",
@@ -678,7 +708,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-watermelon",
@@ -704,7 +736,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-cantaloupe",
@@ -734,7 +768,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-potatoes",
@@ -764,7 +800,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-sweet-potato",
@@ -794,7 +832,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-bell-peppers",
@@ -825,7 +865,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-iceberg-lettuce",
@@ -854,7 +896,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-green-beans",
@@ -885,7 +929,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-green-peas",
@@ -913,7 +959,9 @@ var ALMASA_DATA = {
           3,
           4,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-carrots",
@@ -943,7 +991,9 @@ var ALMASA_DATA = {
           5,
           6,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-cabbage",
@@ -973,7 +1023,9 @@ var ALMASA_DATA = {
           5,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-jalapeno-peppers",
@@ -1018,7 +1070,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "frozen-strawberries",
@@ -1257,7 +1311,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-passion-fruit",
@@ -1288,7 +1344,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-lychee",
@@ -1314,7 +1372,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-papaya",
@@ -1360,7 +1420,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-mangosteen",
@@ -1388,7 +1450,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-pineapple",
@@ -1423,7 +1487,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "white-pumpkin-seeds",
@@ -2027,7 +2093,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "siwi-dates",
@@ -2061,7 +2129,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "medjool-dates",
@@ -2095,7 +2165,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "barhi-dates",
@@ -2130,7 +2202,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "raw-peanuts",
@@ -2901,7 +2975,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-white-onion",
@@ -2929,7 +3005,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "black-pepper-100g",
@@ -3285,7 +3363,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "sukkari-oranges-5kg",
@@ -3311,7 +3391,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "zebda-mangoes-5kg",
@@ -3337,7 +3419,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "keitt-mangoes-5kg",
@@ -3363,7 +3447,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "naoumi-mangoes-5kg",
@@ -3389,7 +3475,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "baladi-mandarins-5kg",
@@ -3414,7 +3502,9 @@ var ALMASA_DATA = {
           2,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "frozen-avocado-chunks-400g",
@@ -3540,7 +3630,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-prime-grapes-1kg",
@@ -3566,7 +3658,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-crimson-grapes-1kg",
@@ -3592,7 +3686,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-flame-grapes-1kg",
@@ -3618,7 +3714,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-thompson-grapes-1kg",
@@ -3644,7 +3742,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-superior-grapes-1kg",
@@ -3670,7 +3770,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       },
       {
         "id": "fresh-autumn-royal-grapes-1kg",
@@ -3695,7 +3797,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "درجة أولى / ثانية أو حسب مواصفات المشتري",
+        "privateLabel": "متاحة على الكراتين والأكياس المطبوعة"
       }
     ],
     "farms": [
@@ -3844,9 +3948,15 @@ var ALMASA_DATA = {
         "desc": "تأمين سلاسل الإمداد ومواقع المزارع والمحطات وتطبيق بروتوكولات السلامة والحماية الشاملة.",
         "badge": "القطاع الأمني",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "م/ هيثم ممدوح عطالله",
+        "role": "مدير القطاع الزراعي",
+        "badge": "القطاع الزراعي",
+        "desc": "الإشراف على العمليات الزراعية والمزارع وبرامج الجودة والاستعداد التصديري للحاصلات الطازجة والمجمدة.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
-    ,
-      {"name": "م/ هيثم ممدوح عطالله", "role": "مدير القطاع الزراعي", "badge": "القطاع الزراعي", "desc": "الإشراف على العمليات الزراعية والمزارع وبرامج الجودة والاستعداد التصديري للحاصلات الطازجة والمجمدة.", "image": "assets/images/board/haitham_mamdouh_attallah.jpg"}],
+    ],
     "projects": [
       {
         "title": "مشروع تطوير مرفق إسعاف القاهرة الرئيسي",
@@ -4200,7 +4310,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-strawberries",
@@ -4229,7 +4341,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-pomegranates",
@@ -4258,7 +4372,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-grapes",
@@ -4287,7 +4403,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-navel-orange",
@@ -4318,7 +4436,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-summer-orange",
@@ -4348,7 +4468,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-murcott-tangerine",
@@ -4380,7 +4502,9 @@ var ALMASA_DATA = {
           2,
           3,
           4
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-mango",
@@ -4409,7 +4533,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-blueberries",
@@ -4437,7 +4563,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-blackberries",
@@ -4465,7 +4593,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-raspberries",
@@ -4493,7 +4623,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-grapefruit",
@@ -4522,7 +4654,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-peaches",
@@ -4549,7 +4683,9 @@ var ALMASA_DATA = {
           5,
           6,
           7
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-guava",
@@ -4576,7 +4712,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-lime",
@@ -4618,7 +4756,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-eureka-lemon",
@@ -4647,7 +4787,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-watermelon",
@@ -4673,7 +4815,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-cantaloupe",
@@ -4703,7 +4847,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-potatoes",
@@ -4733,7 +4879,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-sweet-potato",
@@ -4763,7 +4911,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-bell-peppers",
@@ -4794,7 +4944,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-iceberg-lettuce",
@@ -4823,7 +4975,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-green-beans",
@@ -4854,7 +5008,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-green-peas",
@@ -4882,7 +5038,9 @@ var ALMASA_DATA = {
           3,
           4,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-carrots",
@@ -4912,7 +5070,9 @@ var ALMASA_DATA = {
           5,
           6,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-cabbage",
@@ -4942,7 +5102,9 @@ var ALMASA_DATA = {
           5,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-jalapeno-peppers",
@@ -4987,7 +5149,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "frozen-strawberries",
@@ -5226,7 +5390,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-passion-fruit",
@@ -5257,7 +5423,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-lychee",
@@ -5283,7 +5451,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-papaya",
@@ -5329,7 +5499,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-mangosteen",
@@ -5357,7 +5529,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-pineapple",
@@ -5392,7 +5566,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "white-pumpkin-seeds",
@@ -5996,7 +6172,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "siwi-dates",
@@ -6030,7 +6208,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "medjool-dates",
@@ -6064,7 +6244,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "barhi-dates",
@@ -6099,7 +6281,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "raw-peanuts",
@@ -6870,7 +7054,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-white-onion",
@@ -6898,7 +7084,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "black-pepper-100g",
@@ -7254,7 +7442,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "sukkari-oranges-5kg",
@@ -7280,7 +7470,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "zebda-mangoes-5kg",
@@ -7306,7 +7498,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "keitt-mangoes-5kg",
@@ -7332,7 +7526,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "naoumi-mangoes-5kg",
@@ -7358,7 +7554,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "baladi-mandarins-5kg",
@@ -7383,7 +7581,9 @@ var ALMASA_DATA = {
           2,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "frozen-avocado-chunks-400g",
@@ -7509,7 +7709,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-prime-grapes-1kg",
@@ -7535,7 +7737,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-crimson-grapes-1kg",
@@ -7561,7 +7765,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-flame-grapes-1kg",
@@ -7587,7 +7793,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-thompson-grapes-1kg",
@@ -7613,7 +7821,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-superior-grapes-1kg",
@@ -7639,7 +7849,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       },
       {
         "id": "fresh-autumn-royal-grapes-1kg",
@@ -7664,7 +7876,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Class I / II, or per buyer specification",
+        "privateLabel": "Available on printed cartons and bags"
       }
     ],
     "farms": [
@@ -7813,9 +8027,15 @@ var ALMASA_DATA = {
         "desc": "Ensuring end-to-end supply chain integrity, site security across agricultural farms, logistics centers, and facilities.",
         "badge": "Security",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "Eng. Haitham Mamdouh Attallah",
+        "role": "Agricultural Sector Director",
+        "badge": "Agriculture",
+        "desc": "Overseeing agricultural operations, farm production, quality programmes, and export readiness for fresh and frozen produce.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
-    ,
-      {"name": "Eng. Haitham Mamdouh Attallah", "role": "Agricultural Sector Director", "badge": "Agriculture", "desc": "Overseeing agricultural operations, farm production, quality programmes, and export readiness for fresh and frozen produce.", "image": "assets/images/board/haitham_mamdouh_attallah.jpg"}],
+    ],
     "projects": [
       {
         "title": "Main Cairo Ambulance Facility Renovation",
@@ -8184,7 +8404,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-strawberries",
@@ -8215,7 +8437,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-pomegranates",
@@ -8246,7 +8470,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-grapes",
@@ -8277,7 +8503,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-navel-orange",
@@ -8310,7 +8538,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-summer-orange",
@@ -8342,7 +8572,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-murcott-tangerine",
@@ -8376,7 +8608,9 @@ var ALMASA_DATA = {
           2,
           3,
           4
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-mango",
@@ -8407,7 +8641,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-blueberries",
@@ -8437,7 +8673,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-blackberries",
@@ -8467,7 +8705,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-raspberries",
@@ -8497,7 +8737,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-grapefruit",
@@ -8528,7 +8770,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-peaches",
@@ -8557,7 +8801,9 @@ var ALMASA_DATA = {
           5,
           6,
           7
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-guava",
@@ -8586,7 +8832,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-lime",
@@ -8630,7 +8878,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-eureka-lemon",
@@ -8661,7 +8911,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-watermelon",
@@ -8689,7 +8941,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-cantaloupe",
@@ -8721,7 +8975,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-potatoes",
@@ -8753,7 +9009,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-sweet-potato",
@@ -8785,7 +9043,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-bell-peppers",
@@ -8818,7 +9078,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-iceberg-lettuce",
@@ -8849,7 +9111,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-green-beans",
@@ -8882,7 +9146,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-green-peas",
@@ -8912,7 +9178,9 @@ var ALMASA_DATA = {
           3,
           4,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-carrots",
@@ -8944,7 +9212,9 @@ var ALMASA_DATA = {
           5,
           6,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-cabbage",
@@ -8976,7 +9246,9 @@ var ALMASA_DATA = {
           5,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-jalapeno-peppers",
@@ -9023,7 +9295,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "frozen-strawberries",
@@ -9276,7 +9550,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-passion-fruit",
@@ -9309,7 +9585,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-lychee",
@@ -9337,7 +9615,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-papaya",
@@ -9385,7 +9665,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-mangosteen",
@@ -9415,7 +9697,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-pineapple",
@@ -9452,7 +9736,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "white-pumpkin-seeds",
@@ -10070,7 +10356,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "siwi-dates",
@@ -10104,7 +10392,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "medjool-dates",
@@ -10138,7 +10428,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "barhi-dates",
@@ -10173,7 +10465,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "raw-peanuts",
@@ -10986,7 +11280,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-white-onion",
@@ -11016,7 +11312,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "black-pepper-100g",
@@ -11372,7 +11670,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "sukkari-oranges-5kg",
@@ -11398,7 +11698,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "zebda-mangoes-5kg",
@@ -11424,7 +11726,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "keitt-mangoes-5kg",
@@ -11450,7 +11754,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "naoumi-mangoes-5kg",
@@ -11476,7 +11782,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "baladi-mandarins-5kg",
@@ -11501,7 +11809,9 @@ var ALMASA_DATA = {
           2,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "frozen-avocado-chunks-400g",
@@ -11627,7 +11937,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-prime-grapes-1kg",
@@ -11653,7 +11965,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-crimson-grapes-1kg",
@@ -11679,7 +11993,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-flame-grapes-1kg",
@@ -11705,7 +12021,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-thompson-grapes-1kg",
@@ -11731,7 +12049,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-superior-grapes-1kg",
@@ -11757,7 +12077,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       },
       {
         "id": "fresh-autumn-royal-grapes-1kg",
@@ -11782,7 +12104,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Catégorie I / II, ou selon les spécifications de l'acheteur",
+        "privateLabel": "Disponible sur cartons et sacs imprimés"
       }
     ],
     "farms": [
@@ -11931,9 +12255,15 @@ var ALMASA_DATA = {
         "desc": "Sécurisation des sites agricoles, stations d'emballage et intégrité de la chaîne logistique internationale.",
         "badge": "Sécurité & Sûreté",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "Ing. Haitham Mamdouh Attallah",
+        "role": "Directeur du Secteur Agricole",
+        "badge": "Agricole",
+        "desc": "Supervision des opérations agricoles, de la production des fermes, des programmes de qualité et de la préparation à l'export.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
-    ,
-      {"name": "Ing. Haitham Mamdouh Attallah", "role": "Directeur du Secteur Agricole", "badge": "Agricole", "desc": "Supervision des opérations agricoles, de la production des fermes, des programmes de qualité et de la préparation à l'export.", "image": "assets/images/board/haitham_mamdouh_attallah.jpg"}],
+    ],
     "projects": [
       {
         "title": "Projet de Développement du Siège Central des Ambulances du Caire",
@@ -12279,7 +12609,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-strawberries",
@@ -12308,7 +12640,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-pomegranates",
@@ -12337,7 +12671,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-grapes",
@@ -12366,7 +12702,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-navel-orange",
@@ -12397,7 +12735,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-summer-orange",
@@ -12427,7 +12767,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-murcott-tangerine",
@@ -12459,7 +12801,9 @@ var ALMASA_DATA = {
           2,
           3,
           4
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-mango",
@@ -12488,7 +12832,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-blueberries",
@@ -12516,7 +12862,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-blackberries",
@@ -12544,7 +12892,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-raspberries",
@@ -12572,7 +12922,9 @@ var ALMASA_DATA = {
           3,
           4,
           5
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-grapefruit",
@@ -12601,7 +12953,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-peaches",
@@ -12628,7 +12982,9 @@ var ALMASA_DATA = {
           5,
           6,
           7
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-guava",
@@ -12655,7 +13011,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-lime",
@@ -12697,7 +13055,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-eureka-lemon",
@@ -12726,7 +13086,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-watermelon",
@@ -12752,7 +13114,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-cantaloupe",
@@ -12782,7 +13146,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-potatoes",
@@ -12812,7 +13178,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-sweet-potato",
@@ -12842,7 +13210,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-bell-peppers",
@@ -12873,7 +13243,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-iceberg-lettuce",
@@ -12902,7 +13274,9 @@ var ALMASA_DATA = {
           4,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-green-beans",
@@ -12933,7 +13307,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-green-peas",
@@ -12961,7 +13337,9 @@ var ALMASA_DATA = {
           3,
           4,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-carrots",
@@ -12991,7 +13369,9 @@ var ALMASA_DATA = {
           5,
           6,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-cabbage",
@@ -13021,7 +13401,9 @@ var ALMASA_DATA = {
           5,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-jalapeno-peppers",
@@ -13066,7 +13448,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "frozen-strawberries",
@@ -13305,7 +13689,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-passion-fruit",
@@ -13336,7 +13722,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-lychee",
@@ -13362,7 +13750,9 @@ var ALMASA_DATA = {
           6,
           7,
           8
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-papaya",
@@ -13408,7 +13798,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-mangosteen",
@@ -13436,7 +13828,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-pineapple",
@@ -13471,7 +13865,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "white-pumpkin-seeds",
@@ -14075,7 +14471,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "siwi-dates",
@@ -14109,7 +14507,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "medjool-dates",
@@ -14143,7 +14543,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "barhi-dates",
@@ -14178,7 +14580,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "raw-peanuts",
@@ -14949,7 +15353,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-white-onion",
@@ -14977,7 +15383,9 @@ var ALMASA_DATA = {
           4,
           5,
           6
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "black-pepper-100g",
@@ -15333,7 +15741,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "sukkari-oranges-5kg",
@@ -15359,7 +15769,9 @@ var ALMASA_DATA = {
           3,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "zebda-mangoes-5kg",
@@ -15385,7 +15797,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "keitt-mangoes-5kg",
@@ -15411,7 +15825,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "naoumi-mangoes-5kg",
@@ -15437,7 +15853,9 @@ var ALMASA_DATA = {
           8,
           9,
           10
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "baladi-mandarins-5kg",
@@ -15462,7 +15880,9 @@ var ALMASA_DATA = {
           2,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "frozen-avocado-chunks-400g",
@@ -15588,7 +16008,9 @@ var ALMASA_DATA = {
           10,
           11,
           12
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-prime-grapes-1kg",
@@ -15614,7 +16036,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-crimson-grapes-1kg",
@@ -15640,7 +16064,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-flame-grapes-1kg",
@@ -15666,7 +16092,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-thompson-grapes-1kg",
@@ -15692,7 +16120,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-superior-grapes-1kg",
@@ -15718,7 +16148,9 @@ var ALMASA_DATA = {
           7,
           8,
           9
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       },
       {
         "id": "fresh-autumn-royal-grapes-1kg",
@@ -15743,7 +16175,9 @@ var ALMASA_DATA = {
           9,
           10,
           11
-        ]
+        ],
+        "grade": "Сорт I / II или по спецификации покупателя",
+        "privateLabel": "Доступно на печатных картонных коробах и мешках"
       }
     ],
     "farms": [
@@ -15902,9 +16336,16 @@ var ALMASA_DATA = {
         "desc": "Обеспечивает безопасность объектов, цепочек транспортировки, охрану складов и логистических потоков.",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg",
         "badge": "Безопасность"
+      },
+      {
+        "id": "32",
+        "name": "Инж. Хайтам Мамдух Атталлах",
+        "role": "Директор сельскохозяйственного сектора",
+        "badge": "Сельское хозяйство",
+        "desc": "Руководит сельскохозяйственными операциями, производством на фермах, программами качества и подготовкой продукции к экспорту.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
-    ,
-      {"id": "32", "name": "Инж. Хайтам Мамдух Атталлах", "role": "Директор сельскохозяйственного сектора", "badge": "Сельское хозяйство", "desc": "Руководит сельскохозяйственными операциями, производством на фермах, программами качества и подготовкой продукции к экспорту.", "image": "assets/images/board/haitham_mamdouh_attallah.jpg"}],
+    ],
     "projects": [
       {
         "id": 1,
