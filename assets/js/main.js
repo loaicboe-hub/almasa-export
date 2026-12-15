@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   initInquiryForm();
   initScrollAnimations();
   await fetchLiveContent();
+  initProductDeepLink();
 });
 
 async function fetchLiveContent() {
@@ -62,7 +63,7 @@ async function fetchLiveContent() {
         }
         if (c.board && Array.isArray(c.board)) {
           ALMASA_DATA.ar.board = c.board.map(b => {
-            let badge = 'قيادة تنفيذية';
+            let badge = b.badge_ar || 'قيادة تنفيذية';
             const r = b.role_ar || '';
             if (r.includes('رئيس مجلس')) badge = 'القيادة العليا';
             else if (r.includes('نائب')) badge = 'العضو المنتدب';
@@ -73,7 +74,6 @@ async function fetchLiveContent() {
             else if (r.includes('قانوني')) badge = 'القطاع القانوني';
             else if (r.includes('علاقات') || r.includes('تصدير')) badge = 'العلاقات والتصدير';
             else if (r.includes('أمني')) badge = 'القطاع الأمني';
-            else if (r.includes('زراعي')) badge = 'القطاع الزراعي';
 
             return {
               id: String(b.id),
@@ -119,7 +119,7 @@ async function fetchLiveContent() {
         }
         if (c.board && Array.isArray(c.board)) {
           ALMASA_DATA.en.board = c.board.map(b => {
-            let badge = 'Executive Leadership';
+            let badge = b.badge_en || 'Executive Leadership';
             const role = (b.role_en || '').toLowerCase();
             if (role.includes('chairwoman') || role.includes('chairman')) badge = 'Top Leadership';
             else if (role.includes('managing director') || role.includes('vice')) badge = 'Managing Director';
@@ -130,7 +130,6 @@ async function fetchLiveContent() {
             else if (role.includes('legal')) badge = 'Legal';
             else if (role.includes('export') || role.includes('relations')) badge = 'Export & Relations';
             else if (role.includes('security')) badge = 'Security';
-            else if (role.includes('agricultural') || role.includes('agriculture')) badge = 'Agriculture';
 
             return {
               id: String(b.id),
@@ -494,6 +493,11 @@ function applyLanguage(lang) {
 
   // Re-render whole UI seamlessly
   renderAllSections();
+
+  // Keep an open product page in the newly selected language
+  if (AppState.selectedProduct && document.getElementById('appModal')?.classList.contains('active')) {
+    openProductSpecsModal(AppState.selectedProduct);
+  }
 }
 
 function getLangData() {
@@ -1308,85 +1312,305 @@ function initModals() {
 function closeModal() {
   const modalBackdrop = document.getElementById('appModal');
   modalBackdrop?.classList.remove('active');
+  modalBackdrop?.querySelector('.modal-dialog')?.classList.remove('pp-wide');
+  if (/^\/product\/[A-Za-z0-9_-]+\/?$/.test(window.location.pathname)) {
+    try { history.pushState({}, '', '/'); } catch (e) {}
+    document.title = 'ALMASA Development & Agro-Export';
+  }
+}
+
+/* ==========================================================================
+   RICH PRODUCT PAGE  (explanation + commercial specs + season + certifications)
+   ========================================================================== */
+const PP_UI = {
+  ar: {
+    about: 'نظرة على المنتج',
+    specs: 'المواصفات التجارية',
+    season: 'مواعيد التوفر',
+    quality: 'أبرز ما يميز المنتج',
+    varieties: 'الأصناف والأحجام',
+    grade: 'الدرجة',
+    packaging: 'التعبئة',
+    privateLabel: 'علامة خاصة',
+    hs: 'البند الجمركي',
+    origin: 'الأصل',
+    temp: 'حرارة الشحن',
+    shelf: 'مدة الصلاحية',
+    legendSeason: 'موسم التصدير',
+    legendPeak: 'ذروة الكميات',
+    yearRound: 'متوفر طوال العام',
+    certs: 'الشهادات والاعتمادات',
+    certsNote: 'شهادات على مستوى الشركة، تسري على كل المنتجات.',
+    certValid: 'سارية حتى',
+    certNo: 'رقم الشهادة',
+    quote: 'اطلب عرض سعر',
+    note: 'البيانات المعروضة من ملف المنتج الحالي. الأحجام والدرجة والوزن الصافي تُؤكَّد لكل شحنة في عرض السعر.',
+    months: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
+  },
+  en: {
+    about: 'About this product',
+    specs: 'Commercial specifications',
+    season: 'Season availability',
+    quality: 'What sets it apart',
+    varieties: 'Varieties & sizes',
+    grade: 'Grade',
+    packaging: 'Packaging',
+    privateLabel: 'Private label',
+    hs: 'Customs code (HS)',
+    origin: 'Origin',
+    temp: 'Shipping temperature',
+    shelf: 'Shelf life',
+    legendSeason: 'Export season',
+    legendPeak: 'Peak volumes',
+    yearRound: 'Available year-round',
+    certs: 'Certifications',
+    certsNote: 'Company-wide certifications, covering every product.',
+    certValid: 'Valid until',
+    certNo: 'Certificate no.',
+    quote: 'Request a quote',
+    note: 'Figures shown come from the product record. Sizes, grade and net weight are confirmed per shipment in the quotation.',
+    months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+  },
+  fr: {
+    about: 'À propos du produit',
+    specs: 'Spécifications commerciales',
+    season: 'Disponibilité saisonnière',
+    quality: 'Ce qui le distingue',
+    varieties: 'Variétés et calibres',
+    grade: 'Catégorie',
+    packaging: 'Conditionnement',
+    privateLabel: 'Marque propre',
+    hs: 'Code douanier (SH)',
+    origin: 'Origine',
+    temp: 'Température de transport',
+    shelf: 'Durée de conservation',
+    legendSeason: 'Saison d\'exportation',
+    legendPeak: 'Pic de volumes',
+    yearRound: 'Disponible toute l\'année',
+    certs: 'Certifications',
+    certsNote: 'Certifications d\'entreprise, valables pour tous les produits.',
+    certValid: 'Valable jusqu\'au',
+    certNo: 'N° de certificat',
+    quote: 'Demander un devis',
+    note: 'Les données affichées proviennent de la fiche produit. Calibres, catégorie et poids net sont confirmés pour chaque expédition dans le devis.',
+    months: ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre']
+  },
+  ru: {
+    about: 'О продукте',
+    specs: 'Коммерческие характеристики',
+    season: 'Сезонность поставок',
+    quality: 'Ключевые особенности',
+    varieties: 'Сорта и калибры',
+    grade: 'Категория',
+    packaging: 'Упаковка',
+    privateLabel: 'Частная марка',
+    hs: 'Код ТН ВЭД',
+    origin: 'Происхождение',
+    temp: 'Температура перевозки',
+    shelf: 'Срок хранения',
+    legendSeason: 'Сезон экспорта',
+    legendPeak: 'Пик объёмов',
+    yearRound: 'Доступно круглый год',
+    certs: 'Сертификаты',
+    certsNote: 'Сертификаты уровня компании, действуют на всю продукцию.',
+    certValid: 'Действителен до',
+    certNo: 'Номер сертификата',
+    quote: 'Запросить цену',
+    note: 'Данные взяты из карточки продукта. Калибры, категория и вес нетто подтверждаются для каждой партии в коммерческом предложении.',
+    months: ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь']
+  }
+};
+
+function ppLabels() { return PP_UI[AppState.currentLang] || PP_UI.ar; }
+
+function ppSplitPoints(text) {
+  if (!text) return [];
+  return String(text)
+    .split(/[،]\s*|;\s*|,\s+(?=[A-ZÀ-ÝА-ЯЁ])/)
+    .map(s => s.trim())
+    .filter(Boolean);
+}
+
+function ppMonthGrid(product, L) {
+  const months = Array.isArray(product.seasonMonths) ? product.seasonMonths.map(Number) : [];
+  const peak = Array.isArray(product.peakMonths) ? product.peakMonths.map(Number) : [];
+  if (!months.length) return '';
+  const cells = L.months.map((label, i) => {
+    const m = i + 1;
+    const on = months.includes(m);
+    const isPeak = peak.includes(m);
+    return `<div class="pp-month ${on ? 'on' : ''} ${isPeak ? 'peak' : ''}">
+        <span class="pp-month-bar"></span>
+        <span class="pp-month-name">${label}</span>
+      </div>`;
+  }).join('');
+  const legend = `<div class="pp-legend">
+      <span class="pp-legend-item"><i class="pp-dot pp-dot-season"></i>${L.legendSeason}</span>
+      ${peak.length ? `<span class="pp-legend-item"><i class="pp-dot pp-dot-peak"></i>${L.legendPeak}</span>` : ''}
+    </div>`;
+  return `<div class="pp-months">${cells}</div>${legend}`;
+}
+
+function ppSpecRows(product, L) {
+  const rows = [
+    [L.varieties, product.sizes],
+    [L.grade, product.grade],
+    [L.packaging, product.packaging],
+    [L.privateLabel, product.privateLabel],
+    [L.hs, product.hsCode],
+    [L.origin, product.origin],
+    [L.temp, product.temp],
+    [L.shelf, product.shelfLife]
+  ].filter(r => r[1] && String(r[1]).trim() && String(r[1]).trim() !== '—');
+  if (!rows.length) return '';
+  return `<table class="pp-specs-table"><tbody>
+      ${rows.map(r => `<tr><th scope="row">${r[0]}</th><td>${r[1]}</td></tr>`).join('')}
+    </tbody></table>`;
+}
+
+function ppCertBlock(product, L) {
+  const d = getLangData();
+  const company = Array.isArray(d.certifications) ? d.certifications : [];
+  const own = Array.isArray(product.certifications) ? product.certifications : [];
+  const all = company.concat(own).filter(c => c && c.name);
+  if (!all.length) return '';
+
+  // A plain certificate name renders as a sharp text badge; one that carries a
+  // number, an expiry date or a seal image renders as a fuller card.
+  const plain = all.filter(c => !c.number && !c.validUntil && !c.image);
+  const detailed = all.filter(c => c.number || c.validUntil || c.image);
+
+  const strip = plain.length ? `<div class="pp-cert-strip">
+      ${plain.map(c => `<span class="pp-cert-badge" dir="ltr"><span class="pp-cert-badge-mark">✓</span>${c.name}</span>`).join('')}
+    </div>` : '';
+
+  const cards = detailed.length ? `<div class="pp-cert-grid">
+      ${detailed.map(c => `
+        <div class="pp-cert">
+          ${c.image ? `<img class="pp-cert-seal" src="${c.image}" alt="${c.name}">` : `<span class="pp-cert-seal pp-cert-seal-text">ISO</span>`}
+          <div class="pp-cert-body">
+            <strong class="pp-cert-name">${c.name}</strong>
+            ${c.issuer ? `<span class="pp-cert-meta">${c.issuer}</span>` : ''}
+            ${c.number ? `<span class="pp-cert-meta">${L.certNo}: <span dir="ltr">${c.number}</span></span>` : ''}
+            ${c.validUntil ? `<span class="pp-cert-meta">${L.certValid}: <span dir="ltr">${c.validUntil}</span></span>` : ''}
+          </div>
+        </div>`).join('')}
+    </div>` : '';
+
+  return `<section class="pp-section pp-certs">
+      <h4 class="pp-h">${L.certs}</h4>
+      ${strip}
+      ${strip ? `<p class="pp-cert-note">${L.certsNote}</p>` : ''}
+      ${cards}
+    </section>`;
 }
 
 function openProductSpecsModal(productId) {
   const d = getLangData();
   const ui = d.ui;
+  const L = ppLabels();
   const product = d.products.find(p => p.id === productId || String(p.id) === String(productId));
   if (!product) return;
 
+  AppState.selectedProduct = product.id;
+
   const modalBody = document.getElementById('modalContentBody');
   const modalBackdrop = document.getElementById('appModal');
+  const modalDialog = modalBackdrop?.querySelector('.modal-dialog');
+  modalDialog?.classList.add('pp-wide');
 
   const images = (Array.isArray(product.images) && product.images.length > 0)
     ? product.images.filter(Boolean).slice(0, 5)
     : [product.image || product.image_url || 'assets/images/oranges.jpg'];
 
-  modalBody.innerHTML = `
-    <div class="modal-header-bar">
-      <div class="modal-brand-tag">
-        <div class="modal-logo-icon">
-          <img src="assets/images/logo_diamond.png" alt="ALMASA">
-        </div>
-        <div>
-          <h4 class="modal-brand-name">${ui.brandTitle}</h4>
-          <span class="modal-brand-sector">${ui.brandSub}</span>
-        </div>
-      </div>
-      <span class="product-badge modal-badge-static">${product.badge || ''}</span>
-    </div>
+  const points = ppSplitPoints(product.specs);
+  const specsTable = ppSpecRows(product, L);
+  const monthGrid = ppMonthGrid(product, L);
+  const certBlock = ppCertBlock(product, L);
+  const story = (product.story || '').trim();
 
-    <div class="modal-product-layout">
-      <div class="modal-product-gallery">
-        <div class="modal-gallery-main">
-          <img src="${images[0]}" id="modalMainImg" alt="${product.name}" class="modal-product-img">
+  modalBody.innerHTML = `
+    <div class="pp-page">
+      <div class="modal-header-bar pp-header">
+        <div class="modal-brand-tag">
+          <div class="modal-logo-icon">
+            <img src="assets/images/logo_diamond.png" alt="ALMASA">
+          </div>
+          <div>
+            <h4 class="modal-brand-name">${ui.brandTitle}</h4>
+            <span class="modal-brand-sector">${ui.brandSub}</span>
+          </div>
+        </div>
+        <span class="product-badge modal-badge-static">${product.badge || ''}</span>
+      </div>
+
+      <div class="pp-hero">
+        <div class="modal-product-gallery pp-gallery">
+          <div class="modal-gallery-main">
+            <img src="${images[0]}" id="modalMainImg" alt="${product.name}" class="modal-product-img">
+            ${images.length > 1 ? `
+              <button class="modal-gallery-arrow prev" id="modalGalleryPrev" aria-label="Previous image">‹</button>
+              <button class="modal-gallery-arrow next" id="modalGalleryNext" aria-label="Next image">›</button>
+              <div class="modal-gallery-index-badge" id="modalGalleryIndex" dir="ltr">1 / ${images.length}</div>
+            ` : ''}
+          </div>
           ${images.length > 1 ? `
-            <button class="modal-gallery-arrow prev" id="modalGalleryPrev" aria-label="Previous image">‹</button>
-            <button class="modal-gallery-arrow next" id="modalGalleryNext" aria-label="Next image">›</button>
-            <div class="modal-gallery-index-badge" id="modalGalleryIndex" dir="ltr">1 / ${images.length}</div>
+            <div class="modal-thumbnails-strip" id="modalThumbnailsStrip">
+              ${images.map((img, idx) => `
+                <button type="button" class="modal-thumb-btn ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="View image ${idx + 1}">
+                  <img src="${img}" alt="${product.name} ${idx + 1}">
+                </button>
+              `).join('')}
+            </div>
           ` : ''}
         </div>
-        ${images.length > 1 ? `
-          <div class="modal-thumbnails-strip" id="modalThumbnailsStrip">
-            ${images.map((img, idx) => `
-              <button type="button" class="modal-thumb-btn ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="View image ${idx + 1}">
-                <img src="${img}" alt="${product.name} ${idx + 1}">
-              </button>
-            `).join('')}
-          </div>
-        ` : ''}
-      </div>
 
-      <div class="modal-product-details">
-        <h3 class="modal-product-title">${product.name}</h3>
-        <p class="modal-product-desc">${product.description || ''}</p>
-        
-        <div class="modal-specs-box">
-          <div class="modal-spec-row">
-            <strong class="spec-label">${ui.lblSizes}</strong>
-            <span class="spec-val">${product.sizes || ui.unspecified || 'Standard'}</span>
+        <div class="pp-head">
+          <span class="pp-eyebrow">${product.categoryName || ''}</span>
+          <h3 class="pp-title">${product.name}</h3>
+          ${(product.description && product.description !== product.badge) ? `<p class="pp-tagline">${product.description}</p>` : ''}
+          <div class="pp-facts">
+            <div class="pp-fact">
+              <span class="pp-fact-k">${ui.lblSeason}</span>
+              <span class="pp-fact-v">${product.season || '—'}</span>
+            </div>
+            <div class="pp-fact">
+              <span class="pp-fact-k">${L.origin}</span>
+              <span class="pp-fact-v">${product.origin || '—'}</span>
+            </div>
+            <div class="pp-fact">
+              <span class="pp-fact-k">${L.temp}</span>
+              <span class="pp-fact-v">${product.temp || '—'}</span>
+            </div>
           </div>
-          <div class="modal-spec-row">
-            <strong class="spec-label">${ui.lblPackaging}</strong>
-            <span class="spec-val">${product.packaging || ui.unspecified || 'Export Standard'}</span>
-          </div>
-          <div class="modal-spec-row">
-            <strong class="spec-label">${ui.lblReefer}</strong>
-            <span class="spec-val">${product.temp || '+3°C to +5°C'}</span>
-          </div>
-          <div class="modal-spec-row">
-            <strong class="spec-label">${ui.lblSpecs}</strong>
-            <span class="spec-val">${product.specs || ui.lblQualityCertified || 'Grade A Quality'}</span>
-          </div>
-        </div>
-
-        <div class="modal-actions-box">
-          <button class="btn btn-gold modal-cta-btn" onclick="closeModal(); openRfqModal('${product.id}')">
-            <span>${ui.btnRfqModalCta}</span>
+          <button class="btn btn-gold pp-cta" onclick="closeModal(); openRfqModal('${product.id}')">
+            <span>${L.quote}</span>
           </button>
         </div>
       </div>
+
+      ${story ? `<section class="pp-section">
+        <h4 class="pp-h">${L.about}</h4>
+        ${story.split(/\n{2,}/).map(par => `<p class="pp-story">${par}</p>`).join('')}
+        ${points.length ? `<ul class="pp-points">${points.map(p => `<li>${p}</li>`).join('')}</ul>` : ''}
+      </section>` : (points.length ? `<section class="pp-section">
+        <h4 class="pp-h">${L.quality}</h4>
+        <ul class="pp-points">${points.map(p => `<li>${p}</li>`).join('')}</ul>
+      </section>` : '')}
+
+      ${specsTable ? `<section class="pp-section">
+        <h4 class="pp-h">${L.specs}</h4>
+        ${specsTable}
+        <p class="pp-note">${L.note}</p>
+      </section>` : ''}
+
+      ${monthGrid ? `<section class="pp-section">
+        <h4 class="pp-h">${L.season}</h4>
+        <p class="pp-season-line">${product.season || ''}</p>
+        ${monthGrid}
+      </section>` : ''}
+
+      ${certBlock}
     </div>
   `;
 
@@ -1421,7 +1645,22 @@ function openProductSpecsModal(productId) {
     document.getElementById('modalGalleryNext')?.addEventListener('click', () => setGalleryImage(activeIdx + 1));
   }
 
+  document.title = `${product.name} | ALMASA`;
+  const wantPath = `/product/${product.id}`;
+  if (window.location.pathname !== wantPath) {
+    try { history.pushState({ product: product.id }, '', wantPath); } catch (e) {}
+  }
   modalBackdrop?.classList.add('active');
+  modalDialog?.scrollTo ? modalDialog.scrollTo({ top: 0 }) : null;
+}
+
+function initProductDeepLink() {
+  const m = window.location.pathname.match(/^\/product\/([A-Za-z0-9_-]+)\/?$/);
+  if (!m) return;
+  const slug = decodeURIComponent(m[1]);
+  const exists = (ALMASA_DATA.ar?.products || []).some(p => p.id === slug);
+  if (exists) { openProductSpecsModal(slug); return; }
+  try { history.replaceState({}, '', '/'); } catch (e) {}
 }
 
 function openRfqModal(productId) {

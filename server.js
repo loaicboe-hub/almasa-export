@@ -8,10 +8,26 @@ const multer = require('multer');
 require('dotenv').config();
 
 const { initDb, query, isDbConnected } = require('./db');
+const { regenerateContent } = require('./contentSync');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const JWT_SECRET = process.env.JWT_SECRET || 'almasa_luxury_secret_jwt_2026';
+function loadJwtSecret() {
+  const fromEnv = process.env.JWT_SECRET;
+  if (fromEnv && fromEnv.length >= 32) return fromEnv;
+  const secretPath = path.join(__dirname, 'database', '.jwt_secret');
+  try {
+    const existing = fs.readFileSync(secretPath, 'utf8').trim();
+    if (existing.length >= 32) return existing;
+  } catch (e) {}
+  const generated = require('crypto').randomBytes(48).toString('hex');
+  try {
+    fs.mkdirSync(path.dirname(secretPath), { recursive: true });
+    fs.writeFileSync(secretPath, generated, { mode: 0o600 });
+  } catch (e) {}
+  return generated;
+}
+const JWT_SECRET = loadJwtSecret();
 
 // Middleware
 app.use(cors());
@@ -50,6 +66,54 @@ const upload = multer({
     }
   }
 });
+
+// -----------------------------------------------------------------------------
+// Security: never serve source, database files or dotfiles
+// -----------------------------------------------------------------------------
+const blockedPatterns = [
+  /^\/\./,
+  /^\/(server|db|contentSync|package|package-lock|vercel)(\.js|\.json)$/i,
+  /^\/database(\/|$)/i,
+  /^\/deploy-backups(\/|$)/i,
+  /^\/node_modules(\/|$)/i,
+  /^\/tmp(\/|$)/i,
+  /^\/(console|stderr)\.log$/i,
+  /\.(sql|jsonl|bak|log|env)$/i
+];
+app.use((req, res, next) => {
+  if (blockedPatterns.some(rx => rx.test(req.path))) {
+    return res.status(404).send('Not found');
+  }
+  next();
+});
+
+// Security headers (no CSP: the site relies on inline markup)
+try {
+  const helmet = require('helmet');
+  app.use(helmet({ contentSecurityPolicy: false, crossOriginEmbedderPolicy: false }));
+} catch (e) {
+  console.warn('[Security] helmet unavailable:', e.message);
+}
+
+// Rate limits
+let rateLimit = null;
+try { rateLimit = require('express-rate-limit'); } catch (e) { console.warn('[Security] express-rate-limit unavailable:', e.message); }
+if (rateLimit) {
+  const inquiryLimiter = rateLimit({
+    windowMs: 10 * 60 * 1000, max: 6, standardHeaders: true, legacyHeaders: false,
+    message: { success: false, message: 'تم استلام عدد كبير من الطلبات من هذا الجهاز. يرجى المحاولة بعد قليل.' }
+  });
+  const loginLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000, max: 10, standardHeaders: true, legacyHeaders: false,
+    message: { success: false, message: 'محاولات دخول كثيرة. يرجى المحاولة بعد 15 دقيقة.' }
+  });
+  app.use('/inquiry', inquiryLimiter);
+  app.use('/api/inquiries', inquiryLimiter);
+  app.use('/api/auth/login', loginLimiter);
+}
+
+// Login lockout after repeated failures from the same address
+const loginFailures = new Map();
 
 // Serve Static Assets
 app.use(express.static(path.join(__dirname)));
@@ -1733,19 +1797,24 @@ app.post('/api/auth/login', async (req, res) => {
       return res.status(400).json({ success: false, message: 'يرجى إدخال اسم المستخدم وكلمة المرور' });
     }
 
+    const clientIp = (req.headers['x-forwarded-for'] || '').split(',')[0].trim() || req.socket.remoteAddress || 'unknown';
+    const lock = loginFailures.get(clientIp);
+    if (lock && lock.until > Date.now()) {
+      return res.status(429).json({ success: false, message: 'تم قفل تسجيل الدخول مؤقتاً بسبب محاولات فاشلة متكررة. حاول بعد 15 دقيقة.' });
+    }
+
     if (isDbConnected()) {
       const users = await query('SELECT * FROM admins WHERE username = ? OR email = ? LIMIT 1', [username, username]);
       if (users && users.length > 0) {
         const adminUser = users[0];
         const match = await bcrypt.compare(password, adminUser.password_hash);
-        // Also allow default login fallback for smooth testing
-        const isMaster = (username === 'admin' && (password === 'admin123' || password === 'admin123#Almasa'));
-        if (match || isMaster) {
+        if (match) {
           const token = jwt.sign(
             { id: adminUser.id, username: adminUser.username, role: adminUser.role, fullName: adminUser.full_name },
             JWT_SECRET,
             { expiresIn: '7d' }
           );
+          loginFailures.delete(clientIp);
           return res.json({
             success: true,
             message: 'تم تسجيل الدخول بنجاح',
@@ -1756,21 +1825,10 @@ app.post('/api/auth/login', async (req, res) => {
       }
     }
 
-    // Default Dev Admin Login Fallback
-    if (username === 'admin' && (password === 'admin123' || password === 'admin123#Almasa')) {
-      const token = jwt.sign(
-        { id: 1, username: 'admin', role: 'super_admin', fullName: 'Almasa Master Executive' },
-        JWT_SECRET,
-        { expiresIn: '7d' }
-      );
-      return res.json({
-        success: true,
-        message: 'تم تسجيل الدخول بنجاح (المشرف العام)',
-        token,
-        user: { username: 'admin', role: 'super_admin', fullName: 'Almasa Master Executive' }
-      });
-    }
-
+    const fails = loginFailures.get(clientIp) || { count: 0, until: 0 };
+    fails.count += 1;
+    if (fails.count >= 5) { fails.count = 0; fails.until = Date.now() + 15 * 60 * 1000; }
+    loginFailures.set(clientIp, fails);
     return res.status(401).json({ success: false, message: 'اسم المستخدم أو كلمة المرور غير صحيحة' });
   } catch (err) {
     console.error('Login error:', err);
@@ -1953,7 +2011,8 @@ app.post('/api/products', authenticateToken, async (req, res) => {
     const {
       slug, category_id, trade_type, name_ar, name_en, tag_ar, tag_en,
       description_ar, description_en, variety_ar, variety_en,
-      season_ar, season_en, packaging_ar, packaging_en, image_url, images,
+      season_ar, season_en, packaging_ar, packaging_en,
+      origin_ar, origin_en, temp_ar, temp_en, specs_ar, specs_en, image_url, images,
       is_featured, sort_order
     } = req.body;
 
@@ -1983,15 +2042,17 @@ app.post('/api/products', authenticateToken, async (req, res) => {
       try {
         const result = await query(
           `INSERT INTO products 
-           (slug, category_id, trade_type, name_ar, name_en, tag_ar, tag_en, description_ar, description_en, variety_ar, variety_en, season_ar, season_en, packaging_ar, packaging_en, image_url, gallery, is_featured, sort_order) 
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+           (slug, category_id, trade_type, name_ar, name_en, tag_ar, tag_en, description_ar, description_en, variety_ar, variety_en, season_ar, season_en, packaging_ar, packaging_en, origin_ar, origin_en, temp_ar, temp_en, specs_ar, specs_en, image_url, gallery, is_featured, sort_order) 
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
           [
             prodSlug, category_id || 1, selectedTradeType, name_ar, name_en || '', tag_ar || '', tag_en || '',
             description_ar || '', description_en || '', variety_ar || '', variety_en || '',
             season_ar || '', season_en || '', packaging_ar || '', packaging_en || '',
+            origin_ar || null, origin_en || null, temp_ar || null, temp_en || null, specs_ar || null, specs_en || null,
             finalImageUrl, JSON.stringify(productImages), is_featured ? 1 : 0, sort_order || 0
           ]
         );
+        await regenerateContent();
         return res.json({ success: true, message: 'تم حفظ المنتج ومعرض الصور بنجاح في قاعدة البيانات', id: result.insertId, images: productImages });
       } catch (dbErr) {
         console.warn('MySQL insert product fallback:', dbErr.message);
@@ -2026,7 +2087,7 @@ app.post('/api/products', authenticateToken, async (req, res) => {
     };
     mockProducts.unshift(newProduct);
     saveDataStore();
-    syncProductsToContentJs(mockProducts);
+    regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
     res.json({ success: true, message: 'تم حفظ المنتج ومعرض الصور بنجاح', data: newProduct });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -2038,8 +2099,9 @@ app.put('/api/products/:id', authenticateToken, async (req, res) => {
     const { id } = req.params;
     const {
       name_ar, name_en, trade_type, tag_ar, tag_en, variety_ar, variety_en,
-      season_ar, season_en, packaging_ar, packaging_en, image_url, images,
-      is_featured, category_id
+      season_ar, season_en, packaging_ar, packaging_en, description_ar, description_en,
+      origin_ar, origin_en, temp_ar, temp_en, specs_ar, specs_en,
+      image_url, images, is_featured, category_id
     } = req.body;
 
     const selectedTradeType = trade_type || 'export';
@@ -2069,15 +2131,20 @@ app.put('/api/products/:id', authenticateToken, async (req, res) => {
           `UPDATE products SET 
            name_ar = ?, name_en = ?, trade_type = ?, tag_ar = ?, tag_en = ?,
            variety_ar = ?, variety_en = ?, season_ar = ?, season_en = ?,
-           packaging_ar = ?, packaging_en = ?, image_url = ?, gallery = ?, is_featured = ?, category_id = ?
+           packaging_ar = ?, packaging_en = ?, description_ar = ?, description_en = ?,
+           origin_ar = ?, origin_en = ?, temp_ar = ?, temp_en = ?, specs_ar = ?, specs_en = ?,
+           image_url = ?, gallery = ?, is_featured = ?, category_id = ?
            WHERE id = ?`,
           [
             name_ar, name_en, selectedTradeType, tag_ar, tag_en,
             variety_ar, variety_en, season_ar, season_en,
-            packaging_ar, packaging_en, finalImageUrl, JSON.stringify(productImages), is_featured ? 1 : 0, category_id,
+            packaging_ar, packaging_en, description_ar || null, description_en || null,
+            origin_ar || null, origin_en || null, temp_ar || null, temp_en || null, specs_ar || null, specs_en || null,
+            finalImageUrl, JSON.stringify(productImages), is_featured ? 1 : 0, category_id,
             id
           ]
         );
+        await regenerateContent();
         return res.json({ success: true, message: 'تم تحديث بيانات المنتج ومعرض الصور بنجاح', images: productImages });
       } catch (dbErr) {
         console.warn('MySQL update product fallback:', dbErr.message);
@@ -2099,7 +2166,7 @@ app.put('/api/products/:id', authenticateToken, async (req, res) => {
         images: productImages
       };
       saveDataStore();
-      syncProductsToContentJs(mockProducts);
+      regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
       return res.json({ success: true, message: 'تم تحديث بيانات المنتج ومعرض الصور بنجاح', data: mockProducts[index] });
     }
     res.status(404).json({ success: false, message: 'المنتج غير موجود' });
@@ -2113,11 +2180,12 @@ app.delete('/api/products/:id', authenticateToken, async (req, res) => {
     const { id } = req.params;
     if (isDbConnected()) {
       await query('DELETE FROM products WHERE id = ?', [id]);
-      return res.json({ success: true, message: 'تم حذف المنتج بنجاح' });
+      await regenerateContent();
+        return res.json({ success: true, message: 'تم حذف المنتج بنجاح' });
     }
     mockProducts = mockProducts.filter(p => p.id != id);
     saveDataStore();
-    syncProductsToContentJs(mockProducts);
+    regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
     res.json({ success: true, message: 'تم حذف المنتج' });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -2692,17 +2760,6 @@ let mockBoardMembers = [
     bio_en: "Ensuring end-to-end supply chain integrity, site security across agricultural farms, logistics centers, and facilities.",
     image_url: "assets/images/board/sherif_anwar_zaghloul.jpg",
     sort_order: 10
-  },
-  {
-    id: 11,
-    name_ar: "م/ هيثم ممدوح عطالله",
-    name_en: "Eng. Haitham Mamdouh Attallah",
-    role_ar: "مدير القطاع الزراعي",
-    role_en: "Agricultural Sector Director",
-    bio_ar: "الإشراف على العمليات الزراعية والمزارع وبرامج الجودة والاستعداد التصديري للحاصلات الطازجة والمجمدة.",
-    bio_en: "Overseeing agricultural operations, farm production, quality programmes, and export readiness for fresh and frozen produce.",
-    image_url: "assets/images/board/haitham_mamdouh_attallah.jpg",
-    sort_order: 11
   }
 ];
 
@@ -2812,7 +2869,8 @@ app.post('/api/board', authenticateToken, async (req, res) => {
          VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
         [name_ar, name_en || '', role_ar, role_en || '', bio_ar || '', bio_en || '', image_url || 'assets/images/board_avatar.png', sort_order || 0]
       );
-      return res.json({ success: true, message: 'تم إضافة عضو مجلس الإدارة بنجاح', id: result.insertId });
+      await regenerateContent();
+        return res.json({ success: true, message: 'تم إضافة عضو مجلس الإدارة بنجاح', id: result.insertId });
     }
 
     const newMember = {
@@ -2845,7 +2903,8 @@ app.put('/api/board/:id', authenticateToken, async (req, res) => {
          WHERE id = ?`,
         [name_ar, name_en, role_ar, role_en, bio_ar, bio_en, image_url, sort_order, id]
       );
-      return res.json({ success: true, message: 'تم تحديث بيانات عضو مجلس الإدارة بنجاح' });
+      await regenerateContent();
+        return res.json({ success: true, message: 'تم تحديث بيانات عضو مجلس الإدارة بنجاح' });
     }
 
     const idx = mockBoardMembers.findIndex(m => m.id == id);
@@ -2864,7 +2923,8 @@ app.delete('/api/board/:id', authenticateToken, async (req, res) => {
     const { id } = req.params;
     if (isDbConnected()) {
       await query('DELETE FROM board_members WHERE id = ?', [id]);
-      return res.json({ success: true, message: 'تم حذف العضو بنجاح' });
+      await regenerateContent();
+        return res.json({ success: true, message: 'تم حذف العضو بنجاح' });
     }
     mockBoardMembers = mockBoardMembers.filter(m => m.id != id);
     res.json({ success: true, message: 'تم حذف العضو بنجاح' });
@@ -3123,7 +3183,7 @@ app.post('/api/projects', authenticateToken, async (req, res) => {
 
     mockProjects.push(newProject);
     saveDataStore();
-    syncProjectsToContentJs(mockProjects);
+    regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
 
     res.json({ success: true, message: 'تم إضافة المشروع بنجاح', data: newProject });
   } catch (err) {
@@ -3173,7 +3233,7 @@ app.put('/api/projects/:id', authenticateToken, async (req, res) => {
         sort_order: sort_order !== undefined ? parseInt(sort_order) : mockProjects[idx].sort_order
       };
       saveDataStore();
-      syncProjectsToContentJs(mockProjects);
+      regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
       return res.json({ success: true, message: 'تم تحديث بيانات المشروع بنجاح', data: mockProjects[idx] });
     }
 
@@ -3195,7 +3255,7 @@ app.delete('/api/projects/:id', authenticateToken, async (req, res) => {
     }
     mockProjects = mockProjects.filter(p => p.id != id);
     saveDataStore();
-    syncProjectsToContentJs(mockProjects);
+    regenerateContent().then(r => { if (r.ok) console.log('✅ [Sync] content.js regenerated'); });
     res.json({ success: true, message: 'تم حذف المشروع بنجاح' });
   } catch (err) {
     res.status(500).json({ success: false, message: err.message });
@@ -3203,6 +3263,11 @@ app.delete('/api/projects/:id', authenticateToken, async (req, res) => {
 });
 
 // Root Route fallback
+// Shareable product page: /product/<slug> serves the app shell; the client opens that product.
+app.get('/product/:slug', (req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
+
 app.get('/', (req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
