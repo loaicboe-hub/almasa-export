@@ -1606,9 +1606,21 @@ function setupProductModal() {
         trade_type: document.getElementById('prodTradeType')?.value || 'export',
         category_id: document.getElementById('prodCategory').value,
         tag_ar: document.getElementById('prodTagAr').value.trim(),
+        tag_en: (document.getElementById('prodTagEn') || {}).value ? document.getElementById('prodTagEn').value.trim() : '',
         variety_ar: document.getElementById('prodVarietyAr').value.trim(),
+        variety_en: (document.getElementById('prodVarietyEn') || {}).value ? document.getElementById('prodVarietyEn').value.trim() : '',
         season_ar: document.getElementById('prodSeasonAr').value.trim(),
+        season_en: (document.getElementById('prodSeasonEn') || {}).value ? document.getElementById('prodSeasonEn').value.trim() : '',
         packaging_ar: document.getElementById('prodPackagingAr').value.trim(),
+        packaging_en: (document.getElementById('prodPackagingEn') || {}).value ? document.getElementById('prodPackagingEn').value.trim() : '',
+        description_ar: (document.getElementById('prodDescAr') || {}).value ? document.getElementById('prodDescAr').value.trim() : '',
+        description_en: (document.getElementById('prodDescEn') || {}).value ? document.getElementById('prodDescEn').value.trim() : '',
+        origin_ar: (document.getElementById('prodOriginAr') || {}).value ? document.getElementById('prodOriginAr').value.trim() : '',
+        origin_en: (document.getElementById('prodOriginEn') || {}).value ? document.getElementById('prodOriginEn').value.trim() : '',
+        temp_ar: (document.getElementById('prodTempAr') || {}).value ? document.getElementById('prodTempAr').value.trim() : '',
+        temp_en: (document.getElementById('prodTempEn') || {}).value ? document.getElementById('prodTempEn').value.trim() : '',
+        specs_ar: (document.getElementById('prodSpecsAr') || {}).value ? document.getElementById('prodSpecsAr').value.trim() : '',
+        specs_en: (document.getElementById('prodSpecsEn') || {}).value ? document.getElementById('prodSpecsEn').value.trim() : '',
         image_url: primaryUrl,
         images: finalImages.length > 0 ? finalImages : [primaryUrl],
         is_featured: document.getElementById('prodFeatured').checked ? 1 : 0
@@ -1663,6 +1675,19 @@ window.editProduct = async function(id) {
       document.getElementById('prodVarietyAr').value = p.variety_ar || '';
       document.getElementById('prodSeasonAr').value = p.season_ar || '';
       document.getElementById('prodPackagingAr').value = p.packaging_ar || '';
+      const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v || ''; };
+      setVal('prodTagEn', p.tag_en);
+      setVal('prodVarietyEn', p.variety_en);
+      setVal('prodSeasonEn', p.season_en);
+      setVal('prodPackagingEn', p.packaging_en);
+      setVal('prodDescAr', p.description_ar);
+      setVal('prodDescEn', p.description_en);
+      setVal('prodOriginAr', p.origin_ar);
+      setVal('prodOriginEn', p.origin_en);
+      setVal('prodTempAr', p.temp_ar);
+      setVal('prodTempEn', p.temp_en);
+      setVal('prodSpecsAr', p.specs_ar);
+      setVal('prodSpecsEn', p.specs_en);
       document.getElementById('prodFeatured').checked = p.is_featured == 1;
 
       // Extract up to 5 images

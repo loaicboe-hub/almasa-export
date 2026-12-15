@@ -53,4 +53,20 @@ $R $SSH_HOST "B=\$HOME/domains/almasa-export.com/deploy-backups/$TS; mkdir -p \$
 rsync -az --stats -e "$R" /tmp/batch_delta/ $SSH_HOST:$SITE/current/nodejs/ 2>&1 | grep -E 'Number of regular files transferred'
 rsync -az -e "$R" /tmp/batch_delta/ $SSH_HOST:$SITE/last-source/ >/dev/null 2>&1
 $R $SSH_HOST "touch \$HOME/$SITE/current/nodejs/tmp/restart.txt && echo restarted"
+
+# A change to server.js only takes effect when the app process is replaced:
+# touching tmp/restart.txt did not recycle it on 15 Dec 2026. Kill this app's
+# process (never another site's) and let LiteSpeed start a fresh one.
+SITE_SLUG=$(basename "$(dirname "$SITE")")
+case " $FILES " in
+  *server.js*)
+    echo "server.js changed: replacing the $SITE_SLUG app process"
+    $R $SSH_HOST "for p in \$(pgrep -f 'lsnode:.*$SITE_SLUG' || true); do kill \$p && echo killed \$p; done" || true
+    if command -v curl >/dev/null 2>&1; then
+      sleep 2
+      code=$(curl -s -o /dev/null -w '%{http_code}' -m 30 "https://$SITE_SLUG/" || true)
+      echo "warm-up request: ${code:-failed}"
+    fi
+    ;;
+esac
 echo "deployed ${TO_SHA}"

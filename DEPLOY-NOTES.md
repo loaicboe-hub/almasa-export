@@ -52,14 +52,34 @@ Do not remove these when deploying a new server.js; merge them forward.
 
 ## Restarting after a server.js change
 
-`scripts/deploy-safe.sh` touches `tmp/restart.txt`, but on 15 Dec 2026 that did
-not recycle the running process: `GET /api/settings` kept serving the previous
+`scripts/deploy-safe.sh` now replaces the app process itself whenever `server.js`
+is in the batch: it kills the `lsnode` process whose command line names this site
+and then makes one request so LiteSpeed starts a fresh one, printing the status.
+
+This was added on 15 Dec 2026 because touching `tmp/restart.txt` alone did not
+recycle the running process: `GET /api/settings` kept serving the previous
 server.js for an hour after the file on disk had changed. Static files (JS, CSS,
-images, content.js) are read from disk per request and need no restart, but a
-change to `server.js` only takes effect after the app process is replaced. The
-procedure in "Restarting" above works: kill the `lsnode` process whose command
-line names this app, then make one request and LiteSpeed starts a fresh one.
-Only ever touch the almasa-export.com process; the account hosts other sites.
+images, content.js) are read from disk per request and need no restart, which is
+why every other deploy looked instant. A change to `server.js` is the exception.
+
+If you deploy by hand instead of with the script, the procedure in "Restarting"
+above is what to do: kill the `lsnode` process for this app only, then make one
+request. The account hosts other sites, so never kill a process whose command
+line does not name almasa-export.com.
+
+## The admin panel is edited on the server
+
+`admin/index.html` and `admin/admin.js` carry work that was written directly on
+the server: bilingual product fields (`prodTagEn`, `prodVarietyEn`,
+`prodSeasonEn`, `prodPackagingEn`, `prodDescriptionAr/En`, `prodOriginAr/En`,
+`prodTempAr/En`, `prodSpecsAr/En`) and the save/load code behind them. The repo
+was synced up to the server's copies on 15 Dec 2026, so the two now match byte
+for byte.
+
+`scripts/deploy-safe.sh` deliberately never uploads `admin/*`. That keeps a stale
+repo copy from wiping the panel, but it also means the server is the source of
+truth for the admin files: if the panel is edited on the server, copy those files
+back into the repo rather than the other way round, and commit them.
 
 ## Backups
 
