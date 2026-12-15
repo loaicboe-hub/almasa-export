@@ -4021,13 +4021,12 @@ var ALMASA_DATA = {
         "phoneClean": "+201090043999"
       },
       "emails": [
-        "gm-abdou@almasapremium.com",
-        "ceo-remas@almasapremium.com",
-        "almasa-premium@gmail.com"
+        "abdou.ayad@almasa-export.com",
+        "remas.ayad@almasa-export.com",
+        "ceo-export@almasa-export.com"
       ],
       "websites": [
-        "www.almasa-premium.com",
-        "www.almasadevelopment.com"
+        "www.almasa-export.com"
       ],
       "whatsappNumber": "+201068868780"
     },
@@ -8100,13 +8099,12 @@ var ALMASA_DATA = {
         "phoneClean": "+201090043999"
       },
       "emails": [
-        "gm-abdou@almasapremium.com",
-        "ceo-remas@almasapremium.com",
-        "almasa-premium@gmail.com"
+        "abdou.ayad@almasa-export.com",
+        "remas.ayad@almasa-export.com",
+        "ceo-export@almasa-export.com"
       ],
       "websites": [
-        "www.almasa-premium.com",
-        "www.almasadevelopment.com"
+        "www.almasa-export.com"
       ],
       "whatsappNumber": "+201068868780"
     },
@@ -12328,13 +12326,12 @@ var ALMASA_DATA = {
         "phoneClean": "+201090043999"
       },
       "emails": [
-        "gm-abdou@almasapremium.com",
-        "ceo-remas@almasapremium.com",
-        "almasa-premium@gmail.com"
+        "abdou.ayad@almasa-export.com",
+        "remas.ayad@almasa-export.com",
+        "ceo-export@almasa-export.com"
       ],
       "websites": [
-        "www.almasa-premium.com",
-        "www.almasadevelopment.com"
+        "www.almasa-export.com"
       ],
       "whatsappNumber": "+201068868780"
     },
@@ -16418,13 +16415,12 @@ var ALMASA_DATA = {
         "phoneClean": "+201090043999"
       },
       "emails": [
-        "gm-abdou@almasapremium.com",
-        "ceo-remas@almasapremium.com",
-        "almasa-premium@gmail.com"
+        "abdou.ayad@almasa-export.com",
+        "remas.ayad@almasa-export.com",
+        "ceo-export@almasa-export.com"
       ],
       "websites": [
-        "www.almasa-premium.com",
-        "www.almasadevelopment.com"
+        "www.almasa-export.com"
       ],
       "whatsappNumber": "+201068868780"
     },
