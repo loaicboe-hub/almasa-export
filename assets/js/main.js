@@ -73,6 +73,7 @@ async function fetchLiveContent() {
             else if (r.includes('قانوني')) badge = 'القطاع القانوني';
             else if (r.includes('علاقات') || r.includes('تصدير')) badge = 'العلاقات والتصدير';
             else if (r.includes('أمني')) badge = 'القطاع الأمني';
+            else if (r.includes('زراعي')) badge = 'القطاع الزراعي';
 
             return {
               id: String(b.id),
@@ -129,6 +130,7 @@ async function fetchLiveContent() {
             else if (role.includes('legal')) badge = 'Legal';
             else if (role.includes('export') || role.includes('relations')) badge = 'Export & Relations';
             else if (role.includes('security')) badge = 'Security';
+            else if (role.includes('agricultural') || role.includes('agriculture')) badge = 'Agriculture';
 
             return {
               id: String(b.id),
