@@ -50,6 +50,17 @@ Preserve them on every change.
   `database/.jwt_secret` (0600, blocked from the web).
 Do not remove these when deploying a new server.js; merge them forward.
 
+## Restarting after a server.js change
+
+`scripts/deploy-safe.sh` touches `tmp/restart.txt`, but on 15 Dec 2026 that did
+not recycle the running process: `GET /api/settings` kept serving the previous
+server.js for an hour after the file on disk had changed. Static files (JS, CSS,
+images, content.js) are read from disk per request and need no restart, but a
+change to `server.js` only takes effect after the app process is replaced. The
+procedure in "Restarting" above works: kill the `lsnode` process whose command
+line names this app, then make one request and LiteSpeed starts a fresh one.
+Only ever touch the almasa-export.com process; the account hosts other sites.
+
 ## Backups
 
 Every change made here leaves a copy under `~/domains/almasa-export.com/deploy-backups/`.
