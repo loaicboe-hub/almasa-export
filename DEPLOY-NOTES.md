@@ -104,3 +104,54 @@ Checklist if you deploy by hand instead:
    detail sections and the certification strip still render.
 
 Only ever touch the almasa-export.com directory. The account hosts other sites.
+
+## Database drift: what the repo does not describe
+
+MySQL is the source of truth for the live site. The repo is not a copy of it, and
+two things differ in ways that will break the site if someone assumes otherwise.
+
+### board_members
+
+- The live table has two columns the schema file does not: `badge_ar` and
+  `badge_en`. They hold the sector label shown on each card (القطاع المالي,
+  القطاع التجاري, ...). The front end prefers the column and only falls back to
+  guessing a badge from the role text.
+- The live rows are ids 22-32. The ids are that high because the table was filled
+  by an earlier import, not from the seed.
+- `database/schema.sql` seeds ids 1-11 and has no badge columns.
+
+Consequence: running that seed against the live database does NOT reproduce the
+live board. The eleven seed rows would be inserted as new people next to the
+existing eleven, because their ids do not collide, and the board would show
+twenty-two cards with duplicates. The seed is for a fresh install only. Never run
+it against the live database.
+
+Safe way to add or change a board member:
+
+1. Preferred: the admin panel at /admin, board manager. It writes the database
+   and regenerates content.js in one step.
+2. If you must use SQL: INSERT or UPDATE `board_members` with `name_ar`, `name_en`,
+   `role_ar`, `role_en`, `bio_ar`, `bio_en`, `badge_ar`, `badge_en`, `image_url`,
+   `sort_order` and `is_active = 1`. Do not invent an id; let it auto-increment.
+   Then regenerate content.js (any panel save does it, or run the generator in
+   contentSync.js), because the French and Russian board lists are read from
+   content.js rather than the API.
+3. Put the photo in `assets/images/board/` on the server, upload it like any other
+   asset, and keep the file name referenced in `image_url`.
+4. Verify `GET /api/board` returns the expected number of members and that the
+   live page renders the card with a real photo, not the fallback diamond.
+
+### data_store.json
+
+`database/data_store.json` is the file-based store from before MySQL. It is still
+in the repo and still matches the copy on the server, but it is NOT how live
+product or content data changes. Editing it changes nothing on the live site while
+MySQL is connected, and pushing it is pointless at best. Make product changes in
+the admin panel, which writes MySQL.
+
+### The old deploy script is dead
+
+`/tmp/almasa_deploy.sh` was the earlier deploy helper. It uploads every changed
+file, including the generated `assets/data/content.js`, which is exactly how the
+product page was wiped once. It is retired. Use `scripts/deploy-safe.sh`, which
+skips generated files, backs up what it overwrites, and supports `--dry-run`.
