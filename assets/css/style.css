@@ -4350,8 +4350,11 @@ html, body {
   display: flex;
   flex-wrap: wrap;
   align-items: stretch;
-  gap: 0.7rem;
+  gap: 0.6rem;
 }
+
+/* Slightly tighter side padding so the pair fits the product column side by side. */
+.pp-cta-row .btn { padding-inline: 1.15rem; }
 
 .pp-cta { align-self: auto; }
 
@@ -4371,7 +4374,7 @@ html, body {
   box-shadow: 0 8px 26px rgba(34, 197, 94, 0.55);
 }
 
-.pp-cta-wa svg { flex: 0 0 auto; }
+.pp-cta-wa svg { display: block; flex: 0 0 auto; }
 
 .pp-section {
   position: relative;
@@ -4608,6 +4611,8 @@ html, body {
 }
 
 @media (max-width: 480px) {
+  /* Quote + WhatsApp: too narrow to sit side by side, so stack them full width. */
+  .pp-cta-row { flex-direction: column; }
   .pp-months { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .pp-specs-table th { white-space: normal; width: 40%; }
 }
