@@ -4346,7 +4346,32 @@ html, body {
   line-height: 1.5;
 }
 
-.pp-cta { align-self: flex-start; }
+.pp-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 0.7rem;
+}
+
+.pp-cta { align-self: auto; }
+
+/* WhatsApp CTA beside the gold quote button: same size and weight, green. */
+.pp-cta-wa {
+  background: #22c55e;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  box-shadow: 0 4px 18px rgba(34, 197, 94, 0.38);
+  text-decoration: none;
+}
+
+.pp-cta-wa:hover {
+  background: #16a34a;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 26px rgba(34, 197, 94, 0.55);
+}
+
+.pp-cta-wa svg { flex: 0 0 auto; }
 
 .pp-section {
   position: relative;

@@ -1322,6 +1322,10 @@ function closeModal() {
 /* ==========================================================================
    RICH PRODUCT PAGE  (explanation + commercial specs + season + certifications)
    ========================================================================== */
+// Company WhatsApp used by the product CTA. Same number the site's floating
+// WhatsApp button uses (content.js contacts.whatsappNumber for ar/en/fr).
+const PP_WA_NUMBER = '201068868780';
+
 const PP_UI = {
   ar: {
     about: 'نظرة على المنتج',
@@ -1344,6 +1348,7 @@ const PP_UI = {
     certValid: 'سارية حتى',
     certNo: 'رقم الشهادة',
     quote: 'اطلب عرض سعر',
+    wa: 'راسلنا واتساب',
     note: 'البيانات المعروضة من ملف المنتج الحالي. الأحجام والدرجة والوزن الصافي تُؤكَّد لكل شحنة في عرض السعر.',
     months: ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر']
   },
@@ -1368,6 +1373,7 @@ const PP_UI = {
     certValid: 'Valid until',
     certNo: 'Certificate no.',
     quote: 'Request a quote',
+    wa: 'Message us on WhatsApp',
     note: 'Figures shown come from the product record. Sizes, grade and net weight are confirmed per shipment in the quotation.',
     months: ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
   },
@@ -1392,6 +1398,7 @@ const PP_UI = {
     certValid: 'Valable jusqu\'au',
     certNo: 'N° de certificat',
     quote: 'Demander un devis',
+    wa: 'Écrivez-nous sur WhatsApp',
     note: 'Les données affichées proviennent de la fiche produit. Calibres, catégorie et poids net sont confirmés pour chaque expédition dans le devis.',
     months: ['Janvier', 'Février', 'Mars', 'Avril', 'Mai', 'Juin', 'Juillet', 'Août', 'Septembre', 'Octobre', 'Novembre', 'Décembre']
   },
@@ -1416,6 +1423,7 @@ const PP_UI = {
     certValid: 'Действителен до',
     certNo: 'Номер сертификата',
     quote: 'Запросить цену',
+    wa: 'Напишите нам в WhatsApp',
     note: 'Данные взяты из карточки продукта. Калибры, категория и вес нетто подтверждаются для каждой партии в коммерческом предложении.',
     months: ['Январь', 'Февраль', 'Март', 'Апрель', 'Май', 'Июнь', 'Июль', 'Август', 'Сентябрь', 'Октябрь', 'Ноябрь', 'Декабрь']
   }
@@ -1583,9 +1591,17 @@ function openProductSpecsModal(productId) {
               <span class="pp-fact-v">${product.temp || '—'}</span>
             </div>
           </div>
-          <button class="btn btn-gold pp-cta" onclick="closeModal(); openRfqModal('${product.id}')">
-            <span>${L.quote}</span>
-          </button>
+          <div class="pp-cta-row">
+            <button class="btn btn-gold pp-cta" onclick="closeModal(); openRfqModal('${product.id}')">
+              <span>${L.quote}</span>
+            </button>
+            <a class="btn pp-cta-wa" href="https://wa.me/${PP_WA_NUMBER}" target="_blank" rel="noopener noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.7c.974.551 1.956.848 3.125.848 3.18 0 5.767-2.586 5.768-5.766.001-3.182-2.585-5.768-5.766-5.768zm9.969 5.768c0 5.518-4.482 10-10 10-1.744 0-3.37-.449-4.783-1.233l-5.217 1.368 1.393-5.093c-.878-1.469-1.393-3.187-1.393-5.042 0-5.518 4.482-10 10-10s10 4.482 10 10z"/>
+              </svg>
+              <span>${L.wa}</span>
+            </a>
+          </div>
         </div>
       </div>
 
