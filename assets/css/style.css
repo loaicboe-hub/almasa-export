@@ -2730,6 +2730,10 @@ html[dir="ltr"] .nav-dropdown-item:hover {
   flex-wrap: wrap;
 }
 
+.footer-social-btn[hidden] {
+  display: none;
+}
+
 .footer-social-btn {
   width: 42px;
   height: 42px;

@@ -222,6 +222,27 @@ async function fetchLiveContent() {
           el.href = `mailto:${s.company_email}`;
         });
       }
+
+      // Social profiles: an icon only renders when a real profile URL is set.
+      // A blank value, or a bare network home page, leaves the icon hidden.
+      const socialUrls = {
+        facebook: s.facebook_url,
+        instagram: s.instagram_url,
+        linkedin: s.linkedin_url,
+        youtube: s.youtube_url
+      };
+      const bareSocialRoot = /^(?:https?:\/\/)?(?:www\.)?(?:facebook\.com|instagram\.com|linkedin\.com|youtube\.com|youtu\.be|twitter\.com|x\.com|tiktok\.com)\/?$/i;
+      document.querySelectorAll('.footer-social-links [data-social]').forEach(el => {
+        let url = String(socialUrls[el.getAttribute('data-social')] || '').trim();
+        if (!url || bareSocialRoot.test(url)) {
+          el.removeAttribute('href');
+          el.setAttribute('hidden', '');
+          return;
+        }
+        if (!/^https?:\/\//i.test(url)) url = 'https://' + url;
+        el.setAttribute('href', url);
+        el.removeAttribute('hidden');
+      });
     }
 
     // 3. Fetch live products from database / API

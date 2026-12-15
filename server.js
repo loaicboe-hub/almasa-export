@@ -1575,12 +1575,12 @@ let mockSettings = {
   company_email: "ceo-export@almasa-export.com",
   company_address_ar: "جمهورية مصر العربية - مزارع وادي النطرون والبستان",
   company_address_en: "Egypt - Wadi El-Natrun & Bustan Agro Farms",
-  facebook_url: "https://facebook.com",
-  instagram_url: "https://instagram.com",
-  linkedin_url: "https://linkedin.com",
-  youtube_url: "https://youtube.com",
-  tiktok_url: "https://tiktok.com",
-  twitter_url: "https://twitter.com",
+  facebook_url: "",
+  instagram_url: "",
+  linkedin_url: "",
+  youtube_url: "",
+  tiktok_url: "",
+  twitter_url: "",
   about_summary_ar: "ريادة مصرية بمعايير عالمية في التصدير الزراعي والغذائي والاستثمار المستدام."
 };
 
