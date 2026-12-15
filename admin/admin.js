@@ -3284,7 +3284,7 @@ window.printInvoice = function(invRef, client, amount, currency) {
           <h1>${isEn ? 'ALMASA Development & Agro-Export Co.' : 'شركة الماسة للتطوير والتصدير الزراعي والغذائي'}</h1>
           <h2>${isEn ? 'Global Produce & Agro-Export Division' : 'قطاع التصدير الزراعي والتوريد الدولي'}</h2>
           <p>The Courtyard Mall, Zayed, Giza & Abu El Matameer, Beheira, Egypt</p>
-          <p style="font-size:0.75rem; color:#b45309; font-weight:600;">Tel / WA: +20 106 886 8780 | Email: info@almasagroup-eg.com | Web: www.almasapremium.com</p>
+          <p style="font-size:0.75rem; color:#b45309; font-weight:600;">Tel / WA: +20 106 886 8780 | Email: ceo-export@almasa-export.com | Web: www.almasa-export.com</p>
         </div>
       </div>
 

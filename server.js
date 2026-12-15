@@ -1572,7 +1572,7 @@ let mockSettings = {
   company_name_en: "ALMASA Development & Agro-Export Co.",
   company_phone: "+20 100 000 0000",
   company_whatsapp: "+20 100 000 0000",
-  company_email: "info@almasagroup-eg.com",
+  company_email: "ceo-export@almasa-export.com",
   company_address_ar: "جمهورية مصر العربية - مزارع وادي النطرون والبستان",
   company_address_en: "Egypt - Wadi El-Natrun & Bustan Agro Farms",
   facebook_url: "https://facebook.com",
