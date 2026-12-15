@@ -15965,17 +15965,26 @@ var ALMASA_DATA = {
     ],
     "contacts": {
       "branch1": {
-        "title": "Головной офис управления проектами (Каир)",
-        "address": "Аббасия — башня Миср для туризма, 9-й этаж, Каир, Египет",
-        "phone": "+20 100 234 5678",
-        "phoneClean": "+201002345678"
+        "title": "Головной офис (Гиза)",
+        "address": "Гиза — город Шейх-Заид — The Courtyard Mall",
+        "phone": "01068868780",
+        "phoneClean": "+201068868780"
       },
       "branch2": {
-        "title": "Департамент агроэкспорта и упаковочные комплексы",
-        "address": "Трасса Каир-Александрия (км 84) — Вади-эль-Натрун, провинция Бухейра, Египет",
-        "phone": "+20 111 987 6543",
-        "phoneClean": "+201119876543"
+        "title": "Операционный центр и фермы (Бухейра)",
+        "address": "Провинция Бухейра — Абу-эль-Матамир — рядом с инфекционной больницей",
+        "phone": "01090043999",
+        "phoneClean": "+201090043999"
       },
+      "emails": [
+        "gm-abdou@almasapremium.com",
+        "ceo-remas@almasapremium.com",
+        "almasa-premium@gmail.com"
+      ],
+      "websites": [
+        "www.almasa-premium.com",
+        "www.almasadevelopment.com"
+      ],
       "whatsappNumber": "+201068868780"
     },
     "certifications": [
