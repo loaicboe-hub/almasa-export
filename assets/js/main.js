@@ -983,7 +983,7 @@ function renderProcess() {
   container.innerHTML = steps.map(step => `
     <div class="process-step-card">
       <div class="process-card-media">
-        <img src="${step.image || 'assets/images/products/valencia_orange.jpg'}" alt="${step.title}" class="process-card-img" loading="lazy">
+        <img src="${step.image || 'assets/images/process/step1_cultivation.jpg'}" alt="${step.title}" class="process-card-img" loading="lazy">
         <div class="process-media-overlay"></div>
         <div class="step-circle">${step.step}</div>
       </div>
@@ -1529,7 +1529,7 @@ function openProductSpecsModal(productId) {
 
   const images = (Array.isArray(product.images) && product.images.length > 0)
     ? product.images.filter(Boolean).slice(0, 5)
-    : [product.image || product.image_url || 'assets/images/oranges.jpg'];
+    : [product.image || product.image_url || 'assets/images/valencia-oranges.jpg'];
 
   const points = ppSplitPoints(product.specs);
   const specsTable = ppSpecRows(product, L);
