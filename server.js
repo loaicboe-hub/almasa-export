@@ -2692,6 +2692,17 @@ let mockBoardMembers = [
     bio_en: "Ensuring end-to-end supply chain integrity, site security across agricultural farms, logistics centers, and facilities.",
     image_url: "assets/images/board/sherif_anwar_zaghloul.jpg",
     sort_order: 10
+  },
+  {
+    id: 11,
+    name_ar: "م/ هيثم ممدوح عطالله",
+    name_en: "Eng. Haitham Mamdouh Attallah",
+    role_ar: "مدير القطاع الزراعي",
+    role_en: "Agricultural Sector Director",
+    bio_ar: "الإشراف على العمليات الزراعية والمزارع وبرامج الجودة والاستعداد التصديري للحاصلات الطازجة والمجمدة.",
+    bio_en: "Overseeing agricultural operations, farm production, quality programmes, and export readiness for fresh and frozen produce.",
+    image_url: "assets/images/board/haitham_mamdouh_attallah.jpg",
+    sort_order: 11
   }
 ];
 

@@ -2478,6 +2478,13 @@ var ALMASA_DATA = {
         "desc": "تأمين سلاسل الإمداد ومواقع المزارع والمحطات وتطبيق بروتوكولات السلامة والحماية الشاملة.",
         "badge": "القطاع الأمني",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "م/ هيثم ممدوح عطالله",
+        "role": "مدير القطاع الزراعي",
+        "badge": "القطاع الزراعي",
+        "desc": "الإشراف على العمليات الزراعية والمزارع وبرامج الجودة والاستعداد التصديري للحاصلات الطازجة والمجمدة.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
     ],
     "projects": [
@@ -5033,6 +5040,13 @@ var ALMASA_DATA = {
         "desc": "Ensuring end-to-end supply chain integrity, site security across agricultural farms, logistics centers, and facilities.",
         "badge": "Security",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "Eng. Haitham Mamdouh Attallah",
+        "role": "Agricultural Sector Director",
+        "badge": "Agriculture",
+        "desc": "Overseeing agricultural operations, farm production, quality programmes, and export readiness for fresh and frozen produce.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
     ],
     "projects": [
@@ -7737,6 +7751,13 @@ var ALMASA_DATA = {
         "desc": "Sécurisation des sites agricoles, stations d'emballage et intégrité de la chaîne logistique internationale.",
         "badge": "Sécurité & Sûreté",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg"
+      },
+      {
+        "name": "Ing. Haitham Mamdouh Attallah",
+        "role": "Directeur du Secteur Agricole",
+        "badge": "Agricole",
+        "desc": "Supervision des opérations agricoles, de la production des fermes, des programmes de qualité et de la préparation à l'export.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
     ],
     "projects": [
@@ -10294,6 +10315,14 @@ var ALMASA_DATA = {
         "desc": "Обеспечивает безопасность объектов, цепочек транспортировки, охрану складов и логистических потоков.",
         "image": "assets/images/board/tarek_el_sayed_el_shazly.jpg",
         "badge": "Безопасность"
+      },
+      {
+        "id": "11",
+        "name": "Инж. Хайтам Мамдух Атталлах",
+        "role": "Директор сельскохозяйственного сектора",
+        "badge": "Сельское хозяйство",
+        "desc": "Руководит сельскохозяйственными операциями, производством на фермах, программами качества и подготовкой продукции к экспорту.",
+        "image": "assets/images/board/haitham_mamdouh_attallah.jpg"
       }
     ],
     "projects": [
